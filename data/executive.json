@@ -1,0 +1,141 @@
+[
+  {
+    "id": "piv-identity",
+    "title": "Issue and use common identity credentials",
+    "action": "Maintain a PIV program and apply credentialing and authentication requirements",
+    "actor": "Agency identity, security and personnel officials",
+    "when": "When issuing or managing covered credentials and enabling access",
+    "scope": "HSPD-12 addresses federal employees and contractor employees; it excludes identification associated with national security systems. Applicability and exceptions must be assessed under OMB and OPM requirements.",
+    "steps": [
+      {
+        "doc": "hspd12",
+        "title": "Policy for a Common Identification Standard for Federal Employees and Contractors",
+        "issuer": "President",
+        "kind": "Directive",
+        "date": "2004-08-27",
+        "locator": "HSPD-12 ¶ 4",
+        "url": "https://georgewbush-whitehouse.archives.gov/news/releases/2004/08/text/20040827-8.html",
+        "quote": "the heads of executive departments and agencies shall have a program in place to ensure that identification issued by their departments and agencies to Federal employees and contractors meets the Standard.",
+        "relation": "Directs agencies to establish a program for identification meeting the standard; the initial deadline has passed."
+      },
+      {
+        "doc": "m1917",
+        "title": "Enabling Mission Delivery through Improved Identity, Credential, and Access Management",
+        "issuer": "OMB",
+        "kind": "Policy",
+        "date": "2019-05-21",
+        "locator": "§ III.2, p. 3",
+        "url": "https://www.whitehouse.gov/wp-content/uploads/2019/05/M-19-17.pdf",
+        "quote": "Agencies shall require PIV credentials (where applicable in accordance with OPM requirements) as the primary means of identification and authentication to Federal information systems and Federally controlled facilities and secured areas by Federal employees and contractors.",
+        "relation": "Prescribes PIV use where applicable; evaluate the memorandum and any later guidance for exceptions."
+      },
+      {
+        "doc": "fips201-3",
+        "title": "FIPS 201-3 · Personal Identity Verification of Federal Employees and Contractors",
+        "issuer": "NIST",
+        "kind": "Standard",
+        "date": "2022-01-24",
+        "locator": "§ 2.2, PDF p. 19",
+        "url": "https://nvlpubs.nist.gov/nistpubs/FIPS/NIST.FIPS.201-3.pdf",
+        "quote": "Federal departments and agencies SHALL use the credentialing eligibility standards issued by the Director of the Office of Personnel Management (OPM) and OMB.",
+        "relation": "FIPS 201-3 implements HSPD-12 and supersedes FIPS 201-2; its credentialing and technical provisions must be read in full."
+      }
+    ]
+  },
+  {
+    "id": "eo-mfa-encryption",
+    "title": "Adopt multifactor authentication and encryption",
+    "action": "Implement authentication and encrypt data at rest and in transit",
+    "actor": "Agency leadership and security officials",
+    "when": "The initial 180-day deadline passed in November 2021; the underlying adoption duty remains relevant",
+    "scope": "Agency systems under EO 14028; NSS and Department of Defense and Intelligence Community systems are addressed separately in the order.",
+    "steps": [
+      {
+        "doc": "eo14028",
+        "title": "Executive Order 14028 · Improving the Nation’s Cybersecurity",
+        "issuer": "President",
+        "kind": "Directive",
+        "date": "2021-05-12",
+        "locator": "EO 14028 § 3(d)",
+        "url": "https://www.govinfo.gov/content/pkg/DCPD-202100401/html/DCPD-202100401.htm",
+        "quote": "Within 180 days of the date of this order, agencies shall adopt multi-factor authentication and encryption for data at rest and in transit, to the maximum extent consistent with Federal records laws and other applicable laws.",
+        "relation": "Sets adoption requirements and a historical deadline, qualified by applicable law."
+      },
+      {
+        "doc": "eo14028",
+        "title": "Executive Order 14028 · Improving the Nation’s Cybersecurity",
+        "issuer": "President",
+        "kind": "Directive",
+        "date": "2021-05-12",
+        "locator": "EO 14028 § 3(d)(i)",
+        "url": "https://www.govinfo.gov/content/pkg/DCPD-202100401/html/DCPD-202100401.htm",
+        "quote": "Such agencies shall provide such reports every 60 days after the date of this order until the agency has fully adopted, agency-wide, multi-factor authentication and data encryption.",
+        "relation": "The FCEB progress-reporting requirement continues until agency-wide full adoption, not indefinitely after it."
+      }
+    ]
+  },
+  {
+    "id": "eo-response-playbook",
+    "title": "Use the federal incident response playbook",
+    "action": "Apply the standardized playbook or seek approval for a qualifying deviation",
+    "actor": "FCEB agency incident responders",
+    "when": "When planning and conducting in-scope incident and vulnerability response",
+    "scope": "FCEB information systems; agency-specific procedures may deviate only under the order’s stated conditions.",
+    "steps": [
+      {
+        "doc": "eo14028",
+        "title": "Executive Order 14028 · Improving the Nation’s Cybersecurity",
+        "issuer": "President",
+        "kind": "Directive",
+        "date": "2021-05-12",
+        "locator": "EO 14028 § 6(d)",
+        "url": "https://www.govinfo.gov/content/pkg/DCPD-202100401/html/DCPD-202100401.htm",
+        "quote": "Agencies with cybersecurity vulnerability or incident response procedures that deviate from the playbook may use such procedures only after consulting with the Director of OMB and the APNSA and demonstrating that these procedures meet or exceed the standards proposed in the playbook.",
+        "relation": "Conditions use of agency procedures that deviate from the federal playbook."
+      },
+      {
+        "doc": "cisa-playbook",
+        "title": "Federal Government Cybersecurity Incident and Vulnerability Response Playbooks",
+        "issuer": "CISA",
+        "kind": "Guidance",
+        "date": "2021-11-16",
+        "locator": "Introduction",
+        "url": "https://www.cisa.gov/sites/default/files/2024-08/Federal_Government_Cybersecurity_Incident_and_Vulnerability_Response_Playbooks_508C.pdf",
+        "quote": "Standard vulnerability management programs include phases for identifying, analyzing, remediating, and reporting vulnerabilities.",
+        "relation": "Describes the vulnerability response process; the playbook provides operational detail rather than replacing the executive order."
+      }
+    ]
+  },
+  {
+    "id": "eo-network-policy",
+    "title": "Align cybersecurity investments and priorities",
+    "action": "Align policy and priorities for visibility and controls",
+    "actor": "Agency leadership",
+    "when": "When setting agency policy and investments",
+    "scope": "EO 14144 as amended by EO 14306; sections 1–7 generally exclude NSS and certain DoD and Intelligence Community debilitating impact systems, subject to the order’s express exception.",
+    "steps": [
+      {
+        "doc": "eo14306",
+        "title": "Executive Order 14306 · Sustaining Select Efforts To Strengthen the Nation’s Cybersecurity",
+        "issuer": "President",
+        "kind": "Directive",
+        "date": "2025-06-06",
+        "locator": "EO 14306 § 2(f), replacing EO 14144 § 7",
+        "url": "https://www.govinfo.gov/content/pkg/DCPD-202500669/html/DCPD-202500669.htm",
+        "quote": "Agencies' policies must align investments and priorities to improve network visibility and security controls to reduce cyber risks.",
+        "relation": "This is the replacement section 7 text, quoted from the amending order. It is a policy direction, not a specific technical control."
+      },
+      {
+        "doc": "eo14306",
+        "title": "Executive Order 14306 · Sustaining Select Efforts To Strengthen the Nation’s Cybersecurity",
+        "issuer": "President",
+        "kind": "Directive",
+        "date": "2025-06-06",
+        "locator": "EO 14306 § 2(g), replacing EO 14144 § 8(a)",
+        "url": "https://www.govinfo.gov/content/pkg/DCPD-202500669/html/DCPD-202500669.htm",
+        "quote": "Except as specifically provided for in subsection 4(f) of this order, sections 1 through 7 of this order shall not apply to Federal information systems that are NSS or are otherwise identified by the Department of Defense or the Intelligence Community as debilitating impact systems.",
+        "relation": "Defines the amended order’s scope and exception."
+      }
+    ]
+  }
+]

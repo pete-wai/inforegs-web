@@ -1,26 +1,26 @@
 # Coverage review
 
-Reviewed November 27, 2026. This edition does **not** meet a gate requiring exhaustive government-wide civilian coverage. It is a source-linked starting set of selected system duties. A statement of complete coverage would require a documented, provision-level inventory of applicable current authorities, dispositions for each provision, and independent source and applicability review. The present records and this review do not supply that evidence.
+This is a working edition for federal civilian system owners, reviewed November 27, 2026. Publication of the exhaustive edition remains on hold. The statutory register, current issuer catalogs, and InfoRegs acquisition records have different scopes. Inclusion of an instrument in the site means that at least one relevant passage was identified and reviewed.
 
-## What was reconciled
+## Evidence available
 
-The adjacent offline archive at `/Volumes/ssd-2tb/codex/inforegs` is a one-time collection, not a current-law service. Its October 23 collection report records 6,947 acquired URL/content-version records representing 5,905 unique payloads. It reports 6,154 failed URL records and incomplete historical OMB, NIST, oversight, and other coverage. Its conversion ledger reports 5,905 readable derivatives, but just 215 of 389,067 converted units independently source-reviewed; readable text is not proof of accuracy or applicability. The local requirements register, reviewed November 27, identifies its own scope as selected cross-agency duties and expressly says broader privacy, accessibility, records, identity, cloud, cryptography, executive-order, and other CISA directive requirements still need provision-level review.
+- The [statutory review](statutes.md) identifies the House Code release point and the specific provisions examined for information resources, public data, privacy, accessibility, investment and security.
+- The [OMB memorandum review](omb.md) records rescissions, partial supersessions, scope and open provisions. The authority map shows the separate statutory basis for OMB policy and Commerce standards.
+- The [CISA review](cisa.md) records the live active-list reconciliation, including a directive that remains listed despite its reporting obligations being confined to past fiscal years.
+- The [presidential authority review](executive.md) distinguishes the text of executive orders from amendments and implementing instruments.
+- The [archive inventory](inventory.md) reconciles acquired versions, unavailable candidates and original archive exclusions across 11 source families. It retains source metadata. A URL match cannot determine present legal effect.
+- The [passage comparison](passages.md) records textual matches and manual extraction checks. Applicability, current status and completeness require additional judgments.
 
-The House Code page for [44 U.S.C. § 3554](https://uscode.house.gov/us/usc/119-142/t44/s3554/) identifies its release point as Public Law 119-142, November 10, 2026. NIST’s [SP 800-53B catalog](https://csrc.nist.gov/pubs/sp/800/53/b/upd1/final) identifies its August 2025 release as making no baseline changes. NIST’s current catalog identifies [FIPS 201-3](https://csrc.nist.gov/pubs/fips/201-3/final) as superseding 201-2 and [FIPS 140-3](https://csrc.nist.gov/pubs/fips/140-3/final) as superseding 140-2. These checks establish particular versions, not an exhaustive catalog reconciliation.
+## Open before an exhaustive release
 
-## Concrete work remaining
+| Family | Remaining provision-level review |
+|---|---|
+| OMB | Historical memoranda still in force, partial amendments, and remaining operative provisions and exceptions in current policy. The current OMB listing alone cannot resolve applicability of earlier memoranda. |
+| Statutes and regulations | PRA collection exceptions and procedures, open-data inventory qualifications, FOIA publication categories, acquisition and investment triggers, records disposition and privacy duties. |
+| Technical standards | Applicability of supporting identity, cryptographic validation, supply-chain and CUI publications under each invoking authority. A reference to a catalog does not select every control. |
+| Directives and executive orders | Provision-level completeness, annexes, scope of individual emergency actions, and outstanding presidential dispositions. |
+| Cloud and procurement | Remaining government-wide cloud authorization, reuse and monitoring duties, and the circumstances that make a clause operative for a contractor. |
 
-- Reconcile all current OMB cybersecurity, privacy, identity, cloud, records and accessibility memoranda, including amendments, rescissions, implementation dates and agency exceptions. The local register reports M-26-14 rescinded M-21-31; any remaining entry that presents M-21-31 as current needs correction.
-- Reconcile CISA binding operational and emergency directives against the current CISA catalog, including BOD 26-04’s scope, implementation phases and deadlines, and other applicable directives. A general statutory remediation process alone does not cover directive-specific obligations.
-- Complete the [E-Government Act § 208](https://www.govinfo.gov/content/pkg/PLAW-107publ347/html/PLAW-107publ347.htm) privacy impact assessment triggers, CIO review and publication qualifications; reconcile Privacy Act, breach and OMB privacy guidance provision by provision.
-- Review records schedules, Federal Records Act duties, NARA guidance, litigation holds and preservation obligations; apply accessibility standards and exceptions to each relevant development, procurement, maintenance and use context.
-- Complete cloud and FedRAMP statutory and policy requirements, including scope, authorization reuse, monitoring and agency-specific obligations. Confirm changes and statutory sunset dates before relying on a particular provision.
-- Reconcile PIV and broader digital identity policy, authentication requirements, FIPS 140-3 validation and transition rules, encryption policies, and relevant NIST supporting specifications. A cryptographic module entry does not establish that encryption is required in every circumstance or that any particular module is validated.
-- Complete supply-chain provisions, covered procurement actions, applicable exclusion and removal orders, FAR requirements, and current implementing policy. A general compliance duty does not identify which orders apply to an agency or system.
-- Complete CUI categories and marking, dissemination, decontrol, training, records and contract obligations. The rule distinguishes federal systems operated on an agency’s behalf from non-federal systems; CUI Specified may have requirements beyond CUI Basic. Check incorporated NIST editions and contract clauses for the actual system.
-- Reconcile other cross-cutting information policy duties, including PRA, public information, data management, acquisition, accessibility, retention, continuity and incident reporting, and all current amendments. The existence of source material in the archive is not a disposition of its provisions.
-- Conduct independent source review of each excerpt and applicability statement, test the links and version dates, and document systematic catalog search methods and negative findings. Resolve missing originals or record them as gaps rather than silently treating them as absent requirements.
+The underlying archive includes unavailable records and mirrors. Its October report counted 5,905 distinct payloads across all families, including oversight material. That number measures archived bytes with distinct checksums. It cannot serve as a count of legal instruments or duties.
 
-## Boundaries and exclusions
-
-This review concerns cross-agency civilian federal systems. Agency-specific policy, contracts, authorization conditions, sector-specific laws and individual system facts can impose additional duties. National security systems follow separate authorities and have provision-specific exclusions or discretionary treatment; they are not comprehensively covered. Oversight findings and NIST guidance are not automatically generally binding legal requirements. Historic editions are context unless a current authority incorporates or applies them. Current status and applicability must be verified for a decision; archive capture dates, source publication dates, effective dates and deadlines are distinct.
+Separate national security regimes, agency-specific policies and contract-specific determinations fall outside this edition. The site retains a qualification when a generally applicable civilian authority has a national security exception or a contractor trigger.

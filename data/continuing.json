@@ -1,0 +1,191 @@
+[
+  {
+    "id": "edr-deployment",
+    "title": "Coordinate endpoint detection deployment",
+    "action": "Coordinate deployments with CISA to align with its technical reference architecture and gather appropriate endpoint data.",
+    "actor": "Agency security officials",
+    "when": "During current and future EDR deployments.",
+    "scope": "Agencies within M-22-01, which excludes the Department of Defense and intelligence community agencies; assess applicable CISA architecture and implementation requirements.",
+    "steps": [
+      {
+        "doc": "m2201",
+        "title": "OMB M-22-01: Improving Detection of Cybersecurity Vulnerabilities and Incidents on Federal Government Systems through Endpoint Detection and Response",
+        "issuer": "OMB",
+        "kind": "Policy",
+        "date": "2021-10-08",
+        "locator": "Agency EDR Implementation Responsibilities, p. 2",
+        "url": "https://www.whitehouse.gov/wp-content/uploads/2021/10/M-22-01.pdf",
+        "quote": "Coordinate with CISA for current and future EDR solution deployments to confirm that the solution aligns with CISA’s technical reference architecture and appropriate data is gathered from the widest number of endpoints.",
+        "relation": "Specifies deployment coordination and coverage."
+      }
+    ]
+  },
+  {
+    "id": "edr-access",
+    "title": "Enable coordinated endpoint response",
+    "action": "Provide CISA access to current and future EDR solutions for threat hunting and response.",
+    "actor": "Agency security officials",
+    "when": "During deployment and ongoing operation.",
+    "scope": "Agencies within M-22-01, which excludes the Department of Defense and intelligence community agencies; assess applicable CISA architecture and implementation requirements.",
+    "steps": [
+      {
+        "doc": "m2201",
+        "title": "OMB M-22-01: Improving Detection of Cybersecurity Vulnerabilities and Incidents on Federal Government Systems through Endpoint Detection and Response",
+        "issuer": "OMB",
+        "kind": "Policy",
+        "date": "2021-10-08",
+        "locator": "Agency EDR Implementation Responsibilities, p. 2",
+        "url": "https://www.whitehouse.gov/wp-content/uploads/2021/10/M-22-01.pdf",
+        "quote": "provide CISA with access to their current and future EDR solutions to enable proactive threat hunting activities and a coordinated response to advanced threats",
+        "relation": "Specifies the access purpose; the full clause also addresses network access as appropriate."
+      }
+    ]
+  },
+  {
+    "id": "privacy-digital-access",
+    "title": "Offer digital Privacy Act requests",
+    "action": "Provide a digital option for an individual to request access to or consent to disclosure of their records.",
+    "actor": "Agency",
+    "when": "Ongoing; initial implementation deadline was one year after November 12, 2020.",
+    "scope": "Individual requests for access to or consent to disclosure of Privacy Act records; the memorandum does not govern third-party FOIA requests.",
+    "steps": [
+      {
+        "doc": "m2104",
+        "title": "OMB M-21-04: Modernizing Access to and Consent for Disclosure of Records Subject to the Privacy Act",
+        "issuer": "OMB",
+        "kind": "Policy",
+        "date": "2020-11-12",
+        "locator": "Agency Responsibilities, p. 2",
+        "url": "https://www.whitehouse.gov/wp-content/uploads/2020/11/M-21-04.pdf",
+        "quote": "Agencies must provide a digital service option to ensure that individuals have the ability to digitally request access to or consent to disclosure of their records.",
+        "relation": "Requires a digital option alongside paper or in-person options."
+      }
+    ]
+  },
+  {
+    "id": "privacy-identity-check",
+    "title": "Verify remote requesters",
+    "action": "Establish identity-proofing and authentication requirements for remote Privacy Act requests.",
+    "actor": "Agency privacy and identity officials",
+    "when": "When accepting a covered remote access or consent request.",
+    "scope": "Individual requests for access to or consent to disclosure of Privacy Act records; the memorandum does not govern third-party FOIA requests.",
+    "steps": [
+      {
+        "doc": "m2104",
+        "title": "OMB M-21-04: Modernizing Access to and Consent for Disclosure of Records Subject to the Privacy Act",
+        "issuer": "OMB",
+        "kind": "Policy",
+        "date": "2020-11-12",
+        "locator": "Additional Guidance § 3, p. 4",
+        "url": "https://www.whitehouse.gov/wp-content/uploads/2020/11/M-21-04.pdf",
+        "quote": "agencies shall establish requirements to verify the identity of the individual making the request through remote identity-proofing and authentication processes.",
+        "relation": "Requires a verification process consistent with OMB guidance and NIST standards."
+      }
+    ]
+  },
+  {
+    "id": "icam-governance",
+    "title": "Govern enterprise identity and access",
+    "action": "Designate an integrated agency-wide identity, credential and access management governance structure.",
+    "actor": "Agency",
+    "when": "Maintain as part of enterprise risk management.",
+    "scope": "Agency enterprise identity and access management; M-19-17 excludes national security systems and § V.5 is superseded by M-26-18 § I.C.",
+    "steps": [
+      {
+        "doc": "m1917",
+        "title": "Enabling Mission Delivery through Improved Identity, Credential, and Access Management",
+        "issuer": "OMB",
+        "kind": "Policy",
+        "date": "2019-05-21",
+        "locator": "§ IV, Governance ¶ 1, p. 5",
+        "url": "https://www.whitehouse.gov/wp-content/uploads/2019/05/M-19-17.pdf",
+        "quote": "Each agency shall designate an integrated agency-wide ICAM office, team, or other governance structure",
+        "relation": "Establishes governance responsibility; the sentence continues with its enterprise risk-management purpose."
+      }
+    ]
+  },
+  {
+    "id": "icam-roadmap",
+    "title": "Maintain an enterprise ICAM roadmap",
+    "action": "Define and maintain a comprehensive enterprise ICAM policy, process and technology roadmap.",
+    "actor": "Agency",
+    "when": "Maintain in line with agency authorities and mission needs.",
+    "scope": "Agency enterprise identity and access management; M-19-17 excludes national security systems and § V.5 is superseded by M-26-18 § I.C.",
+    "steps": [
+      {
+        "doc": "m1917",
+        "title": "Enabling Mission Delivery through Improved Identity, Credential, and Access Management",
+        "issuer": "OMB",
+        "kind": "Policy",
+        "date": "2019-05-21",
+        "locator": "§ IV, Governance ¶ 2, p. 6",
+        "url": "https://www.whitehouse.gov/wp-content/uploads/2019/05/M-19-17.pdf",
+        "quote": "Each agency shall define and maintain a single comprehensive ICAM policy, process, and technology solution roadmap, consistent with agency authorities and operational mission needs.",
+        "relation": "Requires the roadmap; the following sentence specifies alignment and coverage."
+      }
+    ]
+  },
+  {
+    "id": "piv-signatures",
+    "title": "Enable PIV digital signatures",
+    "action": "Require and implement the digital signature capability of PIV credentials.",
+    "actor": "Agency",
+    "when": "When implementing PIV capabilities.",
+    "scope": "Agency enterprise identity and access management; M-19-17 excludes national security systems and § V.5 is superseded by M-26-18 § I.C.",
+    "steps": [
+      {
+        "doc": "m1917",
+        "title": "Enabling Mission Delivery through Improved Identity, Credential, and Access Management",
+        "issuer": "OMB",
+        "kind": "Policy",
+        "date": "2019-05-21",
+        "locator": "§ III ¶ 5, p. 5",
+        "url": "https://www.whitehouse.gov/wp-content/uploads/2019/05/M-19-17.pdf",
+        "quote": "Agencies shall require and implement the use of the PIV credential digital signature capability.",
+        "relation": "Specifies the PIV digital-signature requirement; agency handling of non-PIV users is separately addressed."
+      }
+    ]
+  },
+  {
+    "id": "breach-harm",
+    "title": "Assess harm from PII breach",
+    "action": "Conduct and document a risk-of-harm assessment for potentially affected individuals.",
+    "actor": "Senior agency official for privacy",
+    "when": "When responding to a breach.",
+    "scope": "Federal agency breaches of personally identifiable information; notification and response depend on the facts and applicable law.",
+    "steps": [
+      {
+        "doc": "m1712",
+        "title": "OMB M-17-12: Preparing for and Responding to a Breach of Personally Identifiable Information",
+        "issuer": "OMB",
+        "kind": "Policy",
+        "date": "2017-01-03",
+        "locator": "§ VII.E.1, p. 20",
+        "url": "https://www.whitehouse.gov/wp-content/uploads/legacy_drupal_files/omb/memoranda/2017/m-17-12_0.pdf",
+        "quote": "the SAOP, in coordination with the breach response team when applicable, shall conduct and document an assessment of the risk of harm to individuals potentially affected by a breach.",
+        "relation": "Requires documented assessment; the memo specifies factors to consider."
+      }
+    ]
+  },
+  {
+    "id": "breach-oversight-notice",
+    "title": "Coordinate breach oversight notifications",
+    "action": "Coordinate appropriate timely notification to law enforcement, inspectors general and general counsel.",
+    "actor": "SAOP and designated agency officials",
+    "when": "When notification is appropriate during breach response.",
+    "scope": "Federal agency breaches of personally identifiable information; notification and response depend on the facts and applicable law.",
+    "steps": [
+      {
+        "doc": "m1712",
+        "title": "OMB M-17-12: Preparing for and Responding to a Breach of Personally Identifiable Information",
+        "issuer": "OMB",
+        "kind": "Policy",
+        "date": "2017-01-03",
+        "locator": "§ VII.D.2, p. 19",
+        "url": "https://www.whitehouse.gov/wp-content/uploads/legacy_drupal_files/omb/memoranda/2017/m-17-12_0.pdf",
+        "quote": "the SAOP shall coordinate with the identified agency officials to ensure that law enforcement and Offices of Inspectors General and General Counsel receive timely notification when notification is appropriate.",
+        "relation": "Sets coordination responsibility; other incident reporting duties may also apply."
+      }
+    ]
+  }
+]

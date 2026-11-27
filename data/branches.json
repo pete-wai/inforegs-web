@@ -9,7 +9,7 @@
     "steps": [
       {
         "doc": "44usc3554",
-        "title": "Federal agency responsibilities",
+        "title": "44 U.S.C. § 3554 · Federal agency responsibilities",
         "issuer": "Congress",
         "kind": "Law",
         "date": "2014-12-18",
@@ -118,7 +118,7 @@
       },
       {
         "doc": "44usc3554",
-        "title": "Federal agency responsibilities",
+        "title": "44 U.S.C. § 3554 · Federal agency responsibilities",
         "issuer": "Congress",
         "kind": "Law",
         "date": "2014-12-18",
@@ -302,8 +302,8 @@
         "relation": "Makes specified records disposition authorizations mandatory, subject to the statute’s qualifications."
       },
       {
-        "doc": "36cfr123610",
-        "title": "Electronic Records Management",
+        "doc": "36cfr1236",
+        "title": "36 CFR Part 1236 · Electronic records management",
         "issuer": "NARA",
         "kind": "Rule",
         "date": "2009-10-02",
@@ -335,7 +335,7 @@
       },
       {
         "doc": "far39203",
-        "title": "Acquisition of Information Technology",
+        "title": "FAR 39.203 · Applicability",
         "issuer": "FAR Council",
         "kind": "Rule",
         "date": "2026-03-13",
@@ -389,7 +389,7 @@
       },
       {
         "doc": "nist800144",
-        "title": "Guidelines on Security and Privacy in Public Cloud Computing",
+        "title": "NIST SP 800-144 · Guidelines on Security and Privacy in Public Cloud Computing",
         "issuer": "NIST",
         "kind": "Guidance",
         "date": "2011-12-01",
@@ -410,7 +410,7 @@
     "steps": [
       {
         "doc": "44usc3554",
-        "title": "Federal agency responsibilities",
+        "title": "44 U.S.C. § 3554 · Federal agency responsibilities",
         "issuer": "Congress",
         "kind": "Law",
         "date": "2014-12-18",
@@ -421,7 +421,7 @@
       },
       {
         "doc": "far39106",
-        "title": "Acquisition of Information Technology",
+        "title": "FAR 39.106 · Contract clause",
         "issuer": "FAR Council",
         "kind": "Rule",
         "date": "2026-03-13",

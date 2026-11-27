@@ -1,10 +1,10 @@
 # CISA directive reconciliation
 
-Reviewed November 27, 2026. CISA's live directives index returned HTTP 403 to the browsing tool. The preserved official CISA index at `inforegs/sources/originals/cisa/CISA/undated/Directives--0351aff8bdb2fc8f.html` exposes only the first page of its listing; the adjacent archive's catalog and downloaded original pages were used to identify and inspect additional documents. Those captures were retrieved October 13, 2026, so this is **not a verified complete current active catalog**. CISA may have issued, revised, closed, or revoked directives after that date. Live status must be checked before treating these entries as an exhaustive compliance register.
+On November 27, 2026 the three-page live Active Directives listing was retrieved and checked. The first retrieval method returned HTTP 403; a later request succeeded. The live reconciliation at the end of this note supersedes the initial archive-only status assessment.
 
 The dataset records selected operative passages, not every duty or full implementation detail. In particular, agency applicability, device lists, implementation guidance, current reporting channels, deadlines, and revision histories require review of each directive and any supplemental direction. Original due dates are not prospective deadlines. No conclusion that a prior one-time obligation has been satisfied follows from a passed date.
 
-## Disposition
+## Preliminary archive disposition
 
 - BOD 26-04 is included in `branches.json`; it expressly revokes BODs 19-02 and 22-01. BOD 15-01 and 16-01 are labeled revoked in their preserved CISA pages and excluded.
 - BODs 16-02, 17-01, 18-01, 18-02, 20-01, 23-01, 23-02, 25-01, and 26-02 have entries in `directives.json`. BOD 16-02 depends on technical annexes; identify and verify current annexes separately. BOD 16-03 concerns FY 2016 and FY 2017 reporting and provides no identified continuing duty; excluded as time-limited, without representing it formally revoked.

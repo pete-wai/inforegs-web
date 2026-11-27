@@ -7,10 +7,50 @@
     "when": "When defining the system and before selecting its control baseline.",
     "scope": "For covered civilian systems. Check the exclusions in FIPS 199 for classified information and national security systems. The year on a source identifies its enactment or edition. Earlier technical publications can be incorporated by a later circular.",
     "steps": [
-      {"doc":"44usc3504","title":"44 U.S.C. § 3504 · Authority and functions of Director","issuer":"Congress","kind":"Law","date":"1995-05-22","locator":"§ 3504(a)(1)(A)","url":"https://uscode.house.gov/us/usc/119-142/t44/s3504/","quote":"develop, coordinate and oversee the implementation of Federal information resources management policies, principles, standards, and guidelines","relation":"The Paperwork Reduction Act gives OMB’s Director responsibility for government-wide information resources policy. Section 9 of A-130 lists the Act among the circular’s authorities."},
-      {"doc":"a130","title":"OMB Circular A-130 · Managing Information as a Strategic Resource","issuer":"OMB","kind":"Policy","date":"2016-07","locator":"Appendix I, § 4(a)(2)","url":"https://www.archives.gov/files/records-mgmt/pdf/a130revised.pdf","quote":"Categorize information and information systems, in accordance with FIPS Publication 199 and NIST SP 800-60","relation":"OMB names both publications in the same requirement. The paragraph also directs agencies to consider adverse security and privacy impacts."},
-      {"doc":"fips199","title":"FIPS 199 · Standards for Security Categorization of Federal Information and Information Systems","issuer":"NIST","kind":"Standard","date":"2004-02","locator":"§ 3, Security Categorization Applied to Information Systems, p. 4","url":"https://nvlpubs.nist.gov/nistpubs/FIPS/NIST.FIPS.199.pdf","quote":"must consider the security categories of all information types resident on the information system","relation":"FIPS 199 specifies how to derive the system category. Use the highest applicable impact for each of confidentiality, integrity, and availability."},
-      {"doc":"sp800-60v1","title":"NIST SP 800-60 Vol. 1 Rev. 1 · Guide for Mapping Types of Information and Information Systems to Security Categories","issuer":"NIST","kind":"Guidance","date":"2008-08","locator":"§ 4.1, Step 1, p. 14","url":"https://nvlpubs.nist.gov/nistpubs/Legacy/SP/nistspecialpublication800-60v1r1.pdf","quote":"agencies shall identify all of the applicable information types that are representative of input, stored, processed, and/or output data from each system","relation":"The guide supplies the mapping method that A-130 names alongside FIPS 199."}
+      {
+        "doc": "44usc3504",
+        "title": "44 U.S.C. § 3504 · Authority and functions of Director",
+        "issuer": "Congress",
+        "kind": "Law",
+        "date": "1995-05-22",
+        "locator": "§ 3504(a)(1)(A)",
+        "url": "https://uscode.house.gov/us/usc/119-142/t44/s3504/",
+        "quote": "develop, coordinate and oversee the implementation of Federal information resources management policies, principles, standards, and guidelines",
+        "relation": "The Paperwork Reduction Act gives OMB’s Director responsibility for government-wide information resources policy. Section 9 of A-130 lists the Act among the circular’s authorities."
+      },
+      {
+        "doc": "a130",
+        "title": "OMB Circular A-130 · Managing Information as a Strategic Resource",
+        "issuer": "OMB",
+        "kind": "Policy",
+        "date": "2016-07",
+        "locator": "Appendix I, § 4(a)(2)",
+        "url": "https://www.archives.gov/files/records-mgmt/pdf/a130revised.pdf",
+        "quote": "Categorize information and information systems, in accordance with FIPS Publication 199 and NIST SP 800-60",
+        "relation": "OMB names both publications in the same requirement. The paragraph also directs agencies to consider adverse security and privacy impacts."
+      },
+      {
+        "doc": "fips199",
+        "title": "FIPS 199 · Standards for Security Categorization of Federal Information and Information Systems",
+        "issuer": "NIST",
+        "kind": "Standard",
+        "date": "2004-02",
+        "locator": "§ 3, Security Categorization Applied to Information Systems, p. 4",
+        "url": "https://nvlpubs.nist.gov/nistpubs/FIPS/NIST.FIPS.199.pdf",
+        "quote": "must consider the security categories of all information types resident on the information system",
+        "relation": "FIPS 199 specifies how to derive the system category. Use the highest applicable impact for each of confidentiality, integrity, and availability."
+      },
+      {
+        "doc": "sp800-60v1",
+        "title": "NIST SP 800-60 Vol. 1 Rev. 1 · Guide for Mapping Types of Information and Information Systems to Security Categories",
+        "issuer": "NIST",
+        "kind": "Guidance",
+        "date": "2008-08",
+        "locator": "§ 4.1, Step 1, p. 14",
+        "url": "https://nvlpubs.nist.gov/nistpubs/Legacy/SP/nistspecialpublication800-60v1r1.pdf",
+        "quote": "agencies shall identify all of the applicable information types that are representative of input, stored, processed, and/or output data from each system",
+        "relation": "The guide supplies the mapping method that A-130 names alongside FIPS 199."
+      }
     ]
   }
 ]

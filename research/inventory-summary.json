@@ -1,0 +1,53 @@
+{
+  "families": {
+    "accessibility": {
+      "acquired_version:mapped_candidate": 8,
+      "acquired_version:outstanding": 9,
+      "failed_candidate:outstanding": 3
+    },
+    "acquisition": {
+      "acquired_version:outstanding": 1
+    },
+    "cisa": {
+      "acquired_version:mapped_candidate": 34,
+      "acquired_version:outstanding": 55,
+      "failed_candidate:outstanding": 3
+    },
+    "executive": {
+      "acquired_version:outstanding": 65,
+      "excluded_candidate:archive_exclusion": 20
+    },
+    "fedramp": {
+      "acquired_version:outstanding": 575,
+      "excluded_candidate:archive_exclusion": 15
+    },
+    "legislation": {
+      "acquired_version:mapped_candidate": 2,
+      "acquired_version:outstanding": 37
+    },
+    "nara": {
+      "acquired_version:outstanding": 57
+    },
+    "nist": {
+      "acquired_version:mapped_candidate": 7,
+      "acquired_version:outstanding": 1436,
+      "excluded_candidate:archive_exclusion": 27,
+      "failed_candidate:outstanding": 9
+    },
+    "omb": {
+      "acquired_version:mapped_candidate": 7,
+      "acquired_version:outstanding": 2214,
+      "excluded_candidate:archive_exclusion": 661,
+      "failed_candidate:outstanding": 133
+    },
+    "regulations": {
+      "acquired_version:outstanding": 94
+    },
+    "uscode": {
+      "acquired_version:outstanding": 98,
+      "failed_candidate:outstanding": 2
+    }
+  },
+  "total": 5572,
+  "mapping": "Normalized exact URL match only; candidate mapping is not provision completeness or current-force review."
+}

@@ -4,7 +4,7 @@ Reviewed 2026-11-27 against the official sources below. This is a targeted revie
 
 ## Finding: rescinded logging policy
 
-The initial `logging` record in `data/branches.json` treated M-21-31 and its event logging tiers as current. [OMB M-26-14](https://www.whitehouse.gov/wp-content/uploads/2026/05/M-26-14-Ensuring-Effective-and-Efficient-Agency-Logging-and-Network-Visibility-to-Defend-Against-Evolving-Cyber-Threats.pdf), issued May 22, 2026, expressly rescinds M-21-31 immediately and establishes a replacement framework. The record should use M-26-14 and its own scope and requirements. Reported to the data author and project lead.
+The initial `logging` record in `data/branches.json` treated M-21-31 and its event logging tiers as current. [OMB M-26-14](https://www.whitehouse.gov/wp-content/uploads/2026/05/M-26-14-Ensuring-Effective-and-Efficient-Agency-Logging-and-Network-Visibility-to-Defend-Against-Evolving-Cyber-Threats.pdf), issued May 22, 2026, expressly rescinds M-21-31 immediately and establishes a replacement framework. The revised record now cites M-26-14 and its scope, requirements, and deadlines.
 
 ## Checks completed
 

@@ -394,7 +394,7 @@
   {
     "file": "branches.json",
     "activity": "records",
-    "doc": "36cfr123610",
+    "doc": "36cfr1236",
     "locator": "36 C.F.R. § 1236.10",
     "url": "https://www.ecfr.gov/current/title-36/section-1236.10",
     "quote": "Agencies must incorporate controls into the electronic information system or integrate them into a recordkeeping system that is external to the information system itself (see § 1236.20 of this part).",
@@ -809,6 +809,132 @@
       "status": 200,
       "final_url": "https://www.acquisition.gov/far/52.239-1",
       "type": "html"
+    }
+  },
+  {
+    "file": "continuing.json",
+    "activity": "edr-deployment",
+    "doc": "m2201",
+    "locator": "Agency EDR Implementation Responsibilities, p. 2",
+    "url": "https://www.whitehouse.gov/wp-content/uploads/2021/10/M-22-01.pdf",
+    "quote": "Coordinate with CISA for current and future EDR solution deployments to confirm that the solution aligns with CISA’s technical reference architecture and appropriate data is gathered from the widest number of endpoints.",
+    "result": "matched",
+    "source": {
+      "status": 200,
+      "final_url": "https://www.whitehouse.gov/wp-content/uploads/2021/10/M-22-01.pdf",
+      "type": "pdf"
+    }
+  },
+  {
+    "file": "continuing.json",
+    "activity": "edr-access",
+    "doc": "m2201",
+    "locator": "Agency EDR Implementation Responsibilities, p. 2",
+    "url": "https://www.whitehouse.gov/wp-content/uploads/2021/10/M-22-01.pdf",
+    "quote": "provide CISA with access to their current and future EDR solutions to enable proactive threat hunting activities and a coordinated response to advanced threats",
+    "result": "matched",
+    "source": {
+      "status": 200,
+      "final_url": "https://www.whitehouse.gov/wp-content/uploads/2021/10/M-22-01.pdf",
+      "type": "pdf"
+    }
+  },
+  {
+    "file": "continuing.json",
+    "activity": "privacy-digital-access",
+    "doc": "m2104",
+    "locator": "Agency Responsibilities, p. 2",
+    "url": "https://www.whitehouse.gov/wp-content/uploads/2020/11/M-21-04.pdf",
+    "quote": "Agencies must provide a digital service option to ensure that individuals have the ability to digitally request access to or consent to disclosure of their records.",
+    "result": "matched",
+    "source": {
+      "status": 200,
+      "final_url": "https://www.whitehouse.gov/wp-content/uploads/2020/11/M-21-04.pdf",
+      "type": "pdf"
+    }
+  },
+  {
+    "file": "continuing.json",
+    "activity": "privacy-identity-check",
+    "doc": "m2104",
+    "locator": "Additional Guidance § 3, p. 4",
+    "url": "https://www.whitehouse.gov/wp-content/uploads/2020/11/M-21-04.pdf",
+    "quote": "agencies shall establish requirements to verify the identity of the individual making the request through remote identity-proofing and authentication processes.",
+    "result": "unmatched",
+    "source": {
+      "status": 200,
+      "final_url": "https://www.whitehouse.gov/wp-content/uploads/2020/11/M-21-04.pdf",
+      "type": "pdf"
+    }
+  },
+  {
+    "file": "continuing.json",
+    "activity": "icam-governance",
+    "doc": "m1917",
+    "locator": "§ IV, Governance ¶ 1, p. 5",
+    "url": "https://www.whitehouse.gov/wp-content/uploads/2019/05/M-19-17.pdf",
+    "quote": "Each agency shall designate an integrated agency-wide ICAM office, team, or other governance structure",
+    "result": "matched",
+    "source": {
+      "status": 200,
+      "final_url": "https://www.whitehouse.gov/wp-content/uploads/2019/05/M-19-17.pdf",
+      "type": "pdf"
+    }
+  },
+  {
+    "file": "continuing.json",
+    "activity": "icam-roadmap",
+    "doc": "m1917",
+    "locator": "§ IV, Governance ¶ 2, p. 6",
+    "url": "https://www.whitehouse.gov/wp-content/uploads/2019/05/M-19-17.pdf",
+    "quote": "Each agency shall define and maintain a single comprehensive ICAM policy, process, and technology solution roadmap, consistent with agency authorities and operational mission needs.",
+    "result": "matched",
+    "source": {
+      "status": 200,
+      "final_url": "https://www.whitehouse.gov/wp-content/uploads/2019/05/M-19-17.pdf",
+      "type": "pdf"
+    }
+  },
+  {
+    "file": "continuing.json",
+    "activity": "piv-signatures",
+    "doc": "m1917",
+    "locator": "§ III ¶ 5, p. 5",
+    "url": "https://www.whitehouse.gov/wp-content/uploads/2019/05/M-19-17.pdf",
+    "quote": "Agencies shall require and implement the use of the PIV credential digital signature capability.",
+    "result": "matched",
+    "source": {
+      "status": 200,
+      "final_url": "https://www.whitehouse.gov/wp-content/uploads/2019/05/M-19-17.pdf",
+      "type": "pdf"
+    }
+  },
+  {
+    "file": "continuing.json",
+    "activity": "breach-harm",
+    "doc": "m1712",
+    "locator": "§ VII.E.1, p. 20",
+    "url": "https://www.whitehouse.gov/wp-content/uploads/legacy_drupal_files/omb/memoranda/2017/m-17-12_0.pdf",
+    "quote": "the SAOP, in coordination with the breach response team when applicable, shall conduct and document an assessment of the risk of harm to individuals potentially affected by a breach.",
+    "result": "unmatched",
+    "source": {
+      "status": 200,
+      "final_url": "https://www.whitehouse.gov/wp-content/uploads/legacy_drupal_files/omb/memoranda/2017/m-17-12_0.pdf",
+      "type": "pdf"
+    }
+  },
+  {
+    "file": "continuing.json",
+    "activity": "breach-oversight-notice",
+    "doc": "m1712",
+    "locator": "§ VII.D.2, p. 19",
+    "url": "https://www.whitehouse.gov/wp-content/uploads/legacy_drupal_files/omb/memoranda/2017/m-17-12_0.pdf",
+    "quote": "the SAOP shall coordinate with the identified agency officials to ensure that law enforcement and Offices of Inspectors General and General Counsel receive timely notification when notification is appropriate.",
+    "result": "matched",
+    "source": {
+      "status": 200,
+      "final_url": "https://www.whitehouse.gov/wp-content/uploads/legacy_drupal_files/omb/memoranda/2017/m-17-12_0.pdf",
+      "type": "pdf"
     }
   },
   {
@@ -1340,6 +1466,132 @@
     "source": {
       "status": 200,
       "final_url": "https://www.cisa.gov/news-events/directives/ed-26-03-mitigate-vulnerabilities-cisco-sd-wan-systems",
+      "type": "html"
+    }
+  },
+  {
+    "file": "executive.json",
+    "activity": "piv-identity",
+    "doc": "hspd12",
+    "locator": "HSPD-12 ¶ 4",
+    "url": "https://georgewbush-whitehouse.archives.gov/news/releases/2004/08/text/20040827-8.html",
+    "quote": "the heads of executive departments and agencies shall have a program in place to ensure that identification issued by their departments and agencies to Federal employees and contractors meets the Standard.",
+    "result": "matched",
+    "source": {
+      "status": 200,
+      "final_url": "https://georgewbush-whitehouse.archives.gov/news/releases/2004/08/text/20040827-8.html",
+      "type": "html"
+    }
+  },
+  {
+    "file": "executive.json",
+    "activity": "piv-identity",
+    "doc": "m1917",
+    "locator": "§ III.2, p. 3",
+    "url": "https://www.whitehouse.gov/wp-content/uploads/2019/05/M-19-17.pdf",
+    "quote": "Agencies shall require PIV credentials (where applicable in accordance with OPM requirements) as the primary means of identification and authentication to Federal information systems and Federally controlled facilities and secured areas by Federal employees and contractors.",
+    "result": "matched",
+    "source": {
+      "status": 200,
+      "final_url": "https://www.whitehouse.gov/wp-content/uploads/2019/05/M-19-17.pdf",
+      "type": "pdf"
+    }
+  },
+  {
+    "file": "executive.json",
+    "activity": "piv-identity",
+    "doc": "fips201-3",
+    "locator": "§ 2.2, PDF p. 19",
+    "url": "https://nvlpubs.nist.gov/nistpubs/FIPS/NIST.FIPS.201-3.pdf",
+    "quote": "Federal departments and agencies SHALL use the credentialing eligibility standards issued by the Director of the Office of Personnel Management (OPM) and OMB.",
+    "result": "unmatched",
+    "source": {
+      "status": 200,
+      "final_url": "https://nvlpubs.nist.gov/nistpubs/FIPS/NIST.FIPS.201-3.pdf",
+      "type": "pdf"
+    }
+  },
+  {
+    "file": "executive.json",
+    "activity": "eo-mfa-encryption",
+    "doc": "eo14028",
+    "locator": "EO 14028 § 3(d)",
+    "url": "https://www.govinfo.gov/content/pkg/DCPD-202100401/html/DCPD-202100401.htm",
+    "quote": "Within 180 days of the date of this order, agencies shall adopt multi-factor authentication and encryption for data at rest and in transit, to the maximum extent consistent with Federal records laws and other applicable laws.",
+    "result": "matched",
+    "source": {
+      "status": 200,
+      "final_url": "https://www.govinfo.gov/content/pkg/DCPD-202100401/html/DCPD-202100401.htm",
+      "type": "html"
+    }
+  },
+  {
+    "file": "executive.json",
+    "activity": "eo-mfa-encryption",
+    "doc": "eo14028",
+    "locator": "EO 14028 § 3(d)(i)",
+    "url": "https://www.govinfo.gov/content/pkg/DCPD-202100401/html/DCPD-202100401.htm",
+    "quote": "Such agencies shall provide such reports every 60 days after the date of this order until the agency has fully adopted, agency-wide, multi-factor authentication and data encryption.",
+    "result": "matched",
+    "source": {
+      "status": 200,
+      "final_url": "https://www.govinfo.gov/content/pkg/DCPD-202100401/html/DCPD-202100401.htm",
+      "type": "html"
+    }
+  },
+  {
+    "file": "executive.json",
+    "activity": "eo-response-playbook",
+    "doc": "eo14028",
+    "locator": "EO 14028 § 6(d)",
+    "url": "https://www.govinfo.gov/content/pkg/DCPD-202100401/html/DCPD-202100401.htm",
+    "quote": "Agencies with cybersecurity vulnerability or incident response procedures that deviate from the playbook may use such procedures only after consulting with the Director of OMB and the APNSA and demonstrating that these procedures meet or exceed the standards proposed in the playbook.",
+    "result": "matched",
+    "source": {
+      "status": 200,
+      "final_url": "https://www.govinfo.gov/content/pkg/DCPD-202100401/html/DCPD-202100401.htm",
+      "type": "html"
+    }
+  },
+  {
+    "file": "executive.json",
+    "activity": "eo-response-playbook",
+    "doc": "cisa-playbook",
+    "locator": "Introduction",
+    "url": "https://www.cisa.gov/sites/default/files/2024-08/Federal_Government_Cybersecurity_Incident_and_Vulnerability_Response_Playbooks_508C.pdf",
+    "quote": "Standard vulnerability management programs include phases for identifying, analyzing, remediating, and reporting vulnerabilities.",
+    "result": "matched",
+    "source": {
+      "status": 200,
+      "final_url": "https://www.cisa.gov/sites/default/files/2024-08/Federal_Government_Cybersecurity_Incident_and_Vulnerability_Response_Playbooks_508C.pdf",
+      "type": "pdf"
+    }
+  },
+  {
+    "file": "executive.json",
+    "activity": "eo-network-policy",
+    "doc": "eo14306",
+    "locator": "EO 14306 § 2(f), replacing EO 14144 § 7",
+    "url": "https://www.govinfo.gov/content/pkg/DCPD-202500669/html/DCPD-202500669.htm",
+    "quote": "Agencies' policies must align investments and priorities to improve network visibility and security controls to reduce cyber risks.",
+    "result": "matched",
+    "source": {
+      "status": 200,
+      "final_url": "https://www.govinfo.gov/content/pkg/DCPD-202500669/html/DCPD-202500669.htm",
+      "type": "html"
+    }
+  },
+  {
+    "file": "executive.json",
+    "activity": "eo-network-policy",
+    "doc": "eo14306",
+    "locator": "EO 14306 § 2(g), replacing EO 14144 § 8(a)",
+    "url": "https://www.govinfo.gov/content/pkg/DCPD-202500669/html/DCPD-202500669.htm",
+    "quote": "Except as specifically provided for in subsection 4(f) of this order, sections 1 through 7 of this order shall not apply to Federal information systems that are NSS or are otherwise identified by the Department of Defense or the Intelligence Community as debilitating impact systems.",
+    "result": "matched",
+    "source": {
+      "status": 200,
+      "final_url": "https://www.govinfo.gov/content/pkg/DCPD-202500669/html/DCPD-202500669.htm",
       "type": "html"
     }
   },
@@ -2279,6 +2531,132 @@
       "status": 200,
       "final_url": "https://www.archives.gov/files/records-mgmt/pdf/a130revised.pdf",
       "type": "pdf"
+    }
+  },
+  {
+    "file": "statutes.json",
+    "activity": "pra-collection",
+    "doc": "44usc3507",
+    "locator": "§ 3507(a)(3)",
+    "url": "https://uscode.house.gov/us/usc/t44/s3507/",
+    "quote": "the agency has obtained from the Director a control number to be displayed upon the collection of information.",
+    "result": "matched",
+    "source": {
+      "status": 200,
+      "final_url": "https://uscode.house.gov/us/usc/t44/s3507/",
+      "type": "html"
+    }
+  },
+  {
+    "file": "statutes.json",
+    "activity": "irm-planning",
+    "doc": "44usc3506",
+    "locator": "§ 3506(b)(3)(A)",
+    "url": "https://uscode.house.gov/us/usc/t44/s3506/",
+    "quote": "ensure that information resources management operations and decisions are integrated with organizational planning, budget, financial management, human resources management, and program decisions",
+    "result": "matched",
+    "source": {
+      "status": 200,
+      "final_url": "https://uscode.house.gov/us/usc/t44/s3506/",
+      "type": "html"
+    }
+  },
+  {
+    "file": "statutes.json",
+    "activity": "open-data",
+    "doc": "44usc3506",
+    "locator": "§ 3506(b)(6)(B)",
+    "url": "https://uscode.house.gov/us/usc/t44/s3506/",
+    "quote": "make each public data asset of the agency available",
+    "result": "matched",
+    "source": {
+      "status": 200,
+      "final_url": "https://uscode.house.gov/us/usc/t44/s3506/",
+      "type": "html"
+    }
+  },
+  {
+    "file": "statutes.json",
+    "activity": "data-catalog",
+    "doc": "44usc3511",
+    "locator": "§ 3511(b)",
+    "url": "https://uscode.house.gov/us/usc/t44/s3511/",
+    "quote": "The head of each agency shall submit public data assets, or links to public data assets available online, as open Government data assets",
+    "result": "matched",
+    "source": {
+      "status": 200,
+      "final_url": "https://uscode.house.gov/us/usc/t44/s3511/",
+      "type": "html"
+    }
+  },
+  {
+    "file": "statutes.json",
+    "activity": "foia-reading-room",
+    "doc": "5usc552",
+    "locator": "§ 552(a)(2)",
+    "url": "https://uscode.house.gov/us/usc/t5/s552/",
+    "quote": "Each agency, in accordance with published rules, shall make available for public inspection in an electronic format",
+    "result": "matched",
+    "source": {
+      "status": 200,
+      "final_url": "https://uscode.house.gov/us/usc/t5/s552/",
+      "type": "html"
+    }
+  },
+  {
+    "file": "statutes.json",
+    "activity": "it-investment",
+    "doc": "40usc11312",
+    "locator": "§ 11312(a)",
+    "url": "https://uscode.house.gov/us/usc/t40/s11312/",
+    "quote": "the head of each executive agency shall design and implement in the executive agency a process for maximizing the value, and assessing and managing the risks, of the information technology acquisitions of the executive agency.",
+    "result": "matched",
+    "source": {
+      "status": 200,
+      "final_url": "https://uscode.house.gov/us/usc/t40/s11312/",
+      "type": "html"
+    }
+  },
+  {
+    "file": "statutes.json",
+    "activity": "idea-sites",
+    "doc": "idea",
+    "locator": "§ 3(a)(1)",
+    "url": "https://www.govinfo.gov/content/pkg/PLAW-115publ336/html/PLAW-115publ336.htm",
+    "quote": "is accessible to individuals with disabilities in accordance with section 508 of the Rehabilitation Act of 1973 (29 U.S.C. 794d);",
+    "result": "matched",
+    "source": {
+      "status": 200,
+      "final_url": "https://www.govinfo.gov/content/pkg/PLAW-115publ336/html/PLAW-115publ336.htm",
+      "type": "html"
+    }
+  },
+  {
+    "file": "statutes.json",
+    "activity": "idea-sites",
+    "doc": "section508standards",
+    "locator": "36 C.F.R. Part 1194, Appendix A, E205.4",
+    "url": "https://www.access-board.gov/ict/",
+    "quote": "Electronic content shall conform to Level A and Level AA Success Criteria and Conformance Requirements in WCAG 2.0 (incorporated by reference, see 702.10.1).",
+    "result": "matched",
+    "source": {
+      "status": 200,
+      "final_url": "https://www.access-board.gov/ict/",
+      "type": "html"
+    }
+  },
+  {
+    "file": "statutes.json",
+    "activity": "egov-pia",
+    "doc": "egov208",
+    "locator": "§ 208(b)(1)(B)(i)",
+    "url": "https://www.govinfo.gov/content/pkg/PLAW-107publ347/html/PLAW-107publ347.htm",
+    "quote": "conduct a privacy impact assessment",
+    "result": "matched",
+    "source": {
+      "status": 200,
+      "final_url": "https://www.govinfo.gov/content/pkg/PLAW-107publ347/html/PLAW-107publ347.htm",
+      "type": "html"
     }
   }
 ]

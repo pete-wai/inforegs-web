@@ -139,10 +139,21 @@
         "issuer": "Congress",
         "kind": "Law",
         "date": "2018-12-20",
-        "locator": "§ 3(a)(1), 44 U.S.C. § 3501 note",
-        "url": "https://uscode.house.gov/us/usc/t44/s3501/",
-        "quote": "is accessible to individuals with disabilities in accordance with section 508 of the Rehabilitation Act of 1973",
-        "relation": "One listed requirement for covered new or redesigned services; other criteria appear in § 3(a)."
+        "locator": "§ 3(a)(1)",
+        "url": "https://www.govinfo.gov/content/pkg/PLAW-115publ336/html/PLAW-115publ336.htm",
+        "quote": "is accessible to individuals with disabilities in accordance with section 508 of the Rehabilitation Act of 1973 (29 U.S.C. 794d);",
+        "relation": "Among the requirements for qualifying new and redesigned public digital services, subject to the introductory practicability qualification."
+      },
+      {
+        "doc": "section508standards",
+        "title": "Revised 508 Standards",
+        "issuer": "U.S. Access Board",
+        "kind": "Standard",
+        "date": "2017-01-18",
+        "locator": "36 C.F.R. Part 1194, Appendix A, E205.4",
+        "url": "https://www.access-board.gov/ict/",
+        "quote": "Electronic content shall conform to Level A and Level AA Success Criteria and Conformance Requirements in WCAG 2.0 (incorporated by reference, see 702.10.1).",
+        "relation": "Sets the applicable technical standard for covered content; scope and exceptions in the revised standards must be assessed."
       }
     ]
   },

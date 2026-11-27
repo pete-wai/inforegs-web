@@ -1,0 +1,77 @@
+{
+  "a130": {
+    "e5f90ad0cef3": {
+      "text": "2) Categorize information and information systems, in accordance with FIPS Publication 199 and NIST SP 800-60, considering potential adverse security and privacy impacts to organizational operations and assets, individuals, other organizations, and the Nation.",
+      "locator": "Appendix I, § 4(a)(2) (PDF page 41)",
+      "url": "https://www.archives.gov/files/records-mgmt/pdf/a130revised.pdf"
+    },
+    "a79385614ca4": {
+      "text": "It is important to achieve adequate security for Federal information and information systems and a consistent level of protection for such information and systems Government-wide. To meet this objective, agencies must select an appropriate set of security controls for their information systems that satisfies the minimum security requirements set forth in FIPS Publication 200. The security controls must include one of the three security control baselines from NIST SP 800-53 that are associated with the designated categorization (impact levels) of their information systems. The security control baselines define the set of minimum security controls for a low-impact, moderate-impact, or high-impact information system and provide a starting point for the tailoring process. Agencies are required to tailor the security control baselines to customize their safeguarding measures for specific missions, business lines, and operational environments—and to do so in a cost-effective, risk-based manner. Tailoring allows agencies to designate common controls; apply scoping considerations; select compensating controls; assign specific values to agency-defined control parameters; supplement baselines with additional controls when necessary; and provide additional specification information for control implementation. Agencies must include a justification, in their information system security plans or overlays, for any tailoring actions that result in changes to the initial security control baselines. Agencies are not permitted to make changes to security control baselines when such changes result in control selections that are inconsistent with security requirements set forth in Federal statutes, executive orders, regulations, directives, or policies.",
+      "locator": "Appendix I § 5(d) (PDF page 55)",
+      "url": "https://www.archives.gov/files/records-mgmt/pdf/a130revised.pdf"
+    },
+    "d5622c7b0eb2": {
+      "text": "Agencies must ensure that periodic testing and evaluation of the effectiveness of information security and privacy policies, procedures, and practices are performed with a frequency depending on risk, but at least annually. However, this general requirement to test and evaluate the effectiveness of information security and privacy policies, procedures, and practices does not imply that agencies must assess every selected and implemented security and privacy control at least annually. Rather, agencies must continuously monitor all implemented security and privacy controls (i.e., system-specific, hybrid, and common controls) with a frequency determined by the agency in accordance with the ISCM and PCM strategies. These strategies will define the specific security and privacy controls selected for assessment during any one-year period (i.e., the annual assessment window) with the understanding that all controls may not be formally assessed every year. Rotational assessment of security and privacy controls is consistent with the transition to ongoing authorization and assumes the information system has completed an initial authorization where all controls were formally assessed for effectiveness. As the transition to ongoing authorization progresses and agency ISCM programs mature, agencies must ensure that assessment frequencies are determined in accordance with NIST SP 800-137.",
+      "locator": "Appendix I § 5(e) (PDF page 56)",
+      "url": "https://www.archives.gov/files/records-mgmt/pdf/a130revised.pdf"
+    }
+  },
+  "fips199": {
+    "90529bb7ed2d": {
+      "text": "Determining the security category of an information system requires slightly more analysis and must consider the security categories of all information types resident on the information system. For an information system, the potential impact values assigned to the respective security objectives (confidentiality, integrity, availability) shall be the highest values (i.e., high water mark) from among those security categories that have been determined for each type of information resident on the information system.",
+      "locator": "§ 3, Security Categorization Applied to Information Systems, p. 4 (PDF page 8)",
+      "url": "https://nvlpubs.nist.gov/nistpubs/FIPS/NIST.FIPS.199.pdf"
+    },
+    "b2cc05e944e3": {
+      "text": "Determining the security category of an information system requires slightly more analysis and must consider the security categories of all information types resident on the information system. For an information system, the potential impact values assigned to the respective security objectives (confidentiality, integrity, availability) shall be the highest values (i.e., high water mark) from among those security categories that have been determined for each type of information resident on the information system.",
+      "locator": "§ 3, Information Systems (PDF page 8)",
+      "url": "https://nvlpubs.nist.gov/nistpubs/FIPS/NIST.FIPS.199.pdf"
+    }
+  },
+  "m2614": {
+    "96342ef950d1": {
+      "text": "Logs, log management, and logging infrastructure that enable agencies to investigate and perform forensic analysis of network activity after a known or suspected compromise with the purpose of mitigating, remediating, and recovering from threat actor activity. To enable THIRF, agencies must maintain sufficient hot and cold storage as well as the capability to retrieve and centralize logging data from multiple sources to map attack patterns.",
+      "locator": "Prioritization, p. 2 (PDF page 2)",
+      "url": "https://www.whitehouse.gov/wp-content/uploads/2026/05/M-26-14-Ensuring-Effective-and-Efficient-Agency-Logging-and-Network-Visibility-to-Defend-Against-Evolving-Cyber-Threats.pdf"
+    },
+    "b99e8a91fa20": {
+      "text": "3. Logs must include a consistently accurate timestamp. To ensure accuracy, network time must be synchronized to a traceable time source designated within the agency. To ensure accuracy, network time must be synchronized to Network Time Protocol (NTP) or equivalent mechanisms to a traceable time source designated within the agency. Agencies are encouraged to use authoritative time sources traceable to the U.S. Naval Observatory or the National Institute of Standards (NIST), where feasible.",
+      "locator": "Appendix B ¶ 3, PDF p. 6 (PDF page 6)",
+      "url": "https://www.whitehouse.gov/wp-content/uploads/2026/05/M-26-14-Ensuring-Effective-and-Efficient-Agency-Logging-and-Network-Visibility-to-Defend-Against-Evolving-Cyber-Threats.pdf"
+    },
+    "a26abf970ff0": {
+      "text": "In the event of a known or suspected compromise of one or more Federal networks, agencies shall provide logs and other relevant data to CISA and the Federal Bureau of Investigation (FBI) upon request, to the extent consistent with applicable law, to assist in incident response, investigation, and remediation. Agencies shall provide such data in a format and by means agreed upon by the agency and CISA or the FBI as appropriate. To the greatest extent practicable, agencies shall provide access to logs within the timeframes requested by CISA or the FBI.",
+      "locator": "Log Access Requirements, p. 3 (PDF page 3)",
+      "url": "https://www.whitehouse.gov/wp-content/uploads/2026/05/M-26-14-Ensuring-Effective-and-Efficient-Agency-Logging-and-Network-Visibility-to-Defend-Against-Evolving-Cyber-Threats.pdf"
+    },
+    "80f3e9bb2cf2": {
+      "text": "Agencies must submit an Agency Logging Plan to OMB and CISA within 90 days of the publication of the LRA. This plan must describe the operational steps required for the agency to deploy and maintain effective CEM and THIRF objectives. The plan will document the series of actions that will be taken to achieve the minimum baseline requirements defined in this memorandum as well as any additional log collection and activities that will be conducted to achieve CEM and THIRF objectives, with consideration given to the agency’s threat environment, risk profile, and mission as provided in the guidance of the CISA Logging Reference Architecture. Each agency should periodically update its plan as necessary.",
+      "locator": "Agency Logging Plan, p. 3 (PDF page 3)",
+      "url": "https://www.whitehouse.gov/wp-content/uploads/2026/05/M-26-14-Ensuring-Effective-and-Efficient-Agency-Logging-and-Network-Visibility-to-Defend-Against-Evolving-Cyber-Threats.pdf"
+    },
+    "84cf6e0277ec": {
+      "text": "1. Retained logs must be actively searchable for a minimum of 6 months after creation to support continuous event monitoring (CEM). They must be retrievable for a year after creation to support threat-hunting, investigation, response, and forensics (THIRF). (Note that meeting these minimum retention requirements for cybersecurity purposes does not relieve agencies of the obligation to comply with other applicable requirements, such as those established by agency-specific or government-wide records schedules.)",
+      "locator": "Appendix B ¶ 1, PDF p. 6",
+      "url": "https://www.whitehouse.gov/wp-content/uploads/2026/05/M-26-14-Ensuring-Effective-and-Efficient-Agency-Logging-and-Network-Visibility-to-Defend-Against-Evolving-Cyber-Threats.pdf"
+    },
+    "ab42d9192897": {
+      "text": "2. Log storage may be decentralized; however, logs must be readily available to the top-level agency security operations center (SOC) to achieve CEM and THIRF objectives. Agencies are encouraged to evaluate one or more approaches to achieve this objective and to seek any guidance available in the LRA. Agencies may consider collecting logs in enterprise security information and event management software or equivalent, forwarding logs to a central location, setting appropriate access authorizations across distributed logs, or taking a hybrid approach that combines centralized storage with federated access.",
+      "locator": "Appendix B ¶ 2, PDF p. 6",
+      "url": "https://www.whitehouse.gov/wp-content/uploads/2026/05/M-26-14-Ensuring-Effective-and-Efficient-Agency-Logging-and-Network-Visibility-to-Defend-Against-Evolving-Cyber-Threats.pdf"
+    }
+  },
+  "section508": {
+    "69f3ffa12128": {
+      "text": "When development, procurement, maintenance, or use of electronic and information technology that meets the standards published by the Access Board under paragraph (2) would impose an undue burden, the Federal department or agency shall provide individuals with disabilities covered by paragraph (1) with the information and data involved by an alternative means of access that allows the individual to use the information and data.",
+      "locator": "29 U.S.C. § 794d(a)(1)(B)",
+      "url": "https://uscode.house.gov/us/usc/t29/s794d/"
+    }
+  },
+  "fips200": {
+    "f66eff2e11da": {
+      "text": "To ensure a cost-effective, risk-based approach to achieving adequate security across the organization, security control baseline tailoring activities must be coordinated with and approved by appropriate organizational officials (e.g., chief information officers, senior agency information security officers, authorizing officials, or authorizing officials designated representatives). The resulting set of security controls must be documented in the security plan for the information system.",
+      "locator": "§ 4 (PDF page 11)",
+      "url": "https://nvlpubs.nist.gov/nistpubs/FIPS/NIST.FIPS.200.pdf"
+    }
+  }
+}

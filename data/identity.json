@@ -9,7 +9,7 @@
     "steps": [
       {
         "doc": "fips201-3",
-        "title": "FIPS 201-3: Personal Identity Verification of Federal Employees and Contractors",
+        "title": "FIPS 201-3 · Personal Identity Verification of Federal Employees and Contractors",
         "issuer": "NIST",
         "kind": "Standard",
         "date": "2022-01",
@@ -62,7 +62,7 @@
       },
       {
         "doc": "a130",
-        "title": "OMB Circular A-130, Managing Information as a Strategic Resource",
+        "title": "OMB Circular A-130 · Managing Information as a Strategic Resource",
         "issuer": "OMB",
         "kind": "Policy",
         "date": "2016-07",
