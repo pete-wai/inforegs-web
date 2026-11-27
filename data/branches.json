@@ -1,0 +1,435 @@
+[
+  {
+    "id": "logging",
+    "title": "Manage security event logs",
+    "action": "Collect, retain, and make security logs accessible",
+    "actor": "Agency security and operations teams",
+    "when": "During covered system operation and by the memorandum’s implementation milestones.",
+    "scope": "Agency information systems, including systems operated by third parties on an agency’s behalf and in-scope IoT and operational technology. M-26-14 excludes national security systems and Defense and Intelligence Community systems described in 44 U.S.C. § 3553(e). M-21-31 was rescinded effective May 22, 2026.",
+    "steps": [
+      {
+        "doc": "44usc3554",
+        "title": "Federal agency responsibilities",
+        "issuer": "Congress",
+        "kind": "Law",
+        "date": "2014-12-18",
+        "locator": "44 U.S.C. § 3554(b)(7)",
+        "url": "https://uscode.house.gov/us/usc/t44/s3554/",
+        "quote": "procedures for detecting, reporting, and responding to security incidents",
+        "relation": "Requires incident detection, reporting, and response procedures as part of the agency program."
+      },
+      {
+        "doc": "m2614",
+        "title": "Ensuring Effective and Efficient Agency Logging and Network Visibility to Defend Against Evolving Cyber Threats",
+        "issuer": "OMB",
+        "kind": "Policy",
+        "date": "2026-05-22",
+        "locator": "Prioritization, p. 2",
+        "url": "https://www.whitehouse.gov/wp-content/uploads/2026/05/M-26-14-Ensuring-Effective-and-Efficient-Agency-Logging-and-Network-Visibility-to-Defend-Against-Evolving-Cyber-Threats.pdf",
+        "quote": "To enable THIRF, agencies must maintain sufficient hot and cold storage as well as the capability to retrieve and centralize logging data from multiple sources to map attack patterns.",
+        "relation": "The memorandum calls for continuous monitoring and later investigation, response, and forensics; this passage addresses storage and centralization."
+      },
+      {
+        "doc": "m2614",
+        "title": "Ensuring Effective and Efficient Agency Logging and Network Visibility to Defend Against Evolving Cyber Threats",
+        "issuer": "OMB",
+        "kind": "Policy",
+        "date": "2026-05-22",
+        "locator": "Appendix B ¶ 1, PDF p. 6",
+        "url": "https://www.whitehouse.gov/wp-content/uploads/2026/05/M-26-14-Ensuring-Effective-and-Efficient-Agency-Logging-and-Network-Visibility-to-Defend-Against-Evolving-Cyber-Threats.pdf",
+        "quote": "Retained logs must be actively searchable for a minimum of 6 months after creation to support continuous event monitoring (CEM). They must be retrievable for a year after creation to support threat-hunting, investigation, response, and forensics (THIRF).",
+        "relation": "Sets minimum searchability and retrieval periods; applicable records schedules also govern."
+      },
+      {
+        "doc": "m2614",
+        "title": "Ensuring Effective and Efficient Agency Logging and Network Visibility to Defend Against Evolving Cyber Threats",
+        "issuer": "OMB",
+        "kind": "Policy",
+        "date": "2026-05-22",
+        "locator": "Appendix B ¶ 2, PDF p. 6",
+        "url": "https://www.whitehouse.gov/wp-content/uploads/2026/05/M-26-14-Ensuring-Effective-and-Efficient-Agency-Logging-and-Network-Visibility-to-Defend-Against-Evolving-Cyber-Threats.pdf",
+        "quote": "Log storage may be decentralized; however, logs must be readily available to the top-level agency security operations center (SOC) to achieve CEM and THIRF objectives.",
+        "relation": "Requires top-level SOC availability; paragraph 3 separately requires accurate, synchronized timestamps."
+      },
+      {
+        "doc": "m2614",
+        "title": "Ensuring Effective and Efficient Agency Logging and Network Visibility to Defend Against Evolving Cyber Threats",
+        "issuer": "OMB",
+        "kind": "Policy",
+        "date": "2026-05-22",
+        "locator": "Appendix B ¶ 3, PDF p. 6",
+        "url": "https://www.whitehouse.gov/wp-content/uploads/2026/05/M-26-14-Ensuring-Effective-and-Efficient-Agency-Logging-and-Network-Visibility-to-Defend-Against-Evolving-Cyber-Threats.pdf",
+        "quote": "Logs must include a consistently accurate timestamp.",
+        "relation": "Requires accurate timestamps; the paragraph also requires synchronization to an agency-designated traceable time source."
+      },
+      {
+        "doc": "m2614",
+        "title": "Ensuring Effective and Efficient Agency Logging and Network Visibility to Defend Against Evolving Cyber Threats",
+        "issuer": "OMB",
+        "kind": "Policy",
+        "date": "2026-05-22",
+        "locator": "Log Access Requirements, p. 3",
+        "url": "https://www.whitehouse.gov/wp-content/uploads/2026/05/M-26-14-Ensuring-Effective-and-Efficient-Agency-Logging-and-Network-Visibility-to-Defend-Against-Evolving-Cyber-Threats.pdf",
+        "quote": "In the event of a known or suspected compromise of one or more Federal networks, agencies shall provide logs and other relevant data to CISA and the Federal Bureau of Investigation (FBI) upon request, to the extent consistent with applicable law, to assist in incident response, investigation, and remediation.",
+        "relation": "Requires requested incident-related access subject to law, with format, means and timing addressed in the following sentences."
+      },
+      {
+        "doc": "m2614",
+        "title": "Ensuring Effective and Efficient Agency Logging and Network Visibility to Defend Against Evolving Cyber Threats",
+        "issuer": "OMB",
+        "kind": "Policy",
+        "date": "2026-05-22",
+        "locator": "Agency Logging Plan, p. 3",
+        "url": "https://www.whitehouse.gov/wp-content/uploads/2026/05/M-26-14-Ensuring-Effective-and-Efficient-Agency-Logging-and-Network-Visibility-to-Defend-Against-Evolving-Cyber-Threats.pdf",
+        "quote": "Agencies must submit an Agency Logging Plan to OMB and CISA within 90 days of the publication of the LRA.",
+        "relation": "Requires a plan; the register calculates November 18, 2026 from the August 20 LRA release. Page 4 requires updates within 30 calendar days after CISA notifies agencies of an updated architecture."
+      },
+      {
+        "doc": "m2614",
+        "title": "Ensuring Effective and Efficient Agency Logging and Network Visibility to Defend Against Evolving Cyber Threats",
+        "issuer": "OMB",
+        "kind": "Policy",
+        "date": "2026-05-22",
+        "locator": "Agency Actions, p. 4",
+        "url": "https://www.whitehouse.gov/wp-content/uploads/2026/05/M-26-14-Ensuring-Effective-and-Efficient-Agency-Logging-and-Network-Visibility-to-Defend-Against-Evolving-Cyber-Threats.pdf",
+        "quote": "Achieve a minimum of Basic (Level 1) across all elements of the maturity model.",
+        "relation": "The following table cell requires Level 1; page 4 also requires Level 2 within 180 days and Level 3 within 320 days. The register calculates December 18, 2026, February 16, 2027, and July 6, 2027, respectively; updated architecture notices start additional clocks."
+      }
+    ]
+  },
+  {
+    "id": "vulnerability-remediation",
+    "title": "Remediate security deficiencies",
+    "action": "Plan, implement, evaluate, and document remedial action",
+    "actor": "Agency security and system owners",
+    "when": "Phase I immediately; Phase II within 60 days; Phase III within 180 days of June 10, 2026.",
+    "scope": "FCEB agency assets in federal information systems, including third-party hosting; direct contractor obligations depend on the governing contract. BOD 26-04 revoked BODs 19-02 and 22-01.",
+    "steps": [
+      {
+        "doc": "44usc3553",
+        "title": "44 U.S.C. § 3553 · Authority and functions of the Director and the Secretary",
+        "issuer": "Congress",
+        "kind": "Law",
+        "date": "2014-12-18",
+        "locator": "§ 3553(b)(2)",
+        "url": "https://uscode.house.gov/us/usc/t44/s3553/",
+        "quote": "developing and overseeing the implementation of binding operational directives to agencies",
+        "relation": "FISMA assigns this function to the Secretary of Homeland Security in consultation with OMB. BOD 26-04 states the specific actions for covered civilian executive branch systems."
+      },
+      {
+        "doc": "44usc3554",
+        "title": "Federal agency responsibilities",
+        "issuer": "Congress",
+        "kind": "Law",
+        "date": "2014-12-18",
+        "locator": "44 U.S.C. § 3554(b)(6)",
+        "url": "https://uscode.house.gov/us/usc/t44/s3554/",
+        "quote": "a process for planning, implementing, evaluating, and documenting remedial action to address any deficiencies in the information security policies, procedures, and practices of the agency",
+        "relation": "Requires an agency-wide process for remedial action; it does not itself prescribe a universal patch deadline."
+      },
+      {
+        "doc": "bod2604",
+        "title": "Prioritizing Security Updates Based on Risk",
+        "issuer": "CISA",
+        "kind": "Directive",
+        "date": "2026-06-10",
+        "locator": "Required Actions, Phase I",
+        "url": "https://www.cisa.gov/news-events/directives/bod-26-04-prioritizing-security-updates-based-risk",
+        "quote": "Monitor KEV Catalog updates and aggressively mitigate vulnerabilities in accordance with the KEV remediation timelines.",
+        "relation": "Requires catalog monitoring and mitigation; Phase I also requires roles, validation, tracking and reporting processes."
+      },
+      {
+        "doc": "bod2604",
+        "title": "Prioritizing Security Updates Based on Risk",
+        "issuer": "CISA",
+        "kind": "Directive",
+        "date": "2026-06-10",
+        "locator": "Required Actions, Phase I",
+        "url": "https://www.cisa.gov/news-events/directives/bod-26-04-prioritizing-security-updates-based-risk",
+        "quote": "Agencies that have not fully automated their vulnerability reporting through the CDM Program must manually report their status on a bi-weekly basis.",
+        "relation": "Requires biweekly manual KEV status reporting until automated in Phase I; Phase III contains a separate seven-day reporting requirement."
+      },
+      {
+        "doc": "bod2604",
+        "title": "Prioritizing Security Updates Based on Risk",
+        "issuer": "CISA",
+        "kind": "Directive",
+        "date": "2026-06-10",
+        "locator": "Required Actions, Phase I",
+        "url": "https://www.cisa.gov/news-events/directives/bod-26-04-prioritizing-security-updates-based-risk",
+        "quote": "Once per quarter, or upon a request from CISA, update/attest your agency’s publicly exposed IP addresses and agency-owned domain names via the Cyber Hygiene scope change process.",
+        "relation": "Requires quarterly or requested public asset attestation."
+      },
+      {
+        "doc": "bod2604",
+        "title": "Prioritizing Security Updates Based on Risk",
+        "issuer": "CISA",
+        "kind": "Directive",
+        "date": "2026-06-10",
+        "locator": "Required Actions, Phase II",
+        "url": "https://www.cisa.gov/news-events/directives/bod-26-04-prioritizing-security-updates-based-risk",
+        "quote": "Update agency vulnerability management processes and procedures to support ongoing vulnerability remediation based on the vulnerabilities identified in the CVE database (or a service that provides the same data) and the KEV Catalog.",
+        "relation": "Requires updated procedures within 60 days of issuance."
+      },
+      {
+        "doc": "bod2604",
+        "title": "Prioritizing Security Updates Based on Risk",
+        "issuer": "CISA",
+        "kind": "Directive",
+        "date": "2026-06-10",
+        "locator": "Required Actions, Phase III",
+        "url": "https://www.cisa.gov/news-events/directives/bod-26-04-prioritizing-security-updates-based-risk",
+        "quote": "Remediate each vulnerability as quickly as possible and no later than the timelines set forth in Table 1: Remediation Timelines.",
+        "relation": "Requires Table 1 risk-based deadlines in Phase III, starting within 180 days of issuance, December 7, 2026."
+      },
+      {
+        "doc": "bod2604",
+        "title": "Prioritizing Security Updates Based on Risk",
+        "issuer": "CISA",
+        "kind": "Directive",
+        "date": "2026-06-10",
+        "locator": "Required Actions, Phase III",
+        "url": "https://www.cisa.gov/news-events/directives/bod-26-04-prioritizing-security-updates-based-risk",
+        "quote": "Continuously identify and tag all agency-owned assets that can be reached from outside the agency network and using a routable IP address.",
+        "relation": "Requires external asset identification and tagging in Phase III; subsequent text specifies required tags and associated IP addresses."
+      },
+      {
+        "doc": "bod2604",
+        "title": "Prioritizing Security Updates Based on Risk",
+        "issuer": "CISA",
+        "kind": "Directive",
+        "date": "2026-06-10",
+        "locator": "Scope",
+        "url": "https://www.cisa.gov/news-events/directives/bod-26-04-prioritizing-security-updates-based-risk",
+        "quote": "For federal information systems hosted in third-party environments, including Federal Risk and Authorization Management Program (FedRAMP) certified environments, each agency is responsible for maintaining an inventory of those systems, obtaining status updates pertaining to this Directive, and ensuring compliance with its requirements through collaborative continuous monitoring.",
+        "relation": "Specifies agency oversight of hosted systems; the next paragraph distinguishes FedRAMP-certified offerings from other cloud offerings."
+      }
+    ]
+  },
+  {
+    "id": "privacy",
+    "title": "Handle a Privacy Act system of records",
+    "action": "Identify the system and manage collection and disclosure",
+    "actor": "Agency privacy and program officials",
+    "when": "When an agency maintains records retrieved by an individual identifier",
+    "scope": "Privacy Act systems of records; applicability, exemptions and disclosure exceptions require separate analysis. Separate E-Government Act PIA triggers apply even where the Privacy Act system-of-records test is not met.",
+    "steps": [
+      {
+        "doc": "privacy-act",
+        "title": "Privacy Act of 1974",
+        "issuer": "Congress",
+        "kind": "Law",
+        "date": "1974-12-31",
+        "locator": "5 U.S.C. § 552a(a)(5)",
+        "url": "https://uscode.house.gov/us/usc/t5/s552a/",
+        "quote": "the term “system of records” means a group of any records under the control of any agency from which information is retrieved by the name of the individual or by some identifying number, symbol, or other identifying particular assigned to the individual",
+        "relation": "Defines the threshold for a system of records."
+      },
+      {
+        "doc": "privacy-act",
+        "title": "Privacy Act of 1974",
+        "issuer": "Congress",
+        "kind": "Law",
+        "date": "1974-12-31",
+        "locator": "5 U.S.C. § 552a(e)(1)",
+        "url": "https://uscode.house.gov/us/usc/t5/s552a/",
+        "quote": "maintain in its records only such information about an individual as is relevant and necessary to accomplish a purpose of the agency required to be accomplished by statute or by executive order of the President",
+        "relation": "Limits information maintained in systems of records; the Act also includes notice and disclosure provisions."
+      },
+      {
+        "doc": "egov208",
+        "title": "E-Government Act of 2002",
+        "issuer": "Congress",
+        "kind": "Law",
+        "date": "2002-12-17",
+        "locator": "§ 208(b)(1)(A)(i)",
+        "url": "https://www.govinfo.gov/content/pkg/PLAW-107publ347/html/PLAW-107publ347.htm",
+        "quote": "developing or procuring information technology that collects, maintains, or disseminates information that is in an identifiable form",
+        "relation": "Triggers PIA duties before developing or procuring such IT."
+      },
+      {
+        "doc": "egov208",
+        "title": "E-Government Act of 2002",
+        "issuer": "Congress",
+        "kind": "Law",
+        "date": "2002-12-17",
+        "locator": "§ 208(b)(1)(A)(ii)",
+        "url": "https://www.govinfo.gov/content/pkg/PLAW-107publ347/html/PLAW-107publ347.htm",
+        "quote": "includes any information in an identifiable form permitting the physical or online contacting of a specific individual, if identical questions have been posed to, or identical reporting requirements imposed on, 10 or more persons, other than agencies, instrumentalities, or employees of the Federal Government.",
+        "relation": "The remainder of this provision specifies collection using IT, identifiable information permitting contact, and identical questions or reporting requirements for ten or more persons, excluding the specified federal personnel category."
+      },
+      {
+        "doc": "egov208",
+        "title": "E-Government Act of 2002",
+        "issuer": "Congress",
+        "kind": "Law",
+        "date": "2002-12-17",
+        "locator": "§ 208(b)(1)(B)(i)–(iii)",
+        "url": "https://www.govinfo.gov/content/pkg/PLAW-107publ347/html/PLAW-107publ347.htm",
+        "quote": "conduct a privacy impact assessment",
+        "relation": "Requires a PIA for either trigger, review by the CIO or equivalent, and publication if practicable; subsection (C) allows modification or waiver of publication for specified sensitive information and security reasons."
+      }
+    ]
+  },
+  {
+    "id": "records",
+    "title": "Preserve and dispose of federal records",
+    "action": "Document agency business and apply authorized disposition",
+    "actor": "Agency officials and records managers",
+    "when": "When records are created, maintained, and disposed of",
+    "scope": "Federal agency records; whether a particular log or artifact is a record and its schedule must be assessed.",
+    "steps": [
+      {
+        "doc": "44usc3101",
+        "title": "Records management by agency heads",
+        "issuer": "Congress",
+        "kind": "Law",
+        "date": "1950-09-05",
+        "locator": "44 U.S.C. § 3101",
+        "url": "https://www.archives.gov/about/laws/fed-agencies.html",
+        "quote": "The head of each Federal agency shall make and preserve records containing adequate and proper documentation of the organization, functions, policies, decisions, procedures, and essential transactions of the agency",
+        "relation": "Establishes the agency head’s documentation duty."
+      },
+      {
+        "doc": "44usc3303a",
+        "title": "Examination and disposal of records",
+        "issuer": "Congress",
+        "kind": "Law",
+        "date": "1970-06-23",
+        "locator": "44 U.S.C. § 3303a(b)",
+        "url": "https://uscode.house.gov/us/usc/t44/s3303a/",
+        "quote": "Authorizations granted under lists and schedules submitted to the Archivist under section 3303 of this title, and schedules promulgated by the Archivist under subsection (d) of this section, shall be mandatory, subject to section 2909 of this title.",
+        "relation": "Makes specified records disposition authorizations mandatory, subject to the statute’s qualifications."
+      },
+      {
+        "doc": "36cfr123610",
+        "title": "Electronic Records Management",
+        "issuer": "NARA",
+        "kind": "Rule",
+        "date": "2009-10-02",
+        "locator": "36 C.F.R. § 1236.10",
+        "url": "https://www.ecfr.gov/current/title-36/section-1236.10",
+        "quote": "Agencies must incorporate controls into the electronic information system or integrate them into a recordkeeping system that is external to the information system itself (see § 1236.20 of this part).",
+        "relation": "Requires electronic records management controls; the rule enumerates reliability, authenticity, integrity and other controls."
+      }
+    ]
+  },
+  {
+    "id": "accessibility",
+    "title": "Provide accessible information and communication technology",
+    "action": "Apply accessibility standards and document any applicable exception or exemption",
+    "actor": "Agency program and acquisition officials",
+    "when": "When developing, procuring, maintaining, or using covered technology",
+    "scope": "Federal electronic and information technology; statutory undue burden and national security system provisions and FAR exceptions may apply.",
+    "steps": [
+      {
+        "doc": "section508",
+        "title": "Electronic and information technology",
+        "issuer": "Congress",
+        "kind": "Law",
+        "date": "1998-08-07",
+        "locator": "29 U.S.C. § 794d(a)(1)(B)",
+        "url": "https://uscode.house.gov/us/usc/t29/s794d/",
+        "quote": "the Federal department or agency shall provide individuals with disabilities covered by paragraph (1) with the information and data involved by an alternative means of access that allows the individual to use the information and data.",
+        "relation": "Requires an alternative means of access in the statutory undue-burden situation."
+      },
+      {
+        "doc": "far39203",
+        "title": "Acquisition of Information Technology",
+        "issuer": "FAR Council",
+        "kind": "Rule",
+        "date": "2026-03-13",
+        "locator": "FAR 39.203(a)",
+        "url": "https://www.acquisition.gov/far/part-39",
+        "quote": "Unless an exception at 39.204 or an exemption at 39.205 applies, acquisitions for ICT supplies and services shall meet the applicable ICT accessibility standards at 36 CFR 1194.1.",
+        "relation": "Applies accessibility standards to covered acquisitions, subject to stated exceptions and exemptions."
+      }
+    ]
+  },
+  {
+    "id": "cloud",
+    "title": "Review a cloud authorization",
+    "action": "Check for and reuse an existing FedRAMP authorization when applicable",
+    "actor": "Agency authorizing officials",
+    "when": "Before beginning an applicable FedRAMP authorization",
+    "scope": "Cloud products and services subject to FedRAMP; assess scope and agency-specific requirements separately.",
+    "steps": [
+      {
+        "doc": "44usc3614",
+        "title": "44 U.S.C. § 3614 · Roles and responsibilities of the Office of Management and Budget",
+        "issuer": "Congress",
+        "kind": "Law",
+        "date": "2022-12-23",
+        "locator": "§ 3614(1)(A)",
+        "url": "https://uscode.house.gov/us/usc/t44/s3614/",
+        "quote": "specifies the categories or characteristics of cloud computing products and services that are within the scope of FedRAMP",
+        "relation": "The FedRAMP Authorization Act directs OMB to issue scope guidance in consultation with GSA and DHS. Section III of M-24-15 identifies covered services and exclusions."
+      },
+      {
+        "doc": "44usc3613",
+        "title": "Roles and responsibilities of agencies",
+        "issuer": "Congress",
+        "kind": "Law",
+        "date": "2022-12-23",
+        "locator": "44 U.S.C. § 3613(a)(2)",
+        "url": "https://uscode.house.gov/us/usc/t44/s3613/",
+        "quote": "confirm whether there is a FedRAMP authorization in the secure mechanism provided under section 3609(a)(8) before beginning the process of granting a FedRAMP authorization for a cloud computing product or service",
+        "relation": "Requires an authorization check when implementing FedRAMP; section 3613 is scheduled for repeal December 23, 2027."
+      },
+      {
+        "doc": "m2415",
+        "title": "Modernizing the Federal Risk and Authorization Management Program",
+        "issuer": "OMB",
+        "kind": "Policy",
+        "date": "2024-07-25",
+        "locator": "§ III, p. 5",
+        "url": "https://www.whitehouse.gov/wp-content/uploads/2024/07/M-24-15-Modernizing-the-Federal-Risk-and-Authorization-Management-Program.pdf",
+        "quote": "Agencies must obtain and maintain a FedRAMP authorization when the cloud product or service falls within the scope of this section.",
+        "relation": "States the authorization requirement subject to section III scope and exclusions."
+      },
+      {
+        "doc": "nist800144",
+        "title": "Guidelines on Security and Privacy in Public Cloud Computing",
+        "issuer": "NIST",
+        "kind": "Guidance",
+        "date": "2011-12-01",
+        "locator": "§ 2.1, PDF p. 7",
+        "url": "https://nvlpubs.nist.gov/nistpubs/Legacy/SP/nistspecialpublication800-144.pdf",
+        "quote": "Organizations consuming cloud services must understand the delineation of responsibilities over the computing environment and the implications for security and privacy.",
+        "relation": "Explains the need to distinguish provider and consumer responsibilities; guidance does not itself determine authorization scope."
+      }
+    ]
+  },
+  {
+    "id": "acquisition",
+    "title": "Include privacy and security in IT contracts",
+    "action": "Identify security and privacy requirements and include the appropriate contract clause",
+    "actor": "Contracting officer and requiring officials",
+    "when": "When acquiring IT that requires security or covered systems-of-record services",
+    "scope": "FAR-covered solicitations and contracts meeting the conditions of FAR 39.106; agency supplements and clauses may add requirements.",
+    "steps": [
+      {
+        "doc": "44usc3554",
+        "title": "Federal agency responsibilities",
+        "issuer": "Congress",
+        "kind": "Law",
+        "date": "2014-12-18",
+        "locator": "44 U.S.C. § 3554(b)",
+        "url": "https://uscode.house.gov/us/usc/t44/s3554/",
+        "quote": "including those provided or managed by another agency, contractor, or other source",
+        "relation": "Includes information and systems provided or managed by outside sources in the agency-wide information security program."
+      },
+      {
+        "doc": "far39106",
+        "title": "Acquisition of Information Technology",
+        "issuer": "FAR Council",
+        "kind": "Rule",
+        "date": "2026-03-13",
+        "locator": "FAR 39.106",
+        "url": "https://www.acquisition.gov/far/part-39",
+        "quote": "The contracting officer shall insert a clause substantially the same as the clause at 52.239-1, Privacy or Security Safeguards, in solicitations and contracts for information technology which require security of information technology, and/or are for the design, development, or operation of a system of records using commercial information technology services or support services.",
+        "relation": "Specifies when a privacy or security safeguards clause is required."
+      }
+    ]
+  }
+]

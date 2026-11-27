@@ -1,0 +1,108 @@
+[
+  {
+    "id": "piv",
+    "title": "Apply personal identity verification",
+    "action": "Use the federal PIV standard for covered identification and identity proofing.",
+    "actor": "Federal agencies and credential issuers",
+    "when": "When issuing and using covered credentials for access.",
+    "scope": "Identification issued to federal employees and contractors for federally controlled facilities and systems; assess applicable exceptions and system-specific requirements.",
+    "steps": [
+      {
+        "doc": "fips201-3",
+        "title": "FIPS 201-3: Personal Identity Verification of Federal Employees and Contractors",
+        "issuer": "NIST",
+        "kind": "Standard",
+        "date": "2022-01",
+        "locator": "Abstract",
+        "url": "https://csrc.nist.gov/pubs/fips/201-3/final",
+        "quote": "This Standard addresses requirements for initial identity proofing, infrastructure to support interoperability of identity credentials, and accreditation of organizations and processes issuing PIV credentials.",
+        "relation": "Describes the standard’s identity proofing and credential infrastructure coverage."
+      }
+    ]
+  },
+  {
+    "id": "cryptographic-modules",
+    "title": "Use appropriate cryptographic modules",
+    "action": "Apply FIPS 140-3 when designing and implementing covered cryptographic modules and check applicable validation status.",
+    "actor": "Federal agencies and system operators",
+    "when": "When cryptography is required for covered federal information and systems.",
+    "scope": "Federal departments and agencies using cryptographic-based security systems to protect sensitive information, including modules operated for them under contract; verify transition and validation applicability.",
+    "steps": [
+      {
+        "doc": "fips140-3",
+        "title": "FIPS 140-3: Security Requirements for Cryptographic Modules",
+        "issuer": "NIST",
+        "kind": "Standard",
+        "date": "2019-03-22",
+        "locator": "Abstract",
+        "url": "https://csrc.nist.gov/pubs/fips/140-3/final",
+        "quote": "This standard shall be used in designing and implementing cryptographic modules that federal departments and agencies operate or are operated for them under contract.",
+        "relation": "States the standard’s use for covered federal and contracted modules."
+      }
+    ]
+  },
+  {
+    "id": "supply-chain",
+    "title": "Address supply-chain exclusions",
+    "action": "Comply with applicable exclusion and removal orders and assess supply-chain risks.",
+    "actor": "Executive agencies",
+    "when": "When an applicable order is issued and throughout covered acquisition and system operation.",
+    "scope": "Executive agencies and covered articles or sources within the applicable order; check order scope and exceptions.",
+    "steps": [
+      {
+        "doc": "41usc1323",
+        "title": "41 U.S.C. § 1323: Functions and authorities",
+        "issuer": "Congress",
+        "kind": "Law",
+        "date": "2018-12-21",
+        "locator": "§ 1323(c)(7)",
+        "url": "https://uscode.house.gov/us/usc/t41/s1323/",
+        "quote": "Executive agencies shall comply with exclusion and removal orders issued pursuant to paragraph (5).",
+        "relation": "Requires compliance with issued orders; it does not identify a specific order."
+      },
+      {
+        "doc": "a130",
+        "title": "OMB Circular A-130, Managing Information as a Strategic Resource",
+        "issuer": "OMB",
+        "kind": "Policy",
+        "date": "2016-07",
+        "locator": "Appendix I § 4(c)(4)",
+        "url": "https://www.archives.gov/files/records-mgmt/pdf/a130revised.pdf",
+        "quote": "Develop supply chain risk management plans as described in NIST SP 800-161 to ensure the integrity, security, resilience, and quality of information systems;",
+        "relation": "Calls for agency supply-chain risk management plans."
+      }
+    ]
+  },
+  {
+    "id": "cui",
+    "title": "Safeguard controlled unclassified information",
+    "action": "Categorize CUI Basic appropriately and apply the security requirements for the system type.",
+    "actor": "Executive-branch agencies and applicable service providers",
+    "when": "When a system processes, stores, or transmits CUI.",
+    "scope": "CUI Basic and CUI Specified have different underlying requirements; distinguish federal systems operated on an agency’s behalf from non-federal systems.",
+    "steps": [
+      {
+        "doc": "32cfr2002",
+        "title": "32 CFR Part 2002: Controlled Unclassified Information",
+        "issuer": "NARA",
+        "kind": "Rule",
+        "date": "2016-09-14",
+        "locator": "§ 2002.14(g)",
+        "url": "https://www.ecfr.gov/current/title-32/subtitle-B/chapter-XX/part-2002/subpart-B/section-2002.14",
+        "quote": "CUI Basic is categorized at no less than the moderate confidentiality impact level.",
+        "relation": "Sets the minimum confidentiality impact for CUI Basic."
+      },
+      {
+        "doc": "32cfr2002",
+        "title": "32 CFR Part 2002: Controlled Unclassified Information",
+        "issuer": "NARA",
+        "kind": "Rule",
+        "date": "2016-09-14",
+        "locator": "§ 2002.14(h)(2)",
+        "url": "https://www.ecfr.gov/current/title-32/subtitle-B/chapter-XX/part-2002/subpart-B/section-2002.14",
+        "quote": "NIST SP 800-171 (incorporated by reference, see § 2002.2) defines the requirements necessary to protect CUI Basic on non-Federal information systems in accordance with the requirements of this part.",
+        "relation": "Identifies a non-federal system requirement; the regulation includes specified exceptions."
+      }
+    ]
+  }
+]

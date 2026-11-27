@@ -1,0 +1,275 @@
+[
+  {
+    "id": "public-identity-risk",
+    "title": "Assess digital identity risk",
+    "action": "Conduct a digital identity risk management process and document risk-based choices.",
+    "actor": "Agency",
+    "when": "Within 240 days of August 31, 2026; monitor outcomes thereafter.",
+    "scope": "Public-facing authenticated services within M-26-18; websites serving only organizations or representatives are excluded, and NSS, Defense and intelligence exceptions apply to the statutory mandate.",
+    "steps": [
+      {
+        "doc": "m2618",
+        "title": "OMB M-26-18: Scaling Use of Login.gov to Deliver a Universal Sign-on for Public Services",
+        "issuer": "OMB",
+        "kind": "Policy",
+        "date": "2026-08-31",
+        "locator": "Appendix, agency action 2",
+        "url": "https://www.whitehouse.gov/wp-content/uploads/2026/08/M-26-18-Scaling-Use-of-Login.gov-to-Deliver-a-Universal-Sign-on-for-Public-Services.pdf",
+        "quote": "Within 240 days, conduct a Digital Identity Risk Management (DIRM) process for public-facing digital services that have authentication and/or verification, including selection of assurance levels, consistent with the process outlined in NIST SP 800-63-4.",
+        "relation": "Sets the initial risk-management action and timeline."
+      }
+    ]
+  },
+  {
+    "id": "public-identity-verification",
+    "title": "Use identity verification services",
+    "action": "Use Login.gov identity verification where required, subject to documented service-specific exceptions.",
+    "actor": "Agency",
+    "when": "When an in-scope public-facing site requires identity verification.",
+    "scope": "Public-facing authenticated services within M-26-18; websites serving only organizations or representatives are excluded, and NSS, Defense and intelligence exceptions apply to the statutory mandate.",
+    "steps": [
+      {
+        "doc": "m2618",
+        "title": "OMB M-26-18: Scaling Use of Login.gov to Deliver a Universal Sign-on for Public Services",
+        "issuer": "OMB",
+        "kind": "Policy",
+        "date": "2026-08-31",
+        "locator": "§ I.B",
+        "url": "https://www.whitehouse.gov/wp-content/uploads/2026/08/M-26-18-Scaling-Use-of-Login.gov-to-Deliver-a-Universal-Sign-on-for-Public-Services.pdf",
+        "quote": "agencies must use Login.gov’s identity verification service unless they determine that Login.gov does not meet requirements specific to the user base, risk profile, or operations of a given service or transaction.",
+        "relation": "Defines the requirement and an exception."
+      }
+    ]
+  },
+  {
+    "id": "public-identity-rollout",
+    "title": "Deploy public sign-on",
+    "action": "Deploy Login.gov to existing in-scope sites or submit the specified notice.",
+    "actor": "Agency",
+    "when": "One year for HISP sites and two years for all in-scope sites from August 31, 2026.",
+    "scope": "Public-facing authenticated services within M-26-18; websites serving only organizations or representatives are excluded, and NSS, Defense and intelligence exceptions apply to the statutory mandate.",
+    "steps": [
+      {
+        "doc": "m2618",
+        "title": "OMB M-26-18: Scaling Use of Login.gov to Deliver a Universal Sign-on for Public Services",
+        "issuer": "OMB",
+        "kind": "Policy",
+        "date": "2026-08-31",
+        "locator": "Appendix, agency actions 4–5",
+        "url": "https://www.whitehouse.gov/wp-content/uploads/2026/08/M-26-18-Scaling-Use-of-Login.gov-to-Deliver-a-Universal-Sign-on-for-Public-Services.pdf",
+        "quote": "Within two years, deploy Login.gov on all existing in-scope websites, or submit a notice to OMB as described in Section I.A.",
+        "relation": "Sets the general rollout deadline and notice alternative."
+      }
+    ]
+  },
+  {
+    "id": "pqc-plan",
+    "title": "Plan and prioritize post-quantum migration",
+    "action": "Submit a risk-prioritized migration plan and establish agency governance.",
+    "actor": "Agency",
+    "when": "Within 120 days of June 24, 2026; migration objective December 31, 2030.",
+    "scope": "Agency-owned or operated systems within M-26-15; NSS excluded.",
+    "steps": [
+      {
+        "doc": "m2615",
+        "title": "OMB M-26-15: Execution of the Migration to Post-Quantum Cryptography",
+        "issuer": "OMB",
+        "kind": "Policy",
+        "date": "2026-06-24",
+        "locator": "§ 3.B",
+        "url": "https://www.whitehouse.gov/wp-content/uploads/2026/06/m-26-15-execution-of-the-migration-to-post-quantum-cryptography.pdf",
+        "quote": "Agencies must develop and submit a PQC Migration Plan to OMB and the Office of the National Cyber Director (ONCD), no later than 120 days from the date of this memorandum.",
+        "relation": "Establishes a planning and reporting requirement."
+      }
+    ]
+  },
+  {
+    "id": "pqc-priorities",
+    "title": "Prioritize quantum-vulnerable systems",
+    "action": "Prioritize high-impact systems, high-value assets, and other specified vulnerable systems.",
+    "actor": "Agency",
+    "when": "During migration planning.",
+    "scope": "Systems within M-26-15; NSS excluded.",
+    "steps": [
+      {
+        "doc": "m2615",
+        "title": "OMB M-26-15: Execution of the Migration to Post-Quantum Cryptography",
+        "issuer": "OMB",
+        "kind": "Policy",
+        "date": "2026-06-24",
+        "locator": "§ 3.C.2",
+        "url": "https://www.whitehouse.gov/wp-content/uploads/2026/06/m-26-15-execution-of-the-migration-to-post-quantum-cryptography.pdf",
+        "quote": "Agencies must prioritize PQC migration based on risk and plan accordingly.",
+        "relation": "Sets risk-based prioritization; the following bullets identify priority classes."
+      }
+    ]
+  },
+  {
+    "id": "technology-pricing",
+    "title": "Collect IT acquisition data",
+    "action": "Request existing vendor utilization and price data; include disclosure terms in future solicitations and contracts.",
+    "actor": "Agency head, CIO and acquisition officials",
+    "when": "Effective immediately for covered actions after March 31, 2026.",
+    "scope": "Section 2 applies to agencies other than NSS; sharing is subject to applicable law and contract provisions.",
+    "steps": [
+      {
+        "doc": "m2610",
+        "title": "OMB M-26-10: Reinforcing Transparency, Accountability, and Oversight of Federal Technology",
+        "issuer": "OMB",
+        "kind": "Policy",
+        "date": "2026-03-31",
+        "locator": "§ 2, requirement 1",
+        "url": "https://www.whitehouse.gov/wp-content/uploads/2026/03/M-26-10-Reinforcing-Transparency-Accountability-and-Oversight-of-Federal-Technology.pdf",
+        "quote": "Request that current vendors provide information about the agency's utilization rates and prices paid with respect to IT products (hardware and software) and services;",
+        "relation": "Requires a request to current vendors; related terms and sharing duties appear in the following clauses."
+      }
+    ]
+  },
+  {
+    "id": "high-impact-ai-assessment",
+    "title": "Assess high-impact AI",
+    "action": "Complete a documented AI impact assessment with independent review and risk acceptance.",
+    "actor": "Agency and accountable official",
+    "when": "Before deployment; update periodically and through the life cycle.",
+    "scope": "High-impact AI use cases as defined in M-25-21; intelligence-community and qualifying pilot exceptions and waivers are specified in the memo.",
+    "steps": [
+      {
+        "doc": "m2521",
+        "title": "OMB M-25-21: Accelerating Federal Use of AI through Innovation, Governance, and Public Trust",
+        "issuer": "OMB",
+        "kind": "Policy",
+        "date": "2025-04-03",
+        "locator": "Appendix § 4(b)(ii)",
+        "url": "https://www.whitehouse.gov/wp-content/uploads/2025/02/M-25-21-Accelerating-Federal-Use-of-AI-through-Innovation-Governance-and-Public-Trust.pdf",
+        "quote": "Agencies must complete an AI impact assessment before deploying any high-impact AI use case.",
+        "relation": "Establishes the assessment trigger."
+      }
+    ]
+  },
+  {
+    "id": "high-impact-ai-monitor",
+    "title": "Monitor high-impact AI",
+    "action": "Test and periodically review high-impact AI, mitigate adverse impacts, and train operators.",
+    "actor": "Agency",
+    "when": "Throughout operation, at the frequency set by the agency.",
+    "scope": "High-impact use cases under M-25-21, subject to its exceptions and waivers.",
+    "steps": [
+      {
+        "doc": "m2521",
+        "title": "OMB M-25-21: Accelerating Federal Use of AI through Innovation, Governance, and Public Trust",
+        "issuer": "OMB",
+        "kind": "Policy",
+        "date": "2025-04-03",
+        "locator": "Appendix § 4(b)(iii)",
+        "url": "https://www.whitehouse.gov/wp-content/uploads/2025/02/M-25-21-Accelerating-Federal-Use-of-AI-through-Innovation-Governance-and-Public-Trust.pdf",
+        "quote": "Ongoing monitoring must be designed to detect unforeseen circumstances, changes to an AI system after deployment, or changes to the context of use or associated data.",
+        "relation": "Specifies what ongoing monitoring must detect."
+      }
+    ]
+  },
+  {
+    "id": "high-impact-ai-waivers",
+    "title": "Track AI risk waivers",
+    "action": "Document, reassess, track and report authorized waivers of minimum practices.",
+    "actor": "Chief AI officer and relevant officials",
+    "when": "On waiver or revocation; report within 30 days and certify validity annually.",
+    "scope": "Specific high-impact applications or components meeting M-25-21 waiver criteria.",
+    "steps": [
+      {
+        "doc": "m2521",
+        "title": "OMB M-25-21: Accelerating Federal Use of AI through Innovation, Governance, and Public Trust",
+        "issuer": "OMB",
+        "kind": "Policy",
+        "date": "2025-04-03",
+        "locator": "Appendix § 4(a)(iii)",
+        "url": "https://www.whitehouse.gov/wp-content/uploads/2025/02/M-25-21-Accelerating-Federal-Use-of-AI-through-Innovation-Governance-and-Public-Trust.pdf",
+        "quote": "CAIOs must centrally track waivers, reassess them if there are significant changes to the conditions or context in which the AI is used",
+        "relation": "Identifies tracking and reassessment; the clause continues with a 30-day OMB reporting requirement."
+      }
+    ]
+  },
+  {
+    "id": "ai-acquisition",
+    "title": "Set AI procurement safeguards",
+    "action": "Identify foreseeable high-impact use cases and include monitoring terms in applicable AI contracts.",
+    "actor": "Agency acquisition and program teams",
+    "when": "During acquisition planning and contract formation.",
+    "scope": "AI acquisitions within M-25-22; apply the memo’s exceptions and other acquisition rules.",
+    "steps": [
+      {
+        "doc": "m2522",
+        "title": "OMB M-25-22: Driving Efficient Acquisition of Artificial Intelligence in Government",
+        "issuer": "OMB",
+        "kind": "Policy",
+        "date": "2025-04-03",
+        "locator": "§ 4(d)(E)",
+        "url": "https://www.whitehouse.gov/wp-content/uploads/2025/02/M-25-22-Driving-Efficient-Acquisition-of-Artificial-Intelligence-in-Government.pdf",
+        "quote": "Contractual terms must provide the contracting agency the ability to regularly monitor and evaluate (e.g., on a quarterly or biannual basis, based on the needs of the program) performance, risks, and effectiveness of an AI system or service.",
+        "relation": "Requires monitoring capability in applicable contract terms."
+      }
+    ]
+  },
+  {
+    "id": "llm-contracts",
+    "title": "Set LLM acquisition requirements",
+    "action": "Include requirements addressing the memorandum’s Unbiased AI Principles in covered new solicitations and orders.",
+    "actor": "Agency acquisition officials",
+    "when": "For solicitations and orders issued after December 11, 2025; memo sunsets two years after issuance unless OMB directs otherwise.",
+    "scope": "Procured LLMs within M-26-04; free open-source licenses and other excluded uses have distinct treatment; NSS governed separately.",
+    "steps": [
+      {
+        "doc": "m2604",
+        "title": "OMB M-26-04: Increasing Public Trust in Artificial Intelligence Through Unbiased AI Principles",
+        "issuer": "OMB",
+        "kind": "Policy",
+        "date": "2025-12-11",
+        "locator": "Agency Actions § a",
+        "url": "https://www.whitehouse.gov/wp-content/uploads/2025/12/M-26-04-Increasing-Public-Trust-in-Artificial-Intelligence-Through-Unbiased-AI-Principles.pdf",
+        "quote": "Agencies must ensure that any solicitation or order for procurement of an LLM they issue after the date of this memorandum includes contractual requirements addressing compliance with the Unbiased AI Principles, as explained in Appendix A.",
+        "relation": "Sets contractual requirements for covered new LLM procurement."
+      }
+    ]
+  },
+  {
+    "id": "digital-service-security",
+    "title": "Secure digital services",
+    "action": "Account for application security across the design and development life cycle and encrypt web traffic.",
+    "actor": "Federal agencies",
+    "when": "Throughout website and service design, development and operation.",
+    "scope": "Websites and digital services within M-23-22; verify applicable legal and technical scope.",
+    "steps": [
+      {
+        "doc": "m2322",
+        "title": "OMB M-23-22: Delivering a Digital-First Public Experience",
+        "issuer": "OMB",
+        "kind": "Policy",
+        "date": "2023-09-22",
+        "locator": "§ III.A.5",
+        "url": "https://www.whitehouse.gov/wp-content/uploads/2023/09/M-23-22-Delivering-a-Digital-First-Public-Experience.pdf",
+        "quote": "Federal agencies must ensure that every phase of the design and development lifecycle for their websites and digital services accounts for application security and its impact on users.",
+        "relation": "Requires attention to application security throughout the lifecycle."
+      }
+    ]
+  },
+  {
+    "id": "digital-service-access",
+    "title": "Maintain accessible service channels",
+    "action": "Maintain an accessible non-digital way to complete a digital service.",
+    "actor": "Agency",
+    "when": "Throughout service delivery.",
+    "scope": "Public-facing services within M-23-22; other accessibility and statutory requirements apply.",
+    "steps": [
+      {
+        "doc": "m2322",
+        "title": "OMB M-23-22: Delivering a Digital-First Public Experience",
+        "issuer": "OMB",
+        "kind": "Policy",
+        "date": "2023-09-22",
+        "locator": "§ III.B.2",
+        "url": "https://www.whitehouse.gov/wp-content/uploads/2023/09/M-23-22-Delivering-a-Digital-First-Public-Experience.pdf",
+        "quote": "Agencies must always maintain an accessible method (i.e., physical availability) for completing a digital service through in-person, paper-based, or other means, so customers without the ability to use a digital service are not deprived of or impeded in their ability to access it.",
+        "relation": "Requires an accessible alternative channel."
+      }
+    ]
+  }
+]

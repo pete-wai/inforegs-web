@@ -1,0 +1,588 @@
+[
+  {
+    "id": "cisa-network-annex",
+    "title": "Mitigate network infrastructure threats",
+    "action": "Follow applicable technical annexes and report until mitigation",
+    "actor": "Federal civilian executive branch agency",
+    "when": "On issuance of each applicable annex; report every 30 days until fully mitigated",
+    "scope": "Applies to systems and annexes identified in the directive.",
+    "steps": [
+      {
+        "doc": "bod1602",
+        "title": "BOD 16-02: Threat to Network Infrastructure Devices",
+        "issuer": "CISA",
+        "kind": "Directive",
+        "date": "2016-09-27",
+        "locator": "Required Actions",
+        "url": "https://www.cisa.gov/news-events/directives/bod-16-02-threat-network-infrastructure-devices",
+        "quote": "Agencies must comply with the deadline timeframe referenced in the “Required Actions” of this directive for any future Technical Annexes of NCCIC Analysis Report AR-16-20173, triggered on the date of issuance of each additional Technical Annex.",
+        "relation": "Requires action on future annexes; annex availability and current applicability need confirmation."
+      },
+      {
+        "doc": "bod1602",
+        "title": "BOD 16-02: Threat to Network Infrastructure Devices",
+        "issuer": "CISA",
+        "kind": "Directive",
+        "date": "2016-09-27",
+        "locator": "Required Actions",
+        "url": "https://www.cisa.gov/news-events/directives/bod-16-02-threat-network-infrastructure-devices",
+        "quote": "Provide additional reports or plans of action and milestones every 30 days thereafter until full mitigation is achieved.",
+        "relation": "Requires progress reporting until completion."
+      }
+    ],
+    "status": "active",
+    "statusAsOf": "2026-11-27"
+  },
+  {
+    "id": "cisa-kaspersky",
+    "title": "Remove Kaspersky-branded products",
+    "action": "Remove and discontinue use and report progress",
+    "actor": "Federal civilian executive branch agency",
+    "when": "Follow the original milestones; report every 30 days until completion",
+    "scope": "Federal information systems subject to the directive.",
+    "steps": [
+      {
+        "doc": "bod1701",
+        "title": "BOD 17-01: Removal of Kaspersky-branded Products",
+        "issuer": "CISA",
+        "kind": "Directive",
+        "date": "2017-09-13",
+        "locator": "Required Actions",
+        "url": "https://www.cisa.gov/news-events/directives/bod-17-01-removal-kaspersky-branded-products",
+        "quote": "after issuance of this directive, develop and provide to DHS a detailed plan of action to remove and discontinue present and future use of all Kaspersky-branded products beginning 90 calendar days after issuance of this directive.",
+        "relation": "Requires a plan addressing removal and discontinuance, including future use."
+      },
+      {
+        "doc": "bod1701",
+        "title": "BOD 17-01: Removal of Kaspersky-branded Products",
+        "issuer": "CISA",
+        "kind": "Directive",
+        "date": "2017-09-13",
+        "locator": "Required Actions",
+        "url": "https://www.cisa.gov/news-events/directives/bod-17-01-removal-kaspersky-branded-products",
+        "quote": "after issuance of this directive, and unless directed otherwise by DHS based on new information, begin to implement the agency plan of action and provide a status report to DHS on the progress of that implementation every 30 calendar days thereafter until full removal and discontinuance of use is achieved.",
+        "relation": "Requires implementation and progress reporting until completed."
+      }
+    ],
+    "status": "active",
+    "statusAsOf": "2026-11-27"
+  },
+  {
+    "id": "cisa-email-web",
+    "title": "Secure agency email and websites",
+    "action": "Configure required mail and web protections",
+    "actor": "Federal civilian executive branch agency",
+    "when": "Original implementation milestones passed; maintain applicable configurations",
+    "scope": "Agency second-level domains, internet-facing email servers and public websites in scope.",
+    "steps": [
+      {
+        "doc": "bod1801",
+        "title": "BOD 18-01: Enhance Email and Web Security",
+        "issuer": "CISA",
+        "kind": "Directive",
+        "date": "2017-10-16",
+        "locator": "Required Actions",
+        "url": "https://www.cisa.gov/news-events/directives/bod-18-01-enhance-email-and-web-security",
+        "quote": "All internet-facing mail servers to offer STARTTLS, and",
+        "relation": "Requires STARTTLS as part of the directive’s email security plan."
+      },
+      {
+        "doc": "bod1801",
+        "title": "BOD 18-01: Enhance Email and Web Security",
+        "issuer": "CISA",
+        "kind": "Directive",
+        "date": "2017-10-16",
+        "locator": "Required Actions",
+        "url": "https://www.cisa.gov/news-events/directives/bod-18-01-enhance-email-and-web-security",
+        "quote": "All second-level agency domains to have valid SPF/DMARC records, with at minimum a DMARC policy of “p=none” and at least one address defined as a recipient of aggregate and/or failure reports.",
+        "relation": "Specifies initial DNS policy; the directive also requires a reject policy after one year."
+      },
+      {
+        "doc": "bod1801",
+        "title": "BOD 18-01: Enhance Email and Web Security",
+        "issuer": "CISA",
+        "kind": "Directive",
+        "date": "2017-10-16",
+        "locator": "Required Actions",
+        "url": "https://www.cisa.gov/news-events/directives/bod-18-01-enhance-email-and-web-security",
+        "quote": "All publicly accessible Federal websites and web services provide service through a secure connection",
+        "relation": "The accompanying linked text specifies HTTPS-only with HSTS; the directive also addresses weak protocols and ciphers."
+      }
+    ],
+    "status": "active",
+    "statusAsOf": "2026-11-27"
+  },
+  {
+    "id": "cisa-hva",
+    "title": "Assess and remediate high value assets",
+    "action": "Keep HVA contacts and inventories current; remediate assessment findings",
+    "actor": "Federal civilian executive branch agency",
+    "when": "Annually and quarterly; following assessment reports",
+    "scope": "All agencies perform Actions 1–2; selected agencies perform assessment and remediation actions.",
+    "steps": [
+      {
+        "doc": "bod1802",
+        "title": "BOD 18-02: Securing High Value Assets",
+        "issuer": "CISA",
+        "kind": "Directive",
+        "date": "2018-05-07",
+        "locator": "Required Actions",
+        "url": "https://www.cisa.gov/news-events/directives/bod-18-02-securing-high-value-assets",
+        "quote": "At least annually, review Agency POC information, and re-certify or submit updates as changes are made.",
+        "relation": "Requires annual review of assessment coordination contacts."
+      },
+      {
+        "doc": "bod1802",
+        "title": "BOD 18-02: Securing High Value Assets",
+        "issuer": "CISA",
+        "kind": "Directive",
+        "date": "2018-05-07",
+        "locator": "Required Actions",
+        "url": "https://www.cisa.gov/news-events/directives/bod-18-02-securing-high-value-assets",
+        "quote": "Once submitted, review the Agency HVA list on a quarterly basis and provide updates and modifications via HSIN.",
+        "relation": "Requires quarterly inventory review and updates."
+      },
+      {
+        "doc": "bod1802",
+        "title": "BOD 18-02: Securing High Value Assets",
+        "issuer": "CISA",
+        "kind": "Directive",
+        "date": "2018-05-07",
+        "locator": "Required Actions",
+        "url": "https://www.cisa.gov/news-events/directives/bod-18-02-securing-high-value-assets",
+        "quote": "Within 30 days of receipt of the RVA and/or SAR reports identifying major or critical weakness to an assessed HVA, remediate all major or critical weaknesses and provide notification to DHS that each identified weakness was addressed.",
+        "relation": "Requires remediation or a signed plan and subsequent progress reporting under the following provisions."
+      }
+    ],
+    "status": "active",
+    "statusAsOf": "2026-11-27"
+  },
+  {
+    "id": "cisa-vdp",
+    "title": "Maintain a vulnerability disclosure policy",
+    "action": "Publish a policy, receive reports, and include internet-accessible services",
+    "actor": "Federal civilian executive branch agency",
+    "when": "Ongoing after original publication milestones",
+    "scope": "Internet-accessible systems and services, subject to the directive’s third-party considerations.",
+    "steps": [
+      {
+        "doc": "bod2001",
+        "title": "BOD 20-01: Develop and Publish a Vulnerability Disclosure Policy",
+        "issuer": "CISA",
+        "kind": "Directive",
+        "date": "2020-09-02",
+        "locator": "Required Actions",
+        "url": "https://www.cisa.gov/news-events/directives/bod-20-01-develop-and-publish-vulnerability-disclosure-policy",
+        "quote": "Before the publication of a vulnerability disclosure policy, an agency must have the capability to receive unsolicited reports about potential security vulnerabilities.",
+        "relation": "Requires capability to receive unsolicited reports."
+      },
+      {
+        "doc": "bod2001",
+        "title": "BOD 20-01: Develop and Publish a Vulnerability Disclosure Policy",
+        "issuer": "CISA",
+        "kind": "Directive",
+        "date": "2020-09-02",
+        "locator": "Required Actions",
+        "url": "https://www.cisa.gov/news-events/directives/bod-20-01-develop-and-publish-vulnerability-disclosure-policy",
+        "quote": "All newly launched internet-accessible systems or services must be included in the scope of the policy.",
+        "relation": "Requires scope for newly launched services; directive says all internet-accessible systems and services must be in scope by two years."
+      },
+      {
+        "doc": "bod2001",
+        "title": "BOD 20-01: Develop and Publish a Vulnerability Disclosure Policy",
+        "issuer": "CISA",
+        "kind": "Directive",
+        "date": "2020-09-02",
+        "locator": "Required Actions",
+        "url": "https://www.cisa.gov/news-events/directives/bod-20-01-develop-and-publish-vulnerability-disclosure-policy",
+        "quote": "the policy must be updated to include the new system or service explicitly.",
+        "relation": "Requires an explicit update if existing policy scope does not implicitly include a new service."
+      }
+    ],
+    "status": "active",
+    "statusAsOf": "2026-11-27"
+  },
+  {
+    "id": "cisa-asset-discovery",
+    "title": "Discover assets and enumerate vulnerabilities",
+    "action": "Scan, report, and maintain on-demand discovery capabilities",
+    "actor": "Federal civilian executive branch agency",
+    "when": "Every 7 days for discovery and every 14 days for enumeration",
+    "scope": "In-scope FCEB information systems, including discovered roaming devices.",
+    "steps": [
+      {
+        "doc": "bod2301",
+        "title": "BOD 23-01: Improving Asset Visibility and Vulnerability Detection on Federal Networks",
+        "issuer": "CISA",
+        "kind": "Directive",
+        "date": "2022-10-03",
+        "locator": "Required Actions",
+        "url": "https://www.cisa.gov/news-events/directives/bod-23-01-improving-asset-visibility-and-vulnerability-detection-federal-networks",
+        "quote": "Perform automated asset discovery every 7 days. While many methods and technologies can be used to accomplish this task, at minimum this discovery must cover the entire IPv4 space used by the agency.",
+        "relation": "Requires automated asset discovery."
+      },
+      {
+        "doc": "bod2301",
+        "title": "BOD 23-01: Improving Asset Visibility and Vulnerability Detection on Federal Networks",
+        "issuer": "CISA",
+        "kind": "Directive",
+        "date": "2022-10-03",
+        "locator": "Required Actions",
+        "url": "https://www.cisa.gov/news-events/directives/bod-23-01-improving-asset-visibility-and-vulnerability-detection-federal-networks",
+        "quote": "Initiate vulnerability enumeration across all discovered assets, including all discovered nomadic/roaming devices (e.g., laptops), every 14 days.",
+        "relation": "Requires initiation of vulnerability enumeration every 14 days."
+      },
+      {
+        "doc": "bod2301",
+        "title": "BOD 23-01: Improving Asset Visibility and Vulnerability Detection on Federal Networks",
+        "issuer": "CISA",
+        "kind": "Directive",
+        "date": "2022-10-03",
+        "locator": "Required Actions",
+        "url": "https://www.cisa.gov/news-events/directives/bod-23-01-improving-asset-visibility-and-vulnerability-detection-federal-networks",
+        "quote": "All vulnerability detection signatures used must be updated at an interval no greater than 24 hours from the last vendor-released signature update.",
+        "relation": "Sets signature update interval."
+      },
+      {
+        "doc": "bod2301",
+        "title": "BOD 23-01: Improving Asset Visibility and Vulnerability Detection on Federal Networks",
+        "issuer": "CISA",
+        "kind": "Directive",
+        "date": "2022-10-03",
+        "locator": "Required Actions",
+        "url": "https://www.cisa.gov/news-events/directives/bod-23-01-improving-asset-visibility-and-vulnerability-detection-federal-networks",
+        "quote": "Develop and maintain the operational capability to initiate on-demand asset discovery and vulnerability enumeration to identify specific assets or subsets of vulnerabilities within 72 hours of receiving a request from CISA and provide the available results to CISA within 7 days of request.",
+        "relation": "Requires on-demand capability and reporting."
+      }
+    ],
+    "status": "active",
+    "statusAsOf": "2026-11-27"
+  },
+  {
+    "id": "cisa-management-interfaces",
+    "title": "Protect internet-exposed management interfaces",
+    "action": "Remove public exposure or enforce qualifying zero-trust access",
+    "actor": "Federal civilian executive branch agency",
+    "when": "Within 14 days of discovery or CISA notification; ongoing",
+    "scope": "In-scope networked management interfaces on agency and third-party hosted federal systems.",
+    "steps": [
+      {
+        "doc": "bod2302",
+        "title": "BOD 23-02: Mitigating the Risk from Internet-Exposed Management Interfaces",
+        "issuer": "CISA",
+        "kind": "Directive",
+        "date": "2023-06-13",
+        "locator": "Required Actions",
+        "url": "https://www.cisa.gov/news-events/directives/binding-operational-directive-23-02",
+        "quote": "Within 14 days of notification by CISA or discovery by an agency of a networked management interface in scope for this Directive, agencies will take at least one of the following actions:",
+        "relation": "Starts the remediation clock; the directive specifies removing internet access or a separate zero-trust policy enforcement point."
+      },
+      {
+        "doc": "bod2302",
+        "title": "BOD 23-02: Mitigating the Risk from Internet-Exposed Management Interfaces",
+        "issuer": "CISA",
+        "kind": "Directive",
+        "date": "2023-06-13",
+        "locator": "Required Actions",
+        "url": "https://www.cisa.gov/news-events/directives/binding-operational-directive-23-02",
+        "quote": "Agencies will implement technical and/or management controls to ensure that all management interfaces on existing and newly added devices, identified as in scope for this Directive, have at least one of the following protections in place:",
+        "relation": "Requires continuing controls for existing and new devices."
+      }
+    ],
+    "status": "active",
+    "statusAsOf": "2026-11-27"
+  },
+  {
+    "id": "cisa-scuba",
+    "title": "Secure in-scope cloud tenants",
+    "action": "Inventory, configure, assess and report cloud tenants",
+    "actor": "Federal civilian executive branch agency",
+    "when": "Annually for inventory; continuous or quarterly reporting; new tenants before ATO",
+    "scope": "Operational cloud tenants with a current finalized applicable SCuBA baseline; baselines not updated within one year fall out of scope.",
+    "steps": [
+      {
+        "doc": "bod2501",
+        "title": "BOD 25-01: Implementing Secure Practices for Cloud Services",
+        "issuer": "CISA",
+        "kind": "Directive",
+        "date": "2024-12-17",
+        "locator": "Required Actions",
+        "url": "https://www.cisa.gov/news-events/directives/bod-25-01-implementing-secure-practices-cloud-services",
+        "quote": "Update this inventory in the first quarter annually, following CISA reporting instructions.",
+        "relation": "Requires annual inventory update."
+      },
+      {
+        "doc": "bod2501",
+        "title": "BOD 25-01: Implementing Secure Practices for Cloud Services",
+        "issuer": "CISA",
+        "kind": "Directive",
+        "date": "2024-12-17",
+        "locator": "Required Actions",
+        "url": "https://www.cisa.gov/news-events/directives/bod-25-01-implementing-secure-practices-cloud-services",
+        "quote": "Manually report the results of the most recent SCuBA assessment tool version to CISA quarterly in a CISA approved, machine-readable format, following CISA reporting instructions.",
+        "relation": "Provides manual quarterly reporting where automated reporting is not used."
+      },
+      {
+        "doc": "bod2501",
+        "title": "BOD 25-01: Implementing Secure Practices for Cloud Services",
+        "issuer": "CISA",
+        "kind": "Directive",
+        "date": "2024-12-17",
+        "locator": "Required Actions",
+        "url": "https://www.cisa.gov/news-events/directives/bod-25-01-implementing-secure-practices-cloud-services",
+        "quote": "Implement all mandatory SCuBA Secure Configuration Baselines and begin continuous monitoring for new cloud tenants prior to granting an Authorization to Operate (ATO).",
+        "relation": "Requires mandatory baseline and monitoring for new in-scope tenants before ATO."
+      },
+      {
+        "doc": "bod2501",
+        "title": "BOD 25-01: Implementing Secure Practices for Cloud Services",
+        "issuer": "CISA",
+        "kind": "Directive",
+        "date": "2024-12-17",
+        "locator": "Required Actions",
+        "url": "https://www.cisa.gov/news-events/directives/bod-25-01-implementing-secure-practices-cloud-services",
+        "quote": "Agencies shall identify and explain deviations in the output of the SCuBA assessment tools when reported to CISA.",
+        "relation": "Requires reporting and explanation of deviations; authorizing officials may accept risk under agency policy."
+      }
+    ],
+    "status": "active",
+    "statusAsOf": "2026-11-27"
+  },
+  {
+    "id": "cisa-eos-edge",
+    "title": "Manage end-of-support edge devices",
+    "action": "Update, inventory, and decommission covered edge devices",
+    "actor": "Federal civilian executive branch agency",
+    "when": "Immediate and phased deadlines measured from February 5, 2026",
+    "scope": "Edge devices within directive scope, including systems operated on behalf of an agency.",
+    "steps": [
+      {
+        "doc": "bod2602",
+        "title": "BOD 26-02: Mitigating Risk From End-of-Support Edge Devices",
+        "issuer": "CISA",
+        "kind": "Directive",
+        "date": "2026-02-05",
+        "locator": "Required Actions",
+        "url": "https://www.cisa.gov/news-events/directives/bod-26-02-mitigating-risk-end-support-edge-devices",
+        "quote": "Update each vendor supported edge device running EOS software, including firmware, to a vendor-supported software version, where such an update does not adversely impact mission critical functionality.",
+        "relation": "Immediate update action subject to the stated mission condition."
+      },
+      {
+        "doc": "bod2602",
+        "title": "BOD 26-02: Mitigating Risk From End-of-Support Edge Devices",
+        "issuer": "CISA",
+        "kind": "Directive",
+        "date": "2026-02-05",
+        "locator": "Required Actions",
+        "url": "https://www.cisa.gov/news-events/directives/bod-26-02-mitigating-risk-end-support-edge-devices",
+        "quote": "Establish a process for continuous discovery of all edge devices within their environments and maintaining an inventory of those that are EOS or will become EOS within twelve months and are within the scope of this Directive.",
+        "relation": "Requires continuous discovery within 24 months of issuance."
+      },
+      {
+        "doc": "bod2602",
+        "title": "BOD 26-02: Mitigating Risk From End-of-Support Edge Devices",
+        "issuer": "CISA",
+        "kind": "Directive",
+        "date": "2026-02-05",
+        "locator": "Required Actions",
+        "url": "https://www.cisa.gov/news-events/directives/bod-26-02-mitigating-risk-end-support-edge-devices",
+        "quote": "Decommission all identified EOS edge devices from agency networks, replacing devices as needed with vendor-supported devices that can receive current security updates.",
+        "relation": "Requires decommissioning within 18 months; the directive also has earlier and later phased requirements."
+      }
+    ],
+    "status": "active",
+    "statusAsOf": "2026-11-27"
+  },
+  {
+    "id": "cisa-ivanti",
+    "title": "Respond to affected Ivanti devices",
+    "action": "Hunt, isolate, remediate and report for affected products",
+    "actor": "Federal civilian executive branch agency",
+    "when": "Under V2 supplemental direction; reporting upon request and updates as specified",
+    "scope": "Affected Ivanti Connect Secure and Policy Secure solutions. The directive and V2 supplemental direction appear in CISA’s active listing as of November 27, 2026.",
+    "steps": [
+      {
+        "doc": "ed2401",
+        "title": "ED 24-01: Mitigate Ivanti Connect Secure and Ivanti Policy Secure Vulnerabilities",
+        "issuer": "CISA",
+        "kind": "Directive",
+        "date": "2024-01-19",
+        "locator": "Required Actions",
+        "url": "https://www.cisa.gov/news-events/directives/ed-24-01-mitigate-ivanti-connect-secure-and-ivanti-policy-secure-vulnerabilities",
+        "quote": "Continue threat hunting on any systems connected to—or recently connected to—the affected Ivanti device.",
+        "relation": "Requires continued hunting for affected products."
+      },
+      {
+        "doc": "ed2401",
+        "title": "ED 24-01: Mitigate Ivanti Connect Secure and Ivanti Policy Secure Vulnerabilities",
+        "issuer": "CISA",
+        "kind": "Directive",
+        "date": "2024-01-19",
+        "locator": "Required Actions",
+        "url": "https://www.cisa.gov/news-events/directives/ed-24-01-mitigate-ivanti-connect-secure-and-ivanti-policy-secure-vulnerabilities",
+        "quote": "For all products returned to service, apply future updates that address the vulnerabilities referenced in this",
+        "relation": "The sentence continues in the directive and requires relevant updates no later than 48 hours after Ivanti releases them."
+      }
+    ],
+    "status": "active",
+    "statusAsOf": "2026-11-27"
+  },
+  {
+    "id": "cisa-exchange",
+    "title": "Mitigate the Microsoft Exchange hybrid vulnerability",
+    "action": "Inventory, update or disconnect affected servers and report",
+    "actor": "Federal civilian executive branch agency",
+    "when": "Original deadline August 11, 2025; remains effective until CISA terminates or confirms completion",
+    "scope": "Microsoft Exchange hybrid environments and end-of-life servers covered by the directive.",
+    "steps": [
+      {
+        "doc": "ed2502",
+        "title": "ED 25-02: Mitigate Microsoft Exchange Vulnerability",
+        "issuer": "CISA",
+        "kind": "Directive",
+        "date": "2025-08-07",
+        "locator": "Required Actions",
+        "url": "https://www.cisa.gov/news-events/directives/ed-25-02-mitigate-microsoft-exchange-vulnerability",
+        "quote": "Disconnect all servers not eligible for the April 2025 Hotfix Updates (HUs), to include end-of-life Microsoft Exchange servers identified by the Exchange Server Health Checker script.",
+        "relation": "Requires disconnection of ineligible servers."
+      },
+      {
+        "doc": "ed2502",
+        "title": "ED 25-02: Mitigate Microsoft Exchange Vulnerability",
+        "issuer": "CISA",
+        "kind": "Directive",
+        "date": "2025-08-07",
+        "locator": "Required Actions",
+        "url": "https://www.cisa.gov/news-events/directives/ed-25-02-mitigate-microsoft-exchange-vulnerability",
+        "quote": "Ensure the update is applied to all hybrid Exchange Servers.",
+        "relation": "Requires the identified April 2025 hotfix for hybrid servers that remain connected."
+      }
+    ],
+    "status": "active",
+    "statusAsOf": "2026-11-27"
+  },
+  {
+    "id": "cisa-cisco-firewall",
+    "title": "Respond to affected Cisco firewalls",
+    "action": "Identify, hunt, isolate compromised devices and apply updates",
+    "actor": "Federal civilian executive branch agency",
+    "when": "Original and V1 deadlines; subsequent updates within 48 hours as directed",
+    "scope": "Public-facing Cisco ASA, Firepower and Secure Firewall models in the directive.",
+    "steps": [
+      {
+        "doc": "ed2503v1",
+        "title": "ED 25-03 V1: Identify and Mitigate Potential Compromise of Cisco Devices",
+        "issuer": "CISA",
+        "kind": "Directive",
+        "date": "2026-04-23",
+        "locator": "Required Actions",
+        "url": "https://www.cisa.gov/news-events/directives/ed-25-03-identify-and-mitigate-potential-compromise-cisco-devices",
+        "quote": "Apply all subsequent updates via Cisco’s download portal within 48 hours of release.",
+        "relation": "Requires continuing updates for the devices identified in the relevant required-action branch."
+      },
+      {
+        "doc": "ed2503v1",
+        "title": "ED 25-03 V1: Identify and Mitigate Potential Compromise of Cisco Devices",
+        "issuer": "CISA",
+        "kind": "Directive",
+        "date": "2026-04-23",
+        "locator": "Required Actions",
+        "url": "https://www.cisa.gov/news-events/directives/ed-25-03-identify-and-mitigate-potential-compromise-cisco-devices",
+        "quote": "If the result is “Compromise Detected,” agencies must: keep the device powered on, immediately disconnect the device from their network, and report the incident to CISA, and work with CISA on incident response, forensics, and eviction actions.",
+        "relation": "Specifies response for the affected Firepower and Secure Firewall branch."
+      }
+    ],
+    "status": "active",
+    "statusAsOf": "2026-11-27"
+  },
+  {
+    "id": "cisa-f5",
+    "title": "Mitigate F5 device vulnerabilities",
+    "action": "Inventory, secure management interfaces, update and decommission",
+    "actor": "Federal civilian executive branch agency",
+    "when": "Original deadlines passed; subsequent updates as specified",
+    "scope": "F5 products and device categories specified in the directive.",
+    "steps": [
+      {
+        "doc": "ed2601",
+        "title": "ED 26-01: Mitigate Vulnerabilities in F5 Devices",
+        "issuer": "CISA",
+        "kind": "Directive",
+        "date": "2025-10-15",
+        "locator": "Required Actions",
+        "url": "https://www.cisa.gov/news-events/directives/ed-26-01-mitigate-vulnerabilities-f5-devices",
+        "quote": "Apply all subsequent updates via F5’s download portal within one (1) week of vendor release.",
+        "relation": "Requires subsequent updates for the devices identified in the relevant required-action branch."
+      },
+      {
+        "doc": "ed2601",
+        "title": "ED 26-01: Mitigate Vulnerabilities in F5 Devices",
+        "issuer": "CISA",
+        "kind": "Directive",
+        "date": "2025-10-15",
+        "locator": "Required Actions",
+        "url": "https://www.cisa.gov/news-events/directives/ed-26-01-mitigate-vulnerabilities-f5-devices",
+        "quote": "For all public-facing F5 devices that have reached end of support, disconnect and decommission these devices.",
+        "relation": "Requires disconnection and decommissioning; agencies unable to disconnect must report the specified information to CISA."
+      },
+      {
+        "doc": "ed2601",
+        "title": "ED 26-01: Mitigate Vulnerabilities in F5 Devices",
+        "issuer": "CISA",
+        "kind": "Directive",
+        "date": "2025-10-15",
+        "locator": "Required Actions",
+        "url": "https://www.cisa.gov/news-events/directives/ed-26-01-mitigate-vulnerabilities-f5-devices",
+        "quote": "If CISA notifies an agency of a BIG-IP cookie leakage vulnerability, the agency shall follow CISA’s accompanying mitigation instructions.",
+        "relation": "Requires mitigation when notified."
+      }
+    ],
+    "status": "active",
+    "statusAsOf": "2026-11-27"
+  },
+  {
+    "id": "cisa-sdwan",
+    "title": "Secure affected Cisco SD-WAN systems",
+    "action": "Collect and provide logs, update, hunt, harden, and report",
+    "actor": "Federal civilian executive branch agency",
+    "when": "V1 original deadlines passed; ongoing log transfer and actions as applicable",
+    "scope": "Covered Cisco SD-WAN systems; V1 supersedes the earlier required actions.",
+    "steps": [
+      {
+        "doc": "ed2603v1",
+        "title": "ED 26-03 V1: Mitigate Vulnerabilities in Cisco SD-WAN Systems",
+        "issuer": "CISA",
+        "kind": "Directive",
+        "date": "2026-03-11",
+        "locator": "Required Actions",
+        "url": "https://www.cisa.gov/news-events/directives/ed-26-03-mitigate-vulnerabilities-cisco-sd-wan-systems",
+        "quote": "Ensure SD-WANs are configured to store logs externally (outside the SD-WAN technology) and that logs are stored or accessible from a centralized location for detection and response.",
+        "relation": "Requires external centralized log availability."
+      },
+      {
+        "doc": "ed2603v1",
+        "title": "ED 26-03 V1: Mitigate Vulnerabilities in Cisco SD-WAN Systems",
+        "issuer": "CISA",
+        "kind": "Directive",
+        "date": "2026-03-11",
+        "locator": "Required Actions",
+        "url": "https://www.cisa.gov/news-events/directives/ed-26-03-mitigate-vulnerabilities-cisco-sd-wan-systems",
+        "quote": "All agencies with Cisco SD-WAN systems must configure their infrastructure to provide all other applicable cloud logs through CISA's CLAW program.",
+        "relation": "Requires applicable cloud-log delivery to CISA; directive also specifies all older, current and future SD-WAN syslogs."
+      },
+      {
+        "doc": "ed2603v1",
+        "title": "ED 26-03 V1: Mitigate Vulnerabilities in Cisco SD-WAN Systems",
+        "issuer": "CISA",
+        "kind": "Directive",
+        "date": "2026-03-11",
+        "locator": "Required Actions",
+        "url": "https://www.cisa.gov/news-events/directives/ed-26-03-mitigate-vulnerabilities-cisco-sd-wan-systems",
+        "quote": "Follow the steps outlined in the Hunt Guidance section of the Supplemental Direction ED 26-03: Hunt & Hardening Guidance for Cisco SD-WAN Systems.",
+        "relation": "Directs threat hunting in accordance with supplemental direction."
+      }
+    ],
+    "status": "active",
+    "statusAsOf": "2026-11-27"
+  }
+]

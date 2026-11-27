@@ -1,0 +1,333 @@
+[
+  {
+    "id": "privacy-sorn",
+    "title": "Publish a system of records notice",
+    "action": "Publish or revise a notice and review proposed routine uses",
+    "actor": "Agency privacy and program officials",
+    "when": "Upon establishment or revision of a Privacy Act system of records; before a new routine use",
+    "scope": "For a system of records subject to 5 U.S.C. § 552a, including its definitions and applicable exceptions.",
+    "steps": [
+      {
+        "doc": "privacy-act",
+        "title": "Privacy Act of 1974",
+        "issuer": "Congress",
+        "kind": "Law",
+        "date": "1974-12-31",
+        "locator": "5 U.S.C. § 552a(e)(4)",
+        "url": "https://uscode.house.gov/us/usc/t5/s552a/",
+        "quote": "subject to the provisions of paragraph (11) of this subsection, publish in the Federal Register upon establishment or revision a notice of the existence and character of the system of records",
+        "relation": "Requires a system of records notice and specifies its contents in subparagraphs (A)–(I)."
+      },
+      {
+        "doc": "privacy-act",
+        "title": "Privacy Act of 1974",
+        "issuer": "Congress",
+        "kind": "Law",
+        "date": "1974-12-31",
+        "locator": "5 U.S.C. § 552a(e)(11)",
+        "url": "https://uscode.house.gov/us/usc/t5/s552a/",
+        "quote": "at least 30 days prior to publication of information under paragraph (4)(D) of this subsection, publish in the Federal Register notice of any new use or intended use of the information in the system, and provide an opportunity for interested persons to submit written data, views, or arguments to the agency",
+        "relation": "Provides notice and comment for new or intended routine uses."
+      }
+    ]
+  },
+  {
+    "id": "privacy-disclosure",
+    "title": "Review a proposed Privacy Act disclosure",
+    "action": "Check consent, request, or an applicable statutory exception",
+    "actor": "Agency officials controlling the records",
+    "when": "Before disclosing a record contained in a system of records",
+    "scope": "Disclosure restrictions apply to Privacy Act systems of records, subject to the statute’s listed exceptions.",
+    "steps": [
+      {
+        "doc": "privacy-act",
+        "title": "Privacy Act of 1974",
+        "issuer": "Congress",
+        "kind": "Law",
+        "date": "1974-12-31",
+        "locator": "5 U.S.C. § 552a(b)",
+        "url": "https://uscode.house.gov/us/usc/t5/s552a/",
+        "quote": "No agency shall disclose any record which is contained in a system of records by any means of communication to any person, or to another agency, except pursuant to a written request by, or with the prior written consent of, the individual to whom the record pertains",
+        "relation": "The full provision continues with twelve exceptions; evaluate the proposed disclosure against the complete text."
+      },
+      {
+        "doc": "privacy-act",
+        "title": "Privacy Act of 1974",
+        "issuer": "Congress",
+        "kind": "Law",
+        "date": "1974-12-31",
+        "locator": "5 U.S.C. § 552a(a)(7)",
+        "url": "https://uscode.house.gov/us/usc/t5/s552a/",
+        "quote": "the term “routine use” means, with respect to the disclosure of a record, the use of such record for a purpose which is compatible with the purpose for which it was collected",
+        "relation": "Defines routine use; a routine-use disclosure must also satisfy § 552a(b)(3) and notice requirements."
+      }
+    ]
+  },
+  {
+    "id": "privacy-contract",
+    "title": "Contract for a system of records",
+    "action": "Identify covered work and apply Privacy Act requirements",
+    "actor": "Agency and contracting officer; contractor under applicable contract",
+    "when": "When contracting for a system of records to accomplish an agency function",
+    "scope": "The statutory operation trigger and FAR clause prescription have different wording and must be assessed separately.",
+    "steps": [
+      {
+        "doc": "privacy-act",
+        "title": "Privacy Act of 1974",
+        "issuer": "Congress",
+        "kind": "Law",
+        "date": "1974-12-31",
+        "locator": "5 U.S.C. § 552a(m)(1)",
+        "url": "https://uscode.house.gov/us/usc/t5/s552a/",
+        "quote": "When an agency provides by a contract for the operation by or on behalf of the agency of a system of records to accomplish an agency function, the agency shall, consistent with its authority, cause the requirements of this section to be applied to such system.",
+        "relation": "Imposes an agency duty for covered contracted operation."
+      },
+      {
+        "doc": "far52224-2",
+        "title": "FAR 52.224-2 · Privacy Act",
+        "issuer": "FAR Council",
+        "kind": "Rule",
+        "date": "2026-03-13",
+        "locator": "FAR 52.224-2",
+        "url": "https://www.acquisition.gov/far/52.224-2",
+        "quote": "As prescribed in 24.104, insert the following clause in solicitations and contracts, when the design, development, or operation of a system of records on individuals is required to accomplish an agency function:",
+        "relation": "Prescribes the Privacy Act clause for covered design, development, or operation. The clause requires identifying the systems and work; actual contract terms govern contractor performance."
+      }
+    ]
+  },
+  {
+    "id": "records-lifecycle",
+    "title": "Maintain electronic records through their retention period",
+    "action": "Plan controls and migration; review records schedules",
+    "actor": "Agency records managers and system owners",
+    "when": "During planning and throughout the system life cycle",
+    "scope": "Electronic information systems containing federal records; approved schedules determine retention and disposition.",
+    "steps": [
+      {
+        "doc": "36cfr1236",
+        "title": "Electronic Records Management",
+        "issuer": "NARA",
+        "kind": "Rule",
+        "date": "2009-10-02",
+        "locator": "36 C.F.R. § 1236.12(b)",
+        "url": "https://www.ecfr.gov/current/title-36/chapter-XII/subchapter-B/part-1236",
+        "quote": "That all records in the system will be retrievable and usable for as long as needed to conduct agency business (i.e., for their NARA-approved retention period).",
+        "relation": "Requires usability for the approved retention period and planning and budgeting for migration when records outlive the system."
+      },
+      {
+        "doc": "36cfr1236",
+        "title": "Electronic Records Management",
+        "issuer": "NARA",
+        "kind": "Rule",
+        "date": "2009-10-02",
+        "locator": "36 C.F.R. § 1236.26(a)",
+        "url": "https://www.ecfr.gov/current/title-36/chapter-XII/subchapter-B/part-1236",
+        "quote": "If not, agencies must submit an SF 115, Request for Records Disposition Authority, to NARA.",
+        "relation": "If periodic review finds records not properly identified and described or schedule descriptions and retention periods do not reflect current content and use, the agency submits a disposition request."
+      }
+    ]
+  },
+  {
+    "id": "records-transfer",
+    "title": "Transfer permanent electronic records",
+    "action": "Provide records and required transfer metadata to NARA",
+    "actor": "Agency records managers",
+    "when": "When transfer to National Archives legal and physical custody occurs",
+    "scope": "Permanent records eligible for transfer; specific transfer formats, timing and approved disposition authorities also apply.",
+    "steps": [
+      {
+        "doc": "36cfr1236",
+        "title": "Electronic Records Management",
+        "issuer": "NARA",
+        "kind": "Rule",
+        "date": "2023-05-04",
+        "locator": "36 C.F.R. § 1236.58",
+        "url": "https://www.ecfr.gov/current/title-36/chapter-XII/subchapter-B/part-1236",
+        "quote": "When agencies transfer permanent records to the National Archives' legal and physical custody, the agency must provide transfer metadata to NARA.",
+        "relation": "Requires transfer metadata; the rule identifies required metadata and ERA submission."
+      }
+    ]
+  },
+  {
+    "id": "records-digitization",
+    "title": "Dispose of digitized temporary source records",
+    "action": "Validate digitization and check authority and restrictions before disposal",
+    "actor": "Agency records managers",
+    "when": "When disposing of temporary source records after digitization",
+    "scope": "Applies to temporary source records digitized under 36 C.F.R. Part 1236, Subpart D; permanent records have different requirements.",
+    "steps": [
+      {
+        "doc": "36cfr1236",
+        "title": "Electronic Records Management",
+        "issuer": "NARA",
+        "kind": "Rule",
+        "date": "2024-05-30",
+        "locator": "36 C.F.R. § 1236.36(a)",
+        "url": "https://www.ecfr.gov/current/title-36/chapter-XII/subchapter-B/part-1236",
+        "quote": "When an agency disposes of source records, it must have an approved agency records schedule or identify an applicable General Records Schedule.",
+        "relation": "Requires a disposition authority for source records."
+      },
+      {
+        "doc": "36cfr1236",
+        "title": "Electronic Records Management",
+        "issuer": "NARA",
+        "kind": "Rule",
+        "date": "2024-05-30",
+        "locator": "36 C.F.R. § 1236.36(c)",
+        "url": "https://www.ecfr.gov/current/title-36/chapter-XII/subchapter-B/part-1236",
+        "quote": "Agencies must consider any existing legal restrictions, such as a litigation hold, before destroying the source records.",
+        "relation": "Requires consideration of applicable restrictions before destruction."
+      }
+    ]
+  },
+  {
+    "id": "accessibility-scope",
+    "title": "Scope the revised Section 508 standards",
+    "action": "Evaluate ICT and any specific exception",
+    "actor": "Agency ICT and accessibility officials",
+    "when": "When ICT is procured, developed, maintained, or used",
+    "scope": "The revised standards have specific scope and exceptions; the existence of a contractor does not alone establish the incidental-contract exception.",
+    "steps": [
+      {
+        "doc": "section508standards",
+        "title": "Revised 508 Standards",
+        "issuer": "U.S. Access Board",
+        "kind": "Standard",
+        "date": "2017-01-18",
+        "locator": "36 C.F.R. Part 1194, Appendix A, E201.1",
+        "url": "https://www.access-board.gov/ict/",
+        "quote": "ICT that is procured, developed, maintained, or used by agencies shall conform to the Revised 508 Standards.",
+        "relation": "States the general application of the revised standards."
+      },
+      {
+        "doc": "section508standards",
+        "title": "Revised 508 Standards",
+        "issuer": "U.S. Access Board",
+        "kind": "Standard",
+        "date": "2017-01-18",
+        "locator": "36 C.F.R. Part 1194, Appendix A, E202.2",
+        "url": "https://www.access-board.gov/ict/",
+        "quote": "Any component or portion of existing ICT that complies with an earlier standard issued pursuant to Section 508 of the Rehabilitation Act of 1973, as amended (as republished in Appendix D), and that has not been altered on or after January 18, 2018, shall not be required to be modified to conform to the Revised 508 Standards.",
+        "relation": "Provides a conditional safe harbor for qualifying legacy ICT."
+      },
+      {
+        "doc": "section508standards",
+        "title": "Revised 508 Standards",
+        "issuer": "U.S. Access Board",
+        "kind": "Standard",
+        "date": "2017-01-18",
+        "locator": "36 C.F.R. Part 1194, Appendix A, E202.4",
+        "url": "https://www.access-board.gov/ict/",
+        "quote": "ICT acquired by a contractor incidental to a contract shall not be required to conform to the Revised 508 Standards.",
+        "relation": "Provides an exception for contractor-acquired ICT incidental to a contract, not a blanket exception for contractor services."
+      }
+    ]
+  },
+  {
+    "id": "accessibility-exemption",
+    "title": "Document accessibility exceptions and provide alternatives",
+    "action": "Document the basis and arrange alternative access when required",
+    "actor": "Responsible agency official and acquisition personnel",
+    "when": "When undue burden, fundamental alteration, or commercial nonavailability applies",
+    "scope": "The relevant exception or exemption must be determined under its specific conditions.",
+    "steps": [
+      {
+        "doc": "section508standards",
+        "title": "Revised 508 Standards",
+        "issuer": "U.S. Access Board",
+        "kind": "Standard",
+        "date": "2017-01-18",
+        "locator": "36 C.F.R. Part 1194, Appendix A, E202.6.2",
+        "url": "https://www.access-board.gov/ict/",
+        "quote": "The responsible agency official shall document in writing the basis for determining that conformance to requirements in the Revised 508 Standards constitute an undue burden on the agency, or would result in a fundamental alteration in the nature of the ICT.",
+        "relation": "Requires written support for an undue burden or fundamental alteration determination."
+      },
+      {
+        "doc": "section508standards",
+        "title": "Revised 508 Standards",
+        "issuer": "U.S. Access Board",
+        "kind": "Standard",
+        "date": "2017-01-18",
+        "locator": "36 C.F.R. Part 1194, Appendix A, E202.6.3",
+        "url": "https://www.access-board.gov/ict/",
+        "quote": "Where conformance to one or more requirements in the Revised 508 Standards imposes an undue burden or a fundamental alteration in the nature of the ICT, the agency shall provide individuals with disabilities access to and use of information and data by an alternative means that meets identified needs.",
+        "relation": "Requires alternative means in those circumstances."
+      },
+      {
+        "doc": "section508standards",
+        "title": "Revised 508 Standards",
+        "issuer": "U.S. Access Board",
+        "kind": "Standard",
+        "date": "2017-01-18",
+        "locator": "36 C.F.R. Part 1194, Appendix A, E202.7",
+        "url": "https://www.access-board.gov/ict/",
+        "quote": "Where ICT conforming to one or more requirements in the Revised 508 Standards is not commercially available, the agency shall procure the ICT that best meets the Revised 508 Standards consistent with the agency’s business needs.",
+        "relation": "Sets the best-meets rule; E202.7.1 and E202.7.2 address documentation and alternative access."
+      }
+    ]
+  },
+  {
+    "id": "cloud-reuse",
+    "title": "Reuse a cloud authorization and retain agency risk responsibility",
+    "action": "Review the authorization package and make the agency authorization decision",
+    "actor": "Agency authorizing official",
+    "when": "When authorizing an in-scope cloud service with an existing FedRAMP authorization",
+    "scope": "FedRAMP scope and exclusions, authorization status and agency-specific risk must be checked.",
+    "steps": [
+      {
+        "doc": "44usc3613",
+        "title": "Roles and responsibilities of agencies",
+        "issuer": "Congress",
+        "kind": "Law",
+        "date": "2022-12-23",
+        "locator": "44 U.S.C. § 3613(a)(3)",
+        "url": "https://uscode.house.gov/us/usc/t44/s3613/",
+        "quote": "to the extent practicable, for any cloud computing product or service the agency seeks to authorize that has received a FedRAMP authorization, use the existing assessments of security controls and materials within any FedRAMP authorization package for that cloud computing product or service",
+        "relation": "Directs practicable reuse; § 3613 has a scheduled repeal effective December 23, 2027."
+      },
+      {
+        "doc": "m2415",
+        "title": "Modernizing the Federal Risk and Authorization Management Program",
+        "issuer": "OMB",
+        "kind": "Policy",
+        "date": "2024-07-25",
+        "locator": "§ IV(c), p. 9",
+        "url": "https://www.whitehouse.gov/wp-content/uploads/2024/07/M-24-15-Modernizing-the-Federal-Risk-and-Authorization-Management-Program.pdf",
+        "quote": "Agency authorizing officials determine acceptable risk for their agency, and the FedRAMP Director determines acceptable risk for what can be called a FedRAMP authorization.",
+        "relation": "Separates agency risk decisions from FedRAMP authorization."
+      }
+    ]
+  },
+  {
+    "id": "acquisition-safeguards",
+    "title": "Apply contract safeguards",
+    "action": "Determine clauses and inspect the resulting contract",
+    "actor": "Contracting officer and contractor",
+    "when": "When procuring IT or system-of-records services",
+    "scope": "FAR 52.239-1 is a prescribed clause; contractor duties apply through the actual contract and any permitted variations.",
+    "steps": [
+      {
+        "doc": "far39106",
+        "title": "FAR 39.106 · Contract clause",
+        "issuer": "FAR Council",
+        "kind": "Rule",
+        "date": "2026-03-13",
+        "locator": "FAR 39.106",
+        "url": "https://www.acquisition.gov/far/39.106",
+        "quote": "The contracting officer shall insert a clause substantially the same as the clause at 52.239-1, Privacy or Security Safeguards, in solicitations and contracts for information technology which require security of information technology, and/or are for the design, development, or operation of a system of records using commercial information technology services or support services.",
+        "relation": "Sets the clause prescription, distinct from the clause’s performance terms."
+      },
+      {
+        "doc": "far52239-1",
+        "title": "FAR 52.239-1 · Privacy or Security Safeguards",
+        "issuer": "FAR Council",
+        "kind": "Rule",
+        "date": "2026-03-13",
+        "locator": "FAR 52.239-1",
+        "url": "https://www.acquisition.gov/far/52.239-1",
+        "quote": "If new or unanticipated threats or hazards are discovered by either the Government or the Contractor, or if existing safeguards have ceased to function, the discoverer shall immediately bring the situation to the attention of the other party.",
+        "relation": "The model clause provides a mutual notification duty when incorporated; actual contract language controls."
+      }
+    ]
+  }
+]

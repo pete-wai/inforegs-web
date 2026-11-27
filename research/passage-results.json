@@ -1,0 +1,2284 @@
+[
+  {
+    "file": "authority.json",
+    "activity": "trace-categorization",
+    "doc": "44usc3504",
+    "locator": "§ 3504(a)(1)(A)",
+    "url": "https://uscode.house.gov/us/usc/119-142/t44/s3504/",
+    "quote": "develop, coordinate and oversee the implementation of Federal information resources management policies, principles, standards, and guidelines",
+    "result": "matched",
+    "source": {
+      "status": 200,
+      "final_url": "https://uscode.house.gov/us/usc/119-142/t44/s3504/",
+      "type": "html"
+    }
+  },
+  {
+    "file": "authority.json",
+    "activity": "trace-categorization",
+    "doc": "a130",
+    "locator": "Appendix I, § 4(a)(2)",
+    "url": "https://www.archives.gov/files/records-mgmt/pdf/a130revised.pdf",
+    "quote": "Categorize information and information systems, in accordance with FIPS Publication 199 and NIST SP 800-60",
+    "result": "matched",
+    "source": {
+      "status": 200,
+      "final_url": "https://www.archives.gov/files/records-mgmt/pdf/a130revised.pdf",
+      "type": "pdf"
+    }
+  },
+  {
+    "file": "authority.json",
+    "activity": "trace-categorization",
+    "doc": "fips199",
+    "locator": "§ 3, Security Categorization Applied to Information Systems, p. 4",
+    "url": "https://nvlpubs.nist.gov/nistpubs/FIPS/NIST.FIPS.199.pdf",
+    "quote": "must consider the security categories of all information types resident on the information system",
+    "result": "matched",
+    "source": {
+      "status": 200,
+      "final_url": "https://nvlpubs.nist.gov/nistpubs/FIPS/NIST.FIPS.199.pdf",
+      "type": "pdf"
+    }
+  },
+  {
+    "file": "authority.json",
+    "activity": "trace-categorization",
+    "doc": "sp800-60v1",
+    "locator": "§ 4.1, Step 1, p. 14",
+    "url": "https://nvlpubs.nist.gov/nistpubs/Legacy/SP/nistspecialpublication800-60v1r1.pdf",
+    "quote": "agencies shall identify all of the applicable information types that are representative of input, stored, processed, and/or output data from each system",
+    "result": "matched",
+    "source": {
+      "status": 200,
+      "final_url": "https://nvlpubs.nist.gov/nistpubs/Legacy/SP/nistspecialpublication800-60v1r1.pdf",
+      "type": "pdf"
+    }
+  },
+  {
+    "file": "branches.json",
+    "activity": "logging",
+    "doc": "44usc3554",
+    "locator": "44 U.S.C. § 3554(b)(7)",
+    "url": "https://uscode.house.gov/us/usc/t44/s3554/",
+    "quote": "procedures for detecting, reporting, and responding to security incidents",
+    "result": "matched",
+    "source": {
+      "status": 200,
+      "final_url": "https://uscode.house.gov/us/usc/t44/s3554/",
+      "type": "html"
+    }
+  },
+  {
+    "file": "branches.json",
+    "activity": "logging",
+    "doc": "m2614",
+    "locator": "Prioritization, p. 2",
+    "url": "https://www.whitehouse.gov/wp-content/uploads/2026/05/M-26-14-Ensuring-Effective-and-Efficient-Agency-Logging-and-Network-Visibility-to-Defend-Against-Evolving-Cyber-Threats.pdf",
+    "quote": "To enable THIRF, agencies must maintain sufficient hot and cold storage as well as the capability to retrieve and centralize logging data from multiple sources to map attack patterns.",
+    "result": "matched",
+    "source": {
+      "status": 200,
+      "final_url": "https://www.whitehouse.gov/wp-content/uploads/2026/05/M-26-14-Ensuring-Effective-and-Efficient-Agency-Logging-and-Network-Visibility-to-Defend-Against-Evolving-Cyber-Threats.pdf",
+      "type": "pdf"
+    }
+  },
+  {
+    "file": "branches.json",
+    "activity": "logging",
+    "doc": "m2614",
+    "locator": "Appendix B ¶ 1, PDF p. 6",
+    "url": "https://www.whitehouse.gov/wp-content/uploads/2026/05/M-26-14-Ensuring-Effective-and-Efficient-Agency-Logging-and-Network-Visibility-to-Defend-Against-Evolving-Cyber-Threats.pdf",
+    "quote": "Retained logs must be actively searchable for a minimum of 6 months after creation to support continuous event monitoring (CEM). They must be retrievable for a year after creation to support threat-hunting, investigation, response, and forensics (THIRF).",
+    "result": "unmatched",
+    "source": {
+      "status": 200,
+      "final_url": "https://www.whitehouse.gov/wp-content/uploads/2026/05/M-26-14-Ensuring-Effective-and-Efficient-Agency-Logging-and-Network-Visibility-to-Defend-Against-Evolving-Cyber-Threats.pdf",
+      "type": "pdf"
+    }
+  },
+  {
+    "file": "branches.json",
+    "activity": "logging",
+    "doc": "m2614",
+    "locator": "Appendix B ¶ 2, PDF p. 6",
+    "url": "https://www.whitehouse.gov/wp-content/uploads/2026/05/M-26-14-Ensuring-Effective-and-Efficient-Agency-Logging-and-Network-Visibility-to-Defend-Against-Evolving-Cyber-Threats.pdf",
+    "quote": "Log storage may be decentralized; however, logs must be readily available to the top-level agency security operations center (SOC) to achieve CEM and THIRF objectives.",
+    "result": "matched",
+    "source": {
+      "status": 200,
+      "final_url": "https://www.whitehouse.gov/wp-content/uploads/2026/05/M-26-14-Ensuring-Effective-and-Efficient-Agency-Logging-and-Network-Visibility-to-Defend-Against-Evolving-Cyber-Threats.pdf",
+      "type": "pdf"
+    }
+  },
+  {
+    "file": "branches.json",
+    "activity": "logging",
+    "doc": "m2614",
+    "locator": "Appendix B ¶ 3, PDF p. 6",
+    "url": "https://www.whitehouse.gov/wp-content/uploads/2026/05/M-26-14-Ensuring-Effective-and-Efficient-Agency-Logging-and-Network-Visibility-to-Defend-Against-Evolving-Cyber-Threats.pdf",
+    "quote": "Logs must include a consistently accurate timestamp.",
+    "result": "matched",
+    "source": {
+      "status": 200,
+      "final_url": "https://www.whitehouse.gov/wp-content/uploads/2026/05/M-26-14-Ensuring-Effective-and-Efficient-Agency-Logging-and-Network-Visibility-to-Defend-Against-Evolving-Cyber-Threats.pdf",
+      "type": "pdf"
+    }
+  },
+  {
+    "file": "branches.json",
+    "activity": "logging",
+    "doc": "m2614",
+    "locator": "Log Access Requirements, p. 3",
+    "url": "https://www.whitehouse.gov/wp-content/uploads/2026/05/M-26-14-Ensuring-Effective-and-Efficient-Agency-Logging-and-Network-Visibility-to-Defend-Against-Evolving-Cyber-Threats.pdf",
+    "quote": "In the event of a known or suspected compromise of one or more Federal networks, agencies shall provide logs and other relevant data to CISA and the Federal Bureau of Investigation (FBI) upon request, to the extent consistent with applicable law, to assist in incident response, investigation, and remediation.",
+    "result": "matched",
+    "source": {
+      "status": 200,
+      "final_url": "https://www.whitehouse.gov/wp-content/uploads/2026/05/M-26-14-Ensuring-Effective-and-Efficient-Agency-Logging-and-Network-Visibility-to-Defend-Against-Evolving-Cyber-Threats.pdf",
+      "type": "pdf"
+    }
+  },
+  {
+    "file": "branches.json",
+    "activity": "logging",
+    "doc": "m2614",
+    "locator": "Agency Logging Plan, p. 3",
+    "url": "https://www.whitehouse.gov/wp-content/uploads/2026/05/M-26-14-Ensuring-Effective-and-Efficient-Agency-Logging-and-Network-Visibility-to-Defend-Against-Evolving-Cyber-Threats.pdf",
+    "quote": "Agencies must submit an Agency Logging Plan to OMB and CISA within 90 days of the publication of the LRA.",
+    "result": "matched",
+    "source": {
+      "status": 200,
+      "final_url": "https://www.whitehouse.gov/wp-content/uploads/2026/05/M-26-14-Ensuring-Effective-and-Efficient-Agency-Logging-and-Network-Visibility-to-Defend-Against-Evolving-Cyber-Threats.pdf",
+      "type": "pdf"
+    }
+  },
+  {
+    "file": "branches.json",
+    "activity": "logging",
+    "doc": "m2614",
+    "locator": "Agency Actions, p. 4",
+    "url": "https://www.whitehouse.gov/wp-content/uploads/2026/05/M-26-14-Ensuring-Effective-and-Efficient-Agency-Logging-and-Network-Visibility-to-Defend-Against-Evolving-Cyber-Threats.pdf",
+    "quote": "Achieve a minimum of Basic (Level 1) across all elements of the maturity model.",
+    "result": "matched",
+    "source": {
+      "status": 200,
+      "final_url": "https://www.whitehouse.gov/wp-content/uploads/2026/05/M-26-14-Ensuring-Effective-and-Efficient-Agency-Logging-and-Network-Visibility-to-Defend-Against-Evolving-Cyber-Threats.pdf",
+      "type": "pdf"
+    }
+  },
+  {
+    "file": "branches.json",
+    "activity": "vulnerability-remediation",
+    "doc": "44usc3553",
+    "locator": "§ 3553(b)(2)",
+    "url": "https://uscode.house.gov/us/usc/t44/s3553/",
+    "quote": "developing and overseeing the implementation of binding operational directives to agencies",
+    "result": "matched",
+    "source": {
+      "status": 200,
+      "final_url": "https://uscode.house.gov/us/usc/t44/s3553/",
+      "type": "html"
+    }
+  },
+  {
+    "file": "branches.json",
+    "activity": "vulnerability-remediation",
+    "doc": "44usc3554",
+    "locator": "44 U.S.C. § 3554(b)(6)",
+    "url": "https://uscode.house.gov/us/usc/t44/s3554/",
+    "quote": "a process for planning, implementing, evaluating, and documenting remedial action to address any deficiencies in the information security policies, procedures, and practices of the agency",
+    "result": "matched",
+    "source": {
+      "status": 200,
+      "final_url": "https://uscode.house.gov/us/usc/t44/s3554/",
+      "type": "html"
+    }
+  },
+  {
+    "file": "branches.json",
+    "activity": "vulnerability-remediation",
+    "doc": "bod2604",
+    "locator": "Required Actions, Phase I",
+    "url": "https://www.cisa.gov/news-events/directives/bod-26-04-prioritizing-security-updates-based-risk",
+    "quote": "Monitor KEV Catalog updates and aggressively mitigate vulnerabilities in accordance with the KEV remediation timelines.",
+    "result": "matched",
+    "source": {
+      "status": 200,
+      "final_url": "https://www.cisa.gov/news-events/directives/bod-26-04-prioritizing-security-updates-based-risk",
+      "type": "html"
+    }
+  },
+  {
+    "file": "branches.json",
+    "activity": "vulnerability-remediation",
+    "doc": "bod2604",
+    "locator": "Required Actions, Phase I",
+    "url": "https://www.cisa.gov/news-events/directives/bod-26-04-prioritizing-security-updates-based-risk",
+    "quote": "Agencies that have not fully automated their vulnerability reporting through the CDM Program must manually report their status on a bi-weekly basis.",
+    "result": "matched",
+    "source": {
+      "status": 200,
+      "final_url": "https://www.cisa.gov/news-events/directives/bod-26-04-prioritizing-security-updates-based-risk",
+      "type": "html"
+    }
+  },
+  {
+    "file": "branches.json",
+    "activity": "vulnerability-remediation",
+    "doc": "bod2604",
+    "locator": "Required Actions, Phase I",
+    "url": "https://www.cisa.gov/news-events/directives/bod-26-04-prioritizing-security-updates-based-risk",
+    "quote": "Once per quarter, or upon a request from CISA, update/attest your agency’s publicly exposed IP addresses and agency-owned domain names via the Cyber Hygiene scope change process.",
+    "result": "matched",
+    "source": {
+      "status": 200,
+      "final_url": "https://www.cisa.gov/news-events/directives/bod-26-04-prioritizing-security-updates-based-risk",
+      "type": "html"
+    }
+  },
+  {
+    "file": "branches.json",
+    "activity": "vulnerability-remediation",
+    "doc": "bod2604",
+    "locator": "Required Actions, Phase II",
+    "url": "https://www.cisa.gov/news-events/directives/bod-26-04-prioritizing-security-updates-based-risk",
+    "quote": "Update agency vulnerability management processes and procedures to support ongoing vulnerability remediation based on the vulnerabilities identified in the CVE database (or a service that provides the same data) and the KEV Catalog.",
+    "result": "matched",
+    "source": {
+      "status": 200,
+      "final_url": "https://www.cisa.gov/news-events/directives/bod-26-04-prioritizing-security-updates-based-risk",
+      "type": "html"
+    }
+  },
+  {
+    "file": "branches.json",
+    "activity": "vulnerability-remediation",
+    "doc": "bod2604",
+    "locator": "Required Actions, Phase III",
+    "url": "https://www.cisa.gov/news-events/directives/bod-26-04-prioritizing-security-updates-based-risk",
+    "quote": "Remediate each vulnerability as quickly as possible and no later than the timelines set forth in Table 1: Remediation Timelines.",
+    "result": "matched",
+    "source": {
+      "status": 200,
+      "final_url": "https://www.cisa.gov/news-events/directives/bod-26-04-prioritizing-security-updates-based-risk",
+      "type": "html"
+    }
+  },
+  {
+    "file": "branches.json",
+    "activity": "vulnerability-remediation",
+    "doc": "bod2604",
+    "locator": "Required Actions, Phase III",
+    "url": "https://www.cisa.gov/news-events/directives/bod-26-04-prioritizing-security-updates-based-risk",
+    "quote": "Continuously identify and tag all agency-owned assets that can be reached from outside the agency network and using a routable IP address.",
+    "result": "matched",
+    "source": {
+      "status": 200,
+      "final_url": "https://www.cisa.gov/news-events/directives/bod-26-04-prioritizing-security-updates-based-risk",
+      "type": "html"
+    }
+  },
+  {
+    "file": "branches.json",
+    "activity": "vulnerability-remediation",
+    "doc": "bod2604",
+    "locator": "Scope",
+    "url": "https://www.cisa.gov/news-events/directives/bod-26-04-prioritizing-security-updates-based-risk",
+    "quote": "For federal information systems hosted in third-party environments, including Federal Risk and Authorization Management Program (FedRAMP) certified environments, each agency is responsible for maintaining an inventory of those systems, obtaining status updates pertaining to this Directive, and ensuring compliance with its requirements through collaborative continuous monitoring.",
+    "result": "matched",
+    "source": {
+      "status": 200,
+      "final_url": "https://www.cisa.gov/news-events/directives/bod-26-04-prioritizing-security-updates-based-risk",
+      "type": "html"
+    }
+  },
+  {
+    "file": "branches.json",
+    "activity": "privacy",
+    "doc": "privacy-act",
+    "locator": "5 U.S.C. § 552a(a)(5)",
+    "url": "https://uscode.house.gov/us/usc/t5/s552a/",
+    "quote": "the term “system of records” means a group of any records under the control of any agency from which information is retrieved by the name of the individual or by some identifying number, symbol, or other identifying particular assigned to the individual",
+    "result": "matched",
+    "source": {
+      "status": 200,
+      "final_url": "https://uscode.house.gov/us/usc/t5/s552a/",
+      "type": "html"
+    }
+  },
+  {
+    "file": "branches.json",
+    "activity": "privacy",
+    "doc": "privacy-act",
+    "locator": "5 U.S.C. § 552a(e)(1)",
+    "url": "https://uscode.house.gov/us/usc/t5/s552a/",
+    "quote": "maintain in its records only such information about an individual as is relevant and necessary to accomplish a purpose of the agency required to be accomplished by statute or by executive order of the President",
+    "result": "matched",
+    "source": {
+      "status": 200,
+      "final_url": "https://uscode.house.gov/us/usc/t5/s552a/",
+      "type": "html"
+    }
+  },
+  {
+    "file": "branches.json",
+    "activity": "privacy",
+    "doc": "egov208",
+    "locator": "§ 208(b)(1)(A)(i)",
+    "url": "https://www.govinfo.gov/content/pkg/PLAW-107publ347/html/PLAW-107publ347.htm",
+    "quote": "developing or procuring information technology that collects, maintains, or disseminates information that is in an identifiable form",
+    "result": "matched",
+    "source": {
+      "status": 200,
+      "final_url": "https://www.govinfo.gov/content/pkg/PLAW-107publ347/html/PLAW-107publ347.htm",
+      "type": "html"
+    }
+  },
+  {
+    "file": "branches.json",
+    "activity": "privacy",
+    "doc": "egov208",
+    "locator": "§ 208(b)(1)(A)(ii)",
+    "url": "https://www.govinfo.gov/content/pkg/PLAW-107publ347/html/PLAW-107publ347.htm",
+    "quote": "includes any information in an identifiable form permitting the physical or online contacting of a specific individual, if identical questions have been posed to, or identical reporting requirements imposed on, 10 or more persons, other than agencies, instrumentalities, or employees of the Federal Government.",
+    "result": "unmatched",
+    "source": {
+      "status": 200,
+      "final_url": "https://www.govinfo.gov/content/pkg/PLAW-107publ347/html/PLAW-107publ347.htm",
+      "type": "html"
+    }
+  },
+  {
+    "file": "branches.json",
+    "activity": "privacy",
+    "doc": "egov208",
+    "locator": "§ 208(b)(1)(B)(i)–(iii)",
+    "url": "https://www.govinfo.gov/content/pkg/PLAW-107publ347/html/PLAW-107publ347.htm",
+    "quote": "conduct a privacy impact assessment",
+    "result": "matched",
+    "source": {
+      "status": 200,
+      "final_url": "https://www.govinfo.gov/content/pkg/PLAW-107publ347/html/PLAW-107publ347.htm",
+      "type": "html"
+    }
+  },
+  {
+    "file": "branches.json",
+    "activity": "records",
+    "doc": "44usc3101",
+    "locator": "44 U.S.C. § 3101",
+    "url": "https://www.archives.gov/about/laws/fed-agencies.html",
+    "quote": "The head of each Federal agency shall make and preserve records containing adequate and proper documentation of the organization, functions, policies, decisions, procedures, and essential transactions of the agency",
+    "result": "matched",
+    "source": {
+      "status": 200,
+      "final_url": "https://www.archives.gov/about/laws/fed-agencies.html",
+      "type": "html"
+    }
+  },
+  {
+    "file": "branches.json",
+    "activity": "records",
+    "doc": "44usc3303a",
+    "locator": "44 U.S.C. § 3303a(b)",
+    "url": "https://uscode.house.gov/us/usc/t44/s3303a/",
+    "quote": "Authorizations granted under lists and schedules submitted to the Archivist under section 3303 of this title, and schedules promulgated by the Archivist under subsection (d) of this section, shall be mandatory, subject to section 2909 of this title.",
+    "result": "matched",
+    "source": {
+      "status": 200,
+      "final_url": "https://uscode.house.gov/us/usc/t44/s3303a/",
+      "type": "html"
+    }
+  },
+  {
+    "file": "branches.json",
+    "activity": "records",
+    "doc": "36cfr123610",
+    "locator": "36 C.F.R. § 1236.10",
+    "url": "https://www.ecfr.gov/current/title-36/section-1236.10",
+    "quote": "Agencies must incorporate controls into the electronic information system or integrate them into a recordkeeping system that is external to the information system itself (see § 1236.20 of this part).",
+    "result": "unmatched",
+    "source": {
+      "status": 200,
+      "final_url": "https://unblock.federalregister.gov",
+      "type": "html"
+    }
+  },
+  {
+    "file": "branches.json",
+    "activity": "accessibility",
+    "doc": "section508",
+    "locator": "29 U.S.C. § 794d(a)(1)(B)",
+    "url": "https://uscode.house.gov/us/usc/t29/s794d/",
+    "quote": "the Federal department or agency shall provide individuals with disabilities covered by paragraph (1) with the information and data involved by an alternative means of access that allows the individual to use the information and data.",
+    "result": "matched",
+    "source": {
+      "status": 200,
+      "final_url": "https://uscode.house.gov/us/usc/t29/s794d/",
+      "type": "html"
+    }
+  },
+  {
+    "file": "branches.json",
+    "activity": "accessibility",
+    "doc": "far39203",
+    "locator": "FAR 39.203(a)",
+    "url": "https://www.acquisition.gov/far/part-39",
+    "quote": "Unless an exception at 39.204 or an exemption at 39.205 applies, acquisitions for ICT supplies and services shall meet the applicable ICT accessibility standards at 36 CFR 1194.1.",
+    "result": "matched",
+    "source": {
+      "status": 200,
+      "final_url": "https://www.acquisition.gov/far/part-39",
+      "type": "html"
+    }
+  },
+  {
+    "file": "branches.json",
+    "activity": "cloud",
+    "doc": "44usc3614",
+    "locator": "§ 3614(1)(A)",
+    "url": "https://uscode.house.gov/us/usc/t44/s3614/",
+    "quote": "specifies the categories or characteristics of cloud computing products and services that are within the scope of FedRAMP",
+    "result": "matched",
+    "source": {
+      "status": 200,
+      "final_url": "https://uscode.house.gov/us/usc/t44/s3614/",
+      "type": "html"
+    }
+  },
+  {
+    "file": "branches.json",
+    "activity": "cloud",
+    "doc": "44usc3613",
+    "locator": "44 U.S.C. § 3613(a)(2)",
+    "url": "https://uscode.house.gov/us/usc/t44/s3613/",
+    "quote": "confirm whether there is a FedRAMP authorization in the secure mechanism provided under section 3609(a)(8) before beginning the process of granting a FedRAMP authorization for a cloud computing product or service",
+    "result": "matched",
+    "source": {
+      "status": 200,
+      "final_url": "https://uscode.house.gov/us/usc/t44/s3613/",
+      "type": "html"
+    }
+  },
+  {
+    "file": "branches.json",
+    "activity": "cloud",
+    "doc": "m2415",
+    "locator": "§ III, p. 5",
+    "url": "https://www.whitehouse.gov/wp-content/uploads/2024/07/M-24-15-Modernizing-the-Federal-Risk-and-Authorization-Management-Program.pdf",
+    "quote": "Agencies must obtain and maintain a FedRAMP authorization when the cloud product or service falls within the scope of this section.",
+    "result": "matched",
+    "source": {
+      "status": 200,
+      "final_url": "https://www.whitehouse.gov/wp-content/uploads/2024/07/M-24-15-Modernizing-the-Federal-Risk-and-Authorization-Management-Program.pdf",
+      "type": "pdf"
+    }
+  },
+  {
+    "file": "branches.json",
+    "activity": "cloud",
+    "doc": "nist800144",
+    "locator": "§ 2.1, PDF p. 7",
+    "url": "https://nvlpubs.nist.gov/nistpubs/Legacy/SP/nistspecialpublication800-144.pdf",
+    "quote": "Organizations consuming cloud services must understand the delineation of responsibilities over the computing environment and the implications for security and privacy.",
+    "result": "matched",
+    "source": {
+      "status": 200,
+      "final_url": "https://nvlpubs.nist.gov/nistpubs/Legacy/SP/nistspecialpublication800-144.pdf",
+      "type": "pdf"
+    }
+  },
+  {
+    "file": "branches.json",
+    "activity": "acquisition",
+    "doc": "44usc3554",
+    "locator": "44 U.S.C. § 3554(b)",
+    "url": "https://uscode.house.gov/us/usc/t44/s3554/",
+    "quote": "including those provided or managed by another agency, contractor, or other source",
+    "result": "matched",
+    "source": {
+      "status": 200,
+      "final_url": "https://uscode.house.gov/us/usc/t44/s3554/",
+      "type": "html"
+    }
+  },
+  {
+    "file": "branches.json",
+    "activity": "acquisition",
+    "doc": "far39106",
+    "locator": "FAR 39.106",
+    "url": "https://www.acquisition.gov/far/part-39",
+    "quote": "The contracting officer shall insert a clause substantially the same as the clause at 52.239-1, Privacy or Security Safeguards, in solicitations and contracts for information technology which require security of information technology, and/or are for the design, development, or operation of a system of records using commercial information technology services or support services.",
+    "result": "matched",
+    "source": {
+      "status": 200,
+      "final_url": "https://www.acquisition.gov/far/part-39",
+      "type": "html"
+    }
+  },
+  {
+    "file": "conditional.json",
+    "activity": "privacy-sorn",
+    "doc": "privacy-act",
+    "locator": "5 U.S.C. § 552a(e)(4)",
+    "url": "https://uscode.house.gov/us/usc/t5/s552a/",
+    "quote": "subject to the provisions of paragraph (11) of this subsection, publish in the Federal Register upon establishment or revision a notice of the existence and character of the system of records",
+    "result": "unmatched",
+    "source": {
+      "status": 200,
+      "final_url": "https://uscode.house.gov/us/usc/t5/s552a/",
+      "type": "html"
+    }
+  },
+  {
+    "file": "conditional.json",
+    "activity": "privacy-sorn",
+    "doc": "privacy-act",
+    "locator": "5 U.S.C. § 552a(e)(11)",
+    "url": "https://uscode.house.gov/us/usc/t5/s552a/",
+    "quote": "at least 30 days prior to publication of information under paragraph (4)(D) of this subsection, publish in the Federal Register notice of any new use or intended use of the information in the system, and provide an opportunity for interested persons to submit written data, views, or arguments to the agency",
+    "result": "matched",
+    "source": {
+      "status": 200,
+      "final_url": "https://uscode.house.gov/us/usc/t5/s552a/",
+      "type": "html"
+    }
+  },
+  {
+    "file": "conditional.json",
+    "activity": "privacy-disclosure",
+    "doc": "privacy-act",
+    "locator": "5 U.S.C. § 552a(b)",
+    "url": "https://uscode.house.gov/us/usc/t5/s552a/",
+    "quote": "No agency shall disclose any record which is contained in a system of records by any means of communication to any person, or to another agency, except pursuant to a written request by, or with the prior written consent of, the individual to whom the record pertains",
+    "result": "matched",
+    "source": {
+      "status": 200,
+      "final_url": "https://uscode.house.gov/us/usc/t5/s552a/",
+      "type": "html"
+    }
+  },
+  {
+    "file": "conditional.json",
+    "activity": "privacy-disclosure",
+    "doc": "privacy-act",
+    "locator": "5 U.S.C. § 552a(a)(7)",
+    "url": "https://uscode.house.gov/us/usc/t5/s552a/",
+    "quote": "the term “routine use” means, with respect to the disclosure of a record, the use of such record for a purpose which is compatible with the purpose for which it was collected",
+    "result": "matched",
+    "source": {
+      "status": 200,
+      "final_url": "https://uscode.house.gov/us/usc/t5/s552a/",
+      "type": "html"
+    }
+  },
+  {
+    "file": "conditional.json",
+    "activity": "privacy-contract",
+    "doc": "privacy-act",
+    "locator": "5 U.S.C. § 552a(m)(1)",
+    "url": "https://uscode.house.gov/us/usc/t5/s552a/",
+    "quote": "When an agency provides by a contract for the operation by or on behalf of the agency of a system of records to accomplish an agency function, the agency shall, consistent with its authority, cause the requirements of this section to be applied to such system.",
+    "result": "matched",
+    "source": {
+      "status": 200,
+      "final_url": "https://uscode.house.gov/us/usc/t5/s552a/",
+      "type": "html"
+    }
+  },
+  {
+    "file": "conditional.json",
+    "activity": "privacy-contract",
+    "doc": "far52224-2",
+    "locator": "FAR 52.224-2",
+    "url": "https://www.acquisition.gov/far/52.224-2",
+    "quote": "As prescribed in 24.104, insert the following clause in solicitations and contracts, when the design, development, or operation of a system of records on individuals is required to accomplish an agency function:",
+    "result": "unmatched",
+    "source": {
+      "status": 200,
+      "final_url": "https://www.acquisition.gov/far/52.224-2",
+      "type": "html"
+    }
+  },
+  {
+    "file": "conditional.json",
+    "activity": "records-lifecycle",
+    "doc": "36cfr1236",
+    "locator": "36 C.F.R. § 1236.12(b)",
+    "url": "https://www.ecfr.gov/current/title-36/chapter-XII/subchapter-B/part-1236",
+    "quote": "That all records in the system will be retrievable and usable for as long as needed to conduct agency business (i.e., for their NARA-approved retention period).",
+    "result": "unmatched",
+    "source": {
+      "status": 200,
+      "final_url": "https://unblock.federalregister.gov",
+      "type": "html"
+    }
+  },
+  {
+    "file": "conditional.json",
+    "activity": "records-lifecycle",
+    "doc": "36cfr1236",
+    "locator": "36 C.F.R. § 1236.26(a)",
+    "url": "https://www.ecfr.gov/current/title-36/chapter-XII/subchapter-B/part-1236",
+    "quote": "If not, agencies must submit an SF 115, Request for Records Disposition Authority, to NARA.",
+    "result": "unmatched",
+    "source": {
+      "status": 200,
+      "final_url": "https://unblock.federalregister.gov",
+      "type": "html"
+    }
+  },
+  {
+    "file": "conditional.json",
+    "activity": "records-transfer",
+    "doc": "36cfr1236",
+    "locator": "36 C.F.R. § 1236.58",
+    "url": "https://www.ecfr.gov/current/title-36/chapter-XII/subchapter-B/part-1236",
+    "quote": "When agencies transfer permanent records to the National Archives' legal and physical custody, the agency must provide transfer metadata to NARA.",
+    "result": "unmatched",
+    "source": {
+      "status": 200,
+      "final_url": "https://unblock.federalregister.gov",
+      "type": "html"
+    }
+  },
+  {
+    "file": "conditional.json",
+    "activity": "records-digitization",
+    "doc": "36cfr1236",
+    "locator": "36 C.F.R. § 1236.36(a)",
+    "url": "https://www.ecfr.gov/current/title-36/chapter-XII/subchapter-B/part-1236",
+    "quote": "When an agency disposes of source records, it must have an approved agency records schedule or identify an applicable General Records Schedule.",
+    "result": "unmatched",
+    "source": {
+      "status": 200,
+      "final_url": "https://unblock.federalregister.gov",
+      "type": "html"
+    }
+  },
+  {
+    "file": "conditional.json",
+    "activity": "records-digitization",
+    "doc": "36cfr1236",
+    "locator": "36 C.F.R. § 1236.36(c)",
+    "url": "https://www.ecfr.gov/current/title-36/chapter-XII/subchapter-B/part-1236",
+    "quote": "Agencies must consider any existing legal restrictions, such as a litigation hold, before destroying the source records.",
+    "result": "unmatched",
+    "source": {
+      "status": 200,
+      "final_url": "https://unblock.federalregister.gov",
+      "type": "html"
+    }
+  },
+  {
+    "file": "conditional.json",
+    "activity": "accessibility-scope",
+    "doc": "section508standards",
+    "locator": "36 C.F.R. Part 1194, Appendix A, E201.1",
+    "url": "https://www.access-board.gov/ict/",
+    "quote": "ICT that is procured, developed, maintained, or used by agencies shall conform to the Revised 508 Standards.",
+    "result": "matched",
+    "source": {
+      "status": 200,
+      "final_url": "https://www.access-board.gov/ict/",
+      "type": "html"
+    }
+  },
+  {
+    "file": "conditional.json",
+    "activity": "accessibility-scope",
+    "doc": "section508standards",
+    "locator": "36 C.F.R. Part 1194, Appendix A, E202.2",
+    "url": "https://www.access-board.gov/ict/",
+    "quote": "Any component or portion of existing ICT that complies with an earlier standard issued pursuant to Section 508 of the Rehabilitation Act of 1973, as amended (as republished in Appendix D), and that has not been altered on or after January 18, 2018, shall not be required to be modified to conform to the Revised 508 Standards.",
+    "result": "matched",
+    "source": {
+      "status": 200,
+      "final_url": "https://www.access-board.gov/ict/",
+      "type": "html"
+    }
+  },
+  {
+    "file": "conditional.json",
+    "activity": "accessibility-scope",
+    "doc": "section508standards",
+    "locator": "36 C.F.R. Part 1194, Appendix A, E202.4",
+    "url": "https://www.access-board.gov/ict/",
+    "quote": "ICT acquired by a contractor incidental to a contract shall not be required to conform to the Revised 508 Standards.",
+    "result": "matched",
+    "source": {
+      "status": 200,
+      "final_url": "https://www.access-board.gov/ict/",
+      "type": "html"
+    }
+  },
+  {
+    "file": "conditional.json",
+    "activity": "accessibility-exemption",
+    "doc": "section508standards",
+    "locator": "36 C.F.R. Part 1194, Appendix A, E202.6.2",
+    "url": "https://www.access-board.gov/ict/",
+    "quote": "The responsible agency official shall document in writing the basis for determining that conformance to requirements in the Revised 508 Standards constitute an undue burden on the agency, or would result in a fundamental alteration in the nature of the ICT.",
+    "result": "matched",
+    "source": {
+      "status": 200,
+      "final_url": "https://www.access-board.gov/ict/",
+      "type": "html"
+    }
+  },
+  {
+    "file": "conditional.json",
+    "activity": "accessibility-exemption",
+    "doc": "section508standards",
+    "locator": "36 C.F.R. Part 1194, Appendix A, E202.6.3",
+    "url": "https://www.access-board.gov/ict/",
+    "quote": "Where conformance to one or more requirements in the Revised 508 Standards imposes an undue burden or a fundamental alteration in the nature of the ICT, the agency shall provide individuals with disabilities access to and use of information and data by an alternative means that meets identified needs.",
+    "result": "matched",
+    "source": {
+      "status": 200,
+      "final_url": "https://www.access-board.gov/ict/",
+      "type": "html"
+    }
+  },
+  {
+    "file": "conditional.json",
+    "activity": "accessibility-exemption",
+    "doc": "section508standards",
+    "locator": "36 C.F.R. Part 1194, Appendix A, E202.7",
+    "url": "https://www.access-board.gov/ict/",
+    "quote": "Where ICT conforming to one or more requirements in the Revised 508 Standards is not commercially available, the agency shall procure the ICT that best meets the Revised 508 Standards consistent with the agency’s business needs.",
+    "result": "matched",
+    "source": {
+      "status": 200,
+      "final_url": "https://www.access-board.gov/ict/",
+      "type": "html"
+    }
+  },
+  {
+    "file": "conditional.json",
+    "activity": "cloud-reuse",
+    "doc": "44usc3613",
+    "locator": "44 U.S.C. § 3613(a)(3)",
+    "url": "https://uscode.house.gov/us/usc/t44/s3613/",
+    "quote": "to the extent practicable, for any cloud computing product or service the agency seeks to authorize that has received a FedRAMP authorization, use the existing assessments of security controls and materials within any FedRAMP authorization package for that cloud computing product or service",
+    "result": "matched",
+    "source": {
+      "status": 200,
+      "final_url": "https://uscode.house.gov/us/usc/t44/s3613/",
+      "type": "html"
+    }
+  },
+  {
+    "file": "conditional.json",
+    "activity": "cloud-reuse",
+    "doc": "m2415",
+    "locator": "§ IV(c), p. 9",
+    "url": "https://www.whitehouse.gov/wp-content/uploads/2024/07/M-24-15-Modernizing-the-Federal-Risk-and-Authorization-Management-Program.pdf",
+    "quote": "Agency authorizing officials determine acceptable risk for their agency, and the FedRAMP Director determines acceptable risk for what can be called a FedRAMP authorization.",
+    "result": "matched",
+    "source": {
+      "status": 200,
+      "final_url": "https://www.whitehouse.gov/wp-content/uploads/2024/07/M-24-15-Modernizing-the-Federal-Risk-and-Authorization-Management-Program.pdf",
+      "type": "pdf"
+    }
+  },
+  {
+    "file": "conditional.json",
+    "activity": "acquisition-safeguards",
+    "doc": "far39106",
+    "locator": "FAR 39.106",
+    "url": "https://www.acquisition.gov/far/39.106",
+    "quote": "The contracting officer shall insert a clause substantially the same as the clause at 52.239-1, Privacy or Security Safeguards, in solicitations and contracts for information technology which require security of information technology, and/or are for the design, development, or operation of a system of records using commercial information technology services or support services.",
+    "result": "matched",
+    "source": {
+      "status": 200,
+      "final_url": "https://www.acquisition.gov/far/39.106",
+      "type": "html"
+    }
+  },
+  {
+    "file": "conditional.json",
+    "activity": "acquisition-safeguards",
+    "doc": "far52239-1",
+    "locator": "FAR 52.239-1",
+    "url": "https://www.acquisition.gov/far/52.239-1",
+    "quote": "If new or unanticipated threats or hazards are discovered by either the Government or the Contractor, or if existing safeguards have ceased to function, the discoverer shall immediately bring the situation to the attention of the other party.",
+    "result": "matched",
+    "source": {
+      "status": 200,
+      "final_url": "https://www.acquisition.gov/far/52.239-1",
+      "type": "html"
+    }
+  },
+  {
+    "file": "directives.json",
+    "activity": "cisa-network-annex",
+    "doc": "bod1602",
+    "locator": "Required Actions",
+    "url": "https://www.cisa.gov/news-events/directives/bod-16-02-threat-network-infrastructure-devices",
+    "quote": "Agencies must comply with the deadline timeframe referenced in the “Required Actions” of this directive for any future Technical Annexes of NCCIC Analysis Report AR-16-20173, triggered on the date of issuance of each additional Technical Annex.",
+    "result": "matched",
+    "source": {
+      "status": 200,
+      "final_url": "https://www.cisa.gov/news-events/directives/bod-16-02-threat-network-infrastructure-devices",
+      "type": "html"
+    }
+  },
+  {
+    "file": "directives.json",
+    "activity": "cisa-network-annex",
+    "doc": "bod1602",
+    "locator": "Required Actions",
+    "url": "https://www.cisa.gov/news-events/directives/bod-16-02-threat-network-infrastructure-devices",
+    "quote": "Provide additional reports or plans of action and milestones every 30 days thereafter until full mitigation is achieved.",
+    "result": "matched",
+    "source": {
+      "status": 200,
+      "final_url": "https://www.cisa.gov/news-events/directives/bod-16-02-threat-network-infrastructure-devices",
+      "type": "html"
+    }
+  },
+  {
+    "file": "directives.json",
+    "activity": "cisa-kaspersky",
+    "doc": "bod1701",
+    "locator": "Required Actions",
+    "url": "https://www.cisa.gov/news-events/directives/bod-17-01-removal-kaspersky-branded-products",
+    "quote": "after issuance of this directive, develop and provide to DHS a detailed plan of action to remove and discontinue present and future use of all Kaspersky-branded products beginning 90 calendar days after issuance of this directive.",
+    "result": "matched",
+    "source": {
+      "status": 200,
+      "final_url": "https://www.cisa.gov/news-events/directives/bod-17-01-removal-kaspersky-branded-products",
+      "type": "html"
+    }
+  },
+  {
+    "file": "directives.json",
+    "activity": "cisa-kaspersky",
+    "doc": "bod1701",
+    "locator": "Required Actions",
+    "url": "https://www.cisa.gov/news-events/directives/bod-17-01-removal-kaspersky-branded-products",
+    "quote": "after issuance of this directive, and unless directed otherwise by DHS based on new information, begin to implement the agency plan of action and provide a status report to DHS on the progress of that implementation every 30 calendar days thereafter until full removal and discontinuance of use is achieved.",
+    "result": "matched",
+    "source": {
+      "status": 200,
+      "final_url": "https://www.cisa.gov/news-events/directives/bod-17-01-removal-kaspersky-branded-products",
+      "type": "html"
+    }
+  },
+  {
+    "file": "directives.json",
+    "activity": "cisa-email-web",
+    "doc": "bod1801",
+    "locator": "Required Actions",
+    "url": "https://www.cisa.gov/news-events/directives/bod-18-01-enhance-email-and-web-security",
+    "quote": "All internet-facing mail servers to offer STARTTLS, and",
+    "result": "matched",
+    "source": {
+      "status": 200,
+      "final_url": "https://www.cisa.gov/news-events/directives/bod-18-01-enhance-email-and-web-security",
+      "type": "html"
+    }
+  },
+  {
+    "file": "directives.json",
+    "activity": "cisa-email-web",
+    "doc": "bod1801",
+    "locator": "Required Actions",
+    "url": "https://www.cisa.gov/news-events/directives/bod-18-01-enhance-email-and-web-security",
+    "quote": "All second-level agency domains to have valid SPF/DMARC records, with at minimum a DMARC policy of “p=none” and at least one address defined as a recipient of aggregate and/or failure reports.",
+    "result": "matched",
+    "source": {
+      "status": 200,
+      "final_url": "https://www.cisa.gov/news-events/directives/bod-18-01-enhance-email-and-web-security",
+      "type": "html"
+    }
+  },
+  {
+    "file": "directives.json",
+    "activity": "cisa-email-web",
+    "doc": "bod1801",
+    "locator": "Required Actions",
+    "url": "https://www.cisa.gov/news-events/directives/bod-18-01-enhance-email-and-web-security",
+    "quote": "All publicly accessible Federal websites and web services provide service through a secure connection",
+    "result": "matched",
+    "source": {
+      "status": 200,
+      "final_url": "https://www.cisa.gov/news-events/directives/bod-18-01-enhance-email-and-web-security",
+      "type": "html"
+    }
+  },
+  {
+    "file": "directives.json",
+    "activity": "cisa-hva",
+    "doc": "bod1802",
+    "locator": "Required Actions",
+    "url": "https://www.cisa.gov/news-events/directives/bod-18-02-securing-high-value-assets",
+    "quote": "At least annually, review Agency POC information, and re-certify or submit updates as changes are made.",
+    "result": "matched",
+    "source": {
+      "status": 200,
+      "final_url": "https://www.cisa.gov/news-events/directives/bod-18-02-securing-high-value-assets",
+      "type": "html"
+    }
+  },
+  {
+    "file": "directives.json",
+    "activity": "cisa-hva",
+    "doc": "bod1802",
+    "locator": "Required Actions",
+    "url": "https://www.cisa.gov/news-events/directives/bod-18-02-securing-high-value-assets",
+    "quote": "Once submitted, review the Agency HVA list on a quarterly basis and provide updates and modifications via HSIN.",
+    "result": "matched",
+    "source": {
+      "status": 200,
+      "final_url": "https://www.cisa.gov/news-events/directives/bod-18-02-securing-high-value-assets",
+      "type": "html"
+    }
+  },
+  {
+    "file": "directives.json",
+    "activity": "cisa-hva",
+    "doc": "bod1802",
+    "locator": "Required Actions",
+    "url": "https://www.cisa.gov/news-events/directives/bod-18-02-securing-high-value-assets",
+    "quote": "Within 30 days of receipt of the RVA and/or SAR reports identifying major or critical weakness to an assessed HVA, remediate all major or critical weaknesses and provide notification to DHS that each identified weakness was addressed.",
+    "result": "matched",
+    "source": {
+      "status": 200,
+      "final_url": "https://www.cisa.gov/news-events/directives/bod-18-02-securing-high-value-assets",
+      "type": "html"
+    }
+  },
+  {
+    "file": "directives.json",
+    "activity": "cisa-vdp",
+    "doc": "bod2001",
+    "locator": "Required Actions",
+    "url": "https://www.cisa.gov/news-events/directives/bod-20-01-develop-and-publish-vulnerability-disclosure-policy",
+    "quote": "Before the publication of a vulnerability disclosure policy, an agency must have the capability to receive unsolicited reports about potential security vulnerabilities.",
+    "result": "matched",
+    "source": {
+      "status": 200,
+      "final_url": "https://www.cisa.gov/news-events/directives/bod-20-01-develop-and-publish-vulnerability-disclosure-policy",
+      "type": "html"
+    }
+  },
+  {
+    "file": "directives.json",
+    "activity": "cisa-vdp",
+    "doc": "bod2001",
+    "locator": "Required Actions",
+    "url": "https://www.cisa.gov/news-events/directives/bod-20-01-develop-and-publish-vulnerability-disclosure-policy",
+    "quote": "All newly launched internet-accessible systems or services must be included in the scope of the policy.",
+    "result": "matched",
+    "source": {
+      "status": 200,
+      "final_url": "https://www.cisa.gov/news-events/directives/bod-20-01-develop-and-publish-vulnerability-disclosure-policy",
+      "type": "html"
+    }
+  },
+  {
+    "file": "directives.json",
+    "activity": "cisa-vdp",
+    "doc": "bod2001",
+    "locator": "Required Actions",
+    "url": "https://www.cisa.gov/news-events/directives/bod-20-01-develop-and-publish-vulnerability-disclosure-policy",
+    "quote": "the policy must be updated to include the new system or service explicitly.",
+    "result": "matched",
+    "source": {
+      "status": 200,
+      "final_url": "https://www.cisa.gov/news-events/directives/bod-20-01-develop-and-publish-vulnerability-disclosure-policy",
+      "type": "html"
+    }
+  },
+  {
+    "file": "directives.json",
+    "activity": "cisa-asset-discovery",
+    "doc": "bod2301",
+    "locator": "Required Actions",
+    "url": "https://www.cisa.gov/news-events/directives/bod-23-01-improving-asset-visibility-and-vulnerability-detection-federal-networks",
+    "quote": "Perform automated asset discovery every 7 days. While many methods and technologies can be used to accomplish this task, at minimum this discovery must cover the entire IPv4 space used by the agency.",
+    "result": "matched",
+    "source": {
+      "status": 200,
+      "final_url": "https://www.cisa.gov/news-events/directives/bod-23-01-improving-asset-visibility-and-vulnerability-detection-federal-networks",
+      "type": "html"
+    }
+  },
+  {
+    "file": "directives.json",
+    "activity": "cisa-asset-discovery",
+    "doc": "bod2301",
+    "locator": "Required Actions",
+    "url": "https://www.cisa.gov/news-events/directives/bod-23-01-improving-asset-visibility-and-vulnerability-detection-federal-networks",
+    "quote": "Initiate vulnerability enumeration across all discovered assets, including all discovered nomadic/roaming devices (e.g., laptops), every 14 days.",
+    "result": "matched",
+    "source": {
+      "status": 200,
+      "final_url": "https://www.cisa.gov/news-events/directives/bod-23-01-improving-asset-visibility-and-vulnerability-detection-federal-networks",
+      "type": "html"
+    }
+  },
+  {
+    "file": "directives.json",
+    "activity": "cisa-asset-discovery",
+    "doc": "bod2301",
+    "locator": "Required Actions",
+    "url": "https://www.cisa.gov/news-events/directives/bod-23-01-improving-asset-visibility-and-vulnerability-detection-federal-networks",
+    "quote": "All vulnerability detection signatures used must be updated at an interval no greater than 24 hours from the last vendor-released signature update.",
+    "result": "matched",
+    "source": {
+      "status": 200,
+      "final_url": "https://www.cisa.gov/news-events/directives/bod-23-01-improving-asset-visibility-and-vulnerability-detection-federal-networks",
+      "type": "html"
+    }
+  },
+  {
+    "file": "directives.json",
+    "activity": "cisa-asset-discovery",
+    "doc": "bod2301",
+    "locator": "Required Actions",
+    "url": "https://www.cisa.gov/news-events/directives/bod-23-01-improving-asset-visibility-and-vulnerability-detection-federal-networks",
+    "quote": "Develop and maintain the operational capability to initiate on-demand asset discovery and vulnerability enumeration to identify specific assets or subsets of vulnerabilities within 72 hours of receiving a request from CISA and provide the available results to CISA within 7 days of request.",
+    "result": "matched",
+    "source": {
+      "status": 200,
+      "final_url": "https://www.cisa.gov/news-events/directives/bod-23-01-improving-asset-visibility-and-vulnerability-detection-federal-networks",
+      "type": "html"
+    }
+  },
+  {
+    "file": "directives.json",
+    "activity": "cisa-management-interfaces",
+    "doc": "bod2302",
+    "locator": "Required Actions",
+    "url": "https://www.cisa.gov/news-events/directives/binding-operational-directive-23-02",
+    "quote": "Within 14 days of notification by CISA or discovery by an agency of a networked management interface in scope for this Directive, agencies will take at least one of the following actions:",
+    "result": "matched",
+    "source": {
+      "status": 200,
+      "final_url": "https://www.cisa.gov/news-events/directives/binding-operational-directive-23-02",
+      "type": "html"
+    }
+  },
+  {
+    "file": "directives.json",
+    "activity": "cisa-management-interfaces",
+    "doc": "bod2302",
+    "locator": "Required Actions",
+    "url": "https://www.cisa.gov/news-events/directives/binding-operational-directive-23-02",
+    "quote": "Agencies will implement technical and/or management controls to ensure that all management interfaces on existing and newly added devices, identified as in scope for this Directive, have at least one of the following protections in place:",
+    "result": "matched",
+    "source": {
+      "status": 200,
+      "final_url": "https://www.cisa.gov/news-events/directives/binding-operational-directive-23-02",
+      "type": "html"
+    }
+  },
+  {
+    "file": "directives.json",
+    "activity": "cisa-scuba",
+    "doc": "bod2501",
+    "locator": "Required Actions",
+    "url": "https://www.cisa.gov/news-events/directives/bod-25-01-implementing-secure-practices-cloud-services",
+    "quote": "Update this inventory in the first quarter annually, following CISA reporting instructions.",
+    "result": "matched",
+    "source": {
+      "status": 200,
+      "final_url": "https://www.cisa.gov/news-events/directives/bod-25-01-implementing-secure-practices-cloud-services",
+      "type": "html"
+    }
+  },
+  {
+    "file": "directives.json",
+    "activity": "cisa-scuba",
+    "doc": "bod2501",
+    "locator": "Required Actions",
+    "url": "https://www.cisa.gov/news-events/directives/bod-25-01-implementing-secure-practices-cloud-services",
+    "quote": "Manually report the results of the most recent SCuBA assessment tool version to CISA quarterly in a CISA approved, machine-readable format, following CISA reporting instructions.",
+    "result": "matched",
+    "source": {
+      "status": 200,
+      "final_url": "https://www.cisa.gov/news-events/directives/bod-25-01-implementing-secure-practices-cloud-services",
+      "type": "html"
+    }
+  },
+  {
+    "file": "directives.json",
+    "activity": "cisa-scuba",
+    "doc": "bod2501",
+    "locator": "Required Actions",
+    "url": "https://www.cisa.gov/news-events/directives/bod-25-01-implementing-secure-practices-cloud-services",
+    "quote": "Implement all mandatory SCuBA Secure Configuration Baselines and begin continuous monitoring for new cloud tenants prior to granting an Authorization to Operate (ATO).",
+    "result": "matched",
+    "source": {
+      "status": 200,
+      "final_url": "https://www.cisa.gov/news-events/directives/bod-25-01-implementing-secure-practices-cloud-services",
+      "type": "html"
+    }
+  },
+  {
+    "file": "directives.json",
+    "activity": "cisa-scuba",
+    "doc": "bod2501",
+    "locator": "Required Actions",
+    "url": "https://www.cisa.gov/news-events/directives/bod-25-01-implementing-secure-practices-cloud-services",
+    "quote": "Agencies shall identify and explain deviations in the output of the SCuBA assessment tools when reported to CISA.",
+    "result": "matched",
+    "source": {
+      "status": 200,
+      "final_url": "https://www.cisa.gov/news-events/directives/bod-25-01-implementing-secure-practices-cloud-services",
+      "type": "html"
+    }
+  },
+  {
+    "file": "directives.json",
+    "activity": "cisa-eos-edge",
+    "doc": "bod2602",
+    "locator": "Required Actions",
+    "url": "https://www.cisa.gov/news-events/directives/bod-26-02-mitigating-risk-end-support-edge-devices",
+    "quote": "Update each vendor supported edge device running EOS software, including firmware, to a vendor-supported software version, where such an update does not adversely impact mission critical functionality.",
+    "result": "matched",
+    "source": {
+      "status": 200,
+      "final_url": "https://www.cisa.gov/news-events/directives/bod-26-02-mitigating-risk-end-support-edge-devices",
+      "type": "html"
+    }
+  },
+  {
+    "file": "directives.json",
+    "activity": "cisa-eos-edge",
+    "doc": "bod2602",
+    "locator": "Required Actions",
+    "url": "https://www.cisa.gov/news-events/directives/bod-26-02-mitigating-risk-end-support-edge-devices",
+    "quote": "Establish a process for continuous discovery of all edge devices within their environments and maintaining an inventory of those that are EOS or will become EOS within twelve months and are within the scope of this Directive.",
+    "result": "matched",
+    "source": {
+      "status": 200,
+      "final_url": "https://www.cisa.gov/news-events/directives/bod-26-02-mitigating-risk-end-support-edge-devices",
+      "type": "html"
+    }
+  },
+  {
+    "file": "directives.json",
+    "activity": "cisa-eos-edge",
+    "doc": "bod2602",
+    "locator": "Required Actions",
+    "url": "https://www.cisa.gov/news-events/directives/bod-26-02-mitigating-risk-end-support-edge-devices",
+    "quote": "Decommission all identified EOS edge devices from agency networks, replacing devices as needed with vendor-supported devices that can receive current security updates.",
+    "result": "matched",
+    "source": {
+      "status": 200,
+      "final_url": "https://www.cisa.gov/news-events/directives/bod-26-02-mitigating-risk-end-support-edge-devices",
+      "type": "html"
+    }
+  },
+  {
+    "file": "directives.json",
+    "activity": "cisa-ivanti",
+    "doc": "ed2401",
+    "locator": "Required Actions",
+    "url": "https://www.cisa.gov/news-events/directives/ed-24-01-mitigate-ivanti-connect-secure-and-ivanti-policy-secure-vulnerabilities",
+    "quote": "Continue threat hunting on any systems connected to—or recently connected to—the affected Ivanti device.",
+    "result": "matched",
+    "source": {
+      "status": 200,
+      "final_url": "https://www.cisa.gov/news-events/directives/ed-24-01-mitigate-ivanti-connect-secure-and-ivanti-policy-secure-vulnerabilities",
+      "type": "html"
+    }
+  },
+  {
+    "file": "directives.json",
+    "activity": "cisa-ivanti",
+    "doc": "ed2401",
+    "locator": "Required Actions",
+    "url": "https://www.cisa.gov/news-events/directives/ed-24-01-mitigate-ivanti-connect-secure-and-ivanti-policy-secure-vulnerabilities",
+    "quote": "For all products returned to service, apply future updates that address the vulnerabilities referenced in this",
+    "result": "matched",
+    "source": {
+      "status": 200,
+      "final_url": "https://www.cisa.gov/news-events/directives/ed-24-01-mitigate-ivanti-connect-secure-and-ivanti-policy-secure-vulnerabilities",
+      "type": "html"
+    }
+  },
+  {
+    "file": "directives.json",
+    "activity": "cisa-exchange",
+    "doc": "ed2502",
+    "locator": "Required Actions",
+    "url": "https://www.cisa.gov/news-events/directives/ed-25-02-mitigate-microsoft-exchange-vulnerability",
+    "quote": "Disconnect all servers not eligible for the April 2025 Hotfix Updates (HUs), to include end-of-life Microsoft Exchange servers identified by the Exchange Server Health Checker script.",
+    "result": "matched",
+    "source": {
+      "status": 200,
+      "final_url": "https://www.cisa.gov/news-events/directives/ed-25-02-mitigate-microsoft-exchange-vulnerability",
+      "type": "html"
+    }
+  },
+  {
+    "file": "directives.json",
+    "activity": "cisa-exchange",
+    "doc": "ed2502",
+    "locator": "Required Actions",
+    "url": "https://www.cisa.gov/news-events/directives/ed-25-02-mitigate-microsoft-exchange-vulnerability",
+    "quote": "Ensure the update is applied to all hybrid Exchange Servers.",
+    "result": "matched",
+    "source": {
+      "status": 200,
+      "final_url": "https://www.cisa.gov/news-events/directives/ed-25-02-mitigate-microsoft-exchange-vulnerability",
+      "type": "html"
+    }
+  },
+  {
+    "file": "directives.json",
+    "activity": "cisa-cisco-firewall",
+    "doc": "ed2503v1",
+    "locator": "Required Actions",
+    "url": "https://www.cisa.gov/news-events/directives/ed-25-03-identify-and-mitigate-potential-compromise-cisco-devices",
+    "quote": "Apply all subsequent updates via Cisco’s download portal within 48 hours of release.",
+    "result": "matched",
+    "source": {
+      "status": 200,
+      "final_url": "https://www.cisa.gov/news-events/directives/ed-25-03-identify-and-mitigate-potential-compromise-cisco-devices",
+      "type": "html"
+    }
+  },
+  {
+    "file": "directives.json",
+    "activity": "cisa-cisco-firewall",
+    "doc": "ed2503v1",
+    "locator": "Required Actions",
+    "url": "https://www.cisa.gov/news-events/directives/ed-25-03-identify-and-mitigate-potential-compromise-cisco-devices",
+    "quote": "If the result is “Compromise Detected,” agencies must: keep the device powered on, immediately disconnect the device from their network, and report the incident to CISA, and work with CISA on incident response, forensics, and eviction actions.",
+    "result": "matched",
+    "source": {
+      "status": 200,
+      "final_url": "https://www.cisa.gov/news-events/directives/ed-25-03-identify-and-mitigate-potential-compromise-cisco-devices",
+      "type": "html"
+    }
+  },
+  {
+    "file": "directives.json",
+    "activity": "cisa-f5",
+    "doc": "ed2601",
+    "locator": "Required Actions",
+    "url": "https://www.cisa.gov/news-events/directives/ed-26-01-mitigate-vulnerabilities-f5-devices",
+    "quote": "Apply all subsequent updates via F5’s download portal within one (1) week of vendor release.",
+    "result": "matched",
+    "source": {
+      "status": 200,
+      "final_url": "https://www.cisa.gov/news-events/directives/ed-26-01-mitigate-vulnerabilities-f5-devices",
+      "type": "html"
+    }
+  },
+  {
+    "file": "directives.json",
+    "activity": "cisa-f5",
+    "doc": "ed2601",
+    "locator": "Required Actions",
+    "url": "https://www.cisa.gov/news-events/directives/ed-26-01-mitigate-vulnerabilities-f5-devices",
+    "quote": "For all public-facing F5 devices that have reached end of support, disconnect and decommission these devices.",
+    "result": "matched",
+    "source": {
+      "status": 200,
+      "final_url": "https://www.cisa.gov/news-events/directives/ed-26-01-mitigate-vulnerabilities-f5-devices",
+      "type": "html"
+    }
+  },
+  {
+    "file": "directives.json",
+    "activity": "cisa-f5",
+    "doc": "ed2601",
+    "locator": "Required Actions",
+    "url": "https://www.cisa.gov/news-events/directives/ed-26-01-mitigate-vulnerabilities-f5-devices",
+    "quote": "If CISA notifies an agency of a BIG-IP cookie leakage vulnerability, the agency shall follow CISA’s accompanying mitigation instructions.",
+    "result": "matched",
+    "source": {
+      "status": 200,
+      "final_url": "https://www.cisa.gov/news-events/directives/ed-26-01-mitigate-vulnerabilities-f5-devices",
+      "type": "html"
+    }
+  },
+  {
+    "file": "directives.json",
+    "activity": "cisa-sdwan",
+    "doc": "ed2603v1",
+    "locator": "Required Actions",
+    "url": "https://www.cisa.gov/news-events/directives/ed-26-03-mitigate-vulnerabilities-cisco-sd-wan-systems",
+    "quote": "Ensure SD-WANs are configured to store logs externally (outside the SD-WAN technology) and that logs are stored or accessible from a centralized location for detection and response.",
+    "result": "matched",
+    "source": {
+      "status": 200,
+      "final_url": "https://www.cisa.gov/news-events/directives/ed-26-03-mitigate-vulnerabilities-cisco-sd-wan-systems",
+      "type": "html"
+    }
+  },
+  {
+    "file": "directives.json",
+    "activity": "cisa-sdwan",
+    "doc": "ed2603v1",
+    "locator": "Required Actions",
+    "url": "https://www.cisa.gov/news-events/directives/ed-26-03-mitigate-vulnerabilities-cisco-sd-wan-systems",
+    "quote": "All agencies with Cisco SD-WAN systems must configure their infrastructure to provide all other applicable cloud logs through CISA's CLAW program.",
+    "result": "matched",
+    "source": {
+      "status": 200,
+      "final_url": "https://www.cisa.gov/news-events/directives/ed-26-03-mitigate-vulnerabilities-cisco-sd-wan-systems",
+      "type": "html"
+    }
+  },
+  {
+    "file": "directives.json",
+    "activity": "cisa-sdwan",
+    "doc": "ed2603v1",
+    "locator": "Required Actions",
+    "url": "https://www.cisa.gov/news-events/directives/ed-26-03-mitigate-vulnerabilities-cisco-sd-wan-systems",
+    "quote": "Follow the steps outlined in the Hunt Guidance section of the Supplemental Direction ED 26-03: Hunt & Hardening Guidance for Cisco SD-WAN Systems.",
+    "result": "matched",
+    "source": {
+      "status": 200,
+      "final_url": "https://www.cisa.gov/news-events/directives/ed-26-03-mitigate-vulnerabilities-cisco-sd-wan-systems",
+      "type": "html"
+    }
+  },
+  {
+    "file": "identity.json",
+    "activity": "piv",
+    "doc": "fips201-3",
+    "locator": "Abstract",
+    "url": "https://csrc.nist.gov/pubs/fips/201-3/final",
+    "quote": "This Standard addresses requirements for initial identity proofing, infrastructure to support interoperability of identity credentials, and accreditation of organizations and processes issuing PIV credentials.",
+    "result": "matched",
+    "source": {
+      "status": 200,
+      "final_url": "https://csrc.nist.gov/pubs/fips/201-3/final",
+      "type": "html"
+    }
+  },
+  {
+    "file": "identity.json",
+    "activity": "cryptographic-modules",
+    "doc": "fips140-3",
+    "locator": "Abstract",
+    "url": "https://csrc.nist.gov/pubs/fips/140-3/final",
+    "quote": "This standard shall be used in designing and implementing cryptographic modules that federal departments and agencies operate or are operated for them under contract.",
+    "result": "matched",
+    "source": {
+      "status": 200,
+      "final_url": "https://csrc.nist.gov/pubs/fips/140-3/final",
+      "type": "html"
+    }
+  },
+  {
+    "file": "identity.json",
+    "activity": "supply-chain",
+    "doc": "41usc1323",
+    "locator": "§ 1323(c)(7)",
+    "url": "https://uscode.house.gov/us/usc/t41/s1323/",
+    "quote": "Executive agencies shall comply with exclusion and removal orders issued pursuant to paragraph (5).",
+    "result": "matched",
+    "source": {
+      "status": 200,
+      "final_url": "https://uscode.house.gov/us/usc/t41/s1323/",
+      "type": "html"
+    }
+  },
+  {
+    "file": "identity.json",
+    "activity": "supply-chain",
+    "doc": "a130",
+    "locator": "Appendix I § 4(c)(4)",
+    "url": "https://www.archives.gov/files/records-mgmt/pdf/a130revised.pdf",
+    "quote": "Develop supply chain risk management plans as described in NIST SP 800-161 to ensure the integrity, security, resilience, and quality of information systems;",
+    "result": "matched",
+    "source": {
+      "status": 200,
+      "final_url": "https://www.archives.gov/files/records-mgmt/pdf/a130revised.pdf",
+      "type": "pdf"
+    }
+  },
+  {
+    "file": "identity.json",
+    "activity": "cui",
+    "doc": "32cfr2002",
+    "locator": "§ 2002.14(g)",
+    "url": "https://www.ecfr.gov/current/title-32/subtitle-B/chapter-XX/part-2002/subpart-B/section-2002.14",
+    "quote": "CUI Basic is categorized at no less than the moderate confidentiality impact level.",
+    "result": "unmatched",
+    "source": {
+      "status": 200,
+      "final_url": "https://unblock.federalregister.gov",
+      "type": "html"
+    }
+  },
+  {
+    "file": "identity.json",
+    "activity": "cui",
+    "doc": "32cfr2002",
+    "locator": "§ 2002.14(h)(2)",
+    "url": "https://www.ecfr.gov/current/title-32/subtitle-B/chapter-XX/part-2002/subpart-B/section-2002.14",
+    "quote": "NIST SP 800-171 (incorporated by reference, see § 2002.2) defines the requirements necessary to protect CUI Basic on non-Federal information systems in accordance with the requirements of this part.",
+    "result": "unmatched",
+    "source": {
+      "status": 200,
+      "final_url": "https://unblock.federalregister.gov",
+      "type": "html"
+    }
+  },
+  {
+    "file": "modernization.json",
+    "activity": "public-identity-risk",
+    "doc": "m2618",
+    "locator": "Appendix, agency action 2",
+    "url": "https://www.whitehouse.gov/wp-content/uploads/2026/08/M-26-18-Scaling-Use-of-Login.gov-to-Deliver-a-Universal-Sign-on-for-Public-Services.pdf",
+    "quote": "Within 240 days, conduct a Digital Identity Risk Management (DIRM) process for public-facing digital services that have authentication and/or verification, including selection of assurance levels, consistent with the process outlined in NIST SP 800-63-4.",
+    "result": "matched",
+    "source": {
+      "status": 200,
+      "final_url": "https://www.whitehouse.gov/wp-content/uploads/2026/08/M-26-18-Scaling-Use-of-Login.gov-to-Deliver-a-Universal-Sign-on-for-Public-Services.pdf",
+      "type": "pdf"
+    }
+  },
+  {
+    "file": "modernization.json",
+    "activity": "public-identity-verification",
+    "doc": "m2618",
+    "locator": "§ I.B",
+    "url": "https://www.whitehouse.gov/wp-content/uploads/2026/08/M-26-18-Scaling-Use-of-Login.gov-to-Deliver-a-Universal-Sign-on-for-Public-Services.pdf",
+    "quote": "agencies must use Login.gov’s identity verification service unless they determine that Login.gov does not meet requirements specific to the user base, risk profile, or operations of a given service or transaction.",
+    "result": "matched",
+    "source": {
+      "status": 200,
+      "final_url": "https://www.whitehouse.gov/wp-content/uploads/2026/08/M-26-18-Scaling-Use-of-Login.gov-to-Deliver-a-Universal-Sign-on-for-Public-Services.pdf",
+      "type": "pdf"
+    }
+  },
+  {
+    "file": "modernization.json",
+    "activity": "public-identity-rollout",
+    "doc": "m2618",
+    "locator": "Appendix, agency actions 4–5",
+    "url": "https://www.whitehouse.gov/wp-content/uploads/2026/08/M-26-18-Scaling-Use-of-Login.gov-to-Deliver-a-Universal-Sign-on-for-Public-Services.pdf",
+    "quote": "Within two years, deploy Login.gov on all existing in-scope websites, or submit a notice to OMB as described in Section I.A.",
+    "result": "matched",
+    "source": {
+      "status": 200,
+      "final_url": "https://www.whitehouse.gov/wp-content/uploads/2026/08/M-26-18-Scaling-Use-of-Login.gov-to-Deliver-a-Universal-Sign-on-for-Public-Services.pdf",
+      "type": "pdf"
+    }
+  },
+  {
+    "file": "modernization.json",
+    "activity": "pqc-plan",
+    "doc": "m2615",
+    "locator": "§ 3.B",
+    "url": "https://www.whitehouse.gov/wp-content/uploads/2026/06/m-26-15-execution-of-the-migration-to-post-quantum-cryptography.pdf",
+    "quote": "Agencies must develop and submit a PQC Migration Plan to OMB and the Office of the National Cyber Director (ONCD), no later than 120 days from the date of this memorandum.",
+    "result": "matched",
+    "source": {
+      "status": 200,
+      "final_url": "https://www.whitehouse.gov/wp-content/uploads/2026/06/m-26-15-execution-of-the-migration-to-post-quantum-cryptography.pdf",
+      "type": "pdf"
+    }
+  },
+  {
+    "file": "modernization.json",
+    "activity": "pqc-priorities",
+    "doc": "m2615",
+    "locator": "§ 3.C.2",
+    "url": "https://www.whitehouse.gov/wp-content/uploads/2026/06/m-26-15-execution-of-the-migration-to-post-quantum-cryptography.pdf",
+    "quote": "Agencies must prioritize PQC migration based on risk and plan accordingly.",
+    "result": "matched",
+    "source": {
+      "status": 200,
+      "final_url": "https://www.whitehouse.gov/wp-content/uploads/2026/06/m-26-15-execution-of-the-migration-to-post-quantum-cryptography.pdf",
+      "type": "pdf"
+    }
+  },
+  {
+    "file": "modernization.json",
+    "activity": "technology-pricing",
+    "doc": "m2610",
+    "locator": "§ 2, requirement 1",
+    "url": "https://www.whitehouse.gov/wp-content/uploads/2026/03/M-26-10-Reinforcing-Transparency-Accountability-and-Oversight-of-Federal-Technology.pdf",
+    "quote": "Request that current vendors provide information about the agency's utilization rates and prices paid with respect to IT products (hardware and software) and services;",
+    "result": "matched",
+    "source": {
+      "status": 200,
+      "final_url": "https://www.whitehouse.gov/wp-content/uploads/2026/03/M-26-10-Reinforcing-Transparency-Accountability-and-Oversight-of-Federal-Technology.pdf",
+      "type": "pdf"
+    }
+  },
+  {
+    "file": "modernization.json",
+    "activity": "high-impact-ai-assessment",
+    "doc": "m2521",
+    "locator": "Appendix § 4(b)(ii)",
+    "url": "https://www.whitehouse.gov/wp-content/uploads/2025/02/M-25-21-Accelerating-Federal-Use-of-AI-through-Innovation-Governance-and-Public-Trust.pdf",
+    "quote": "Agencies must complete an AI impact assessment before deploying any high-impact AI use case.",
+    "result": "matched",
+    "source": {
+      "status": 200,
+      "final_url": "https://www.whitehouse.gov/wp-content/uploads/2025/02/M-25-21-Accelerating-Federal-Use-of-AI-through-Innovation-Governance-and-Public-Trust.pdf",
+      "type": "pdf"
+    }
+  },
+  {
+    "file": "modernization.json",
+    "activity": "high-impact-ai-monitor",
+    "doc": "m2521",
+    "locator": "Appendix § 4(b)(iii)",
+    "url": "https://www.whitehouse.gov/wp-content/uploads/2025/02/M-25-21-Accelerating-Federal-Use-of-AI-through-Innovation-Governance-and-Public-Trust.pdf",
+    "quote": "Ongoing monitoring must be designed to detect unforeseen circumstances, changes to an AI system after deployment, or changes to the context of use or associated data.",
+    "result": "matched",
+    "source": {
+      "status": 200,
+      "final_url": "https://www.whitehouse.gov/wp-content/uploads/2025/02/M-25-21-Accelerating-Federal-Use-of-AI-through-Innovation-Governance-and-Public-Trust.pdf",
+      "type": "pdf"
+    }
+  },
+  {
+    "file": "modernization.json",
+    "activity": "high-impact-ai-waivers",
+    "doc": "m2521",
+    "locator": "Appendix § 4(a)(iii)",
+    "url": "https://www.whitehouse.gov/wp-content/uploads/2025/02/M-25-21-Accelerating-Federal-Use-of-AI-through-Innovation-Governance-and-Public-Trust.pdf",
+    "quote": "CAIOs must centrally track waivers, reassess them if there are significant changes to the conditions or context in which the AI is used",
+    "result": "matched",
+    "source": {
+      "status": 200,
+      "final_url": "https://www.whitehouse.gov/wp-content/uploads/2025/02/M-25-21-Accelerating-Federal-Use-of-AI-through-Innovation-Governance-and-Public-Trust.pdf",
+      "type": "pdf"
+    }
+  },
+  {
+    "file": "modernization.json",
+    "activity": "ai-acquisition",
+    "doc": "m2522",
+    "locator": "§ 4(d)(E)",
+    "url": "https://www.whitehouse.gov/wp-content/uploads/2025/02/M-25-22-Driving-Efficient-Acquisition-of-Artificial-Intelligence-in-Government.pdf",
+    "quote": "Contractual terms must provide the contracting agency the ability to regularly monitor and evaluate (e.g., on a quarterly or biannual basis, based on the needs of the program) performance, risks, and effectiveness of an AI system or service.",
+    "result": "matched",
+    "source": {
+      "status": 200,
+      "final_url": "https://www.whitehouse.gov/wp-content/uploads/2025/02/M-25-22-Driving-Efficient-Acquisition-of-Artificial-Intelligence-in-Government.pdf",
+      "type": "pdf"
+    }
+  },
+  {
+    "file": "modernization.json",
+    "activity": "llm-contracts",
+    "doc": "m2604",
+    "locator": "Agency Actions § a",
+    "url": "https://www.whitehouse.gov/wp-content/uploads/2025/12/M-26-04-Increasing-Public-Trust-in-Artificial-Intelligence-Through-Unbiased-AI-Principles.pdf",
+    "quote": "Agencies must ensure that any solicitation or order for procurement of an LLM they issue after the date of this memorandum includes contractual requirements addressing compliance with the Unbiased AI Principles, as explained in Appendix A.",
+    "result": "matched",
+    "source": {
+      "status": 200,
+      "final_url": "https://www.whitehouse.gov/wp-content/uploads/2025/12/M-26-04-Increasing-Public-Trust-in-Artificial-Intelligence-Through-Unbiased-AI-Principles.pdf",
+      "type": "pdf"
+    }
+  },
+  {
+    "file": "modernization.json",
+    "activity": "digital-service-security",
+    "doc": "m2322",
+    "locator": "§ III.A.5",
+    "url": "https://www.whitehouse.gov/wp-content/uploads/2023/09/M-23-22-Delivering-a-Digital-First-Public-Experience.pdf",
+    "quote": "Federal agencies must ensure that every phase of the design and development lifecycle for their websites and digital services accounts for application security and its impact on users.",
+    "result": "matched",
+    "source": {
+      "status": 200,
+      "final_url": "https://www.whitehouse.gov/wp-content/uploads/2023/09/M-23-22-Delivering-a-Digital-First-Public-Experience.pdf",
+      "type": "pdf"
+    }
+  },
+  {
+    "file": "modernization.json",
+    "activity": "digital-service-access",
+    "doc": "m2322",
+    "locator": "§ III.B.2",
+    "url": "https://www.whitehouse.gov/wp-content/uploads/2023/09/M-23-22-Delivering-a-Digital-First-Public-Experience.pdf",
+    "quote": "Agencies must always maintain an accessible method (i.e., physical availability) for completing a digital service through in-person, paper-based, or other means, so customers without the ability to use a digital service are not deprived of or impeded in their ability to access it.",
+    "result": "matched",
+    "source": {
+      "status": 200,
+      "final_url": "https://www.whitehouse.gov/wp-content/uploads/2023/09/M-23-22-Delivering-a-Digital-First-Public-Experience.pdf",
+      "type": "pdf"
+    }
+  },
+  {
+    "file": "omb.json",
+    "activity": "software-assurance",
+    "doc": "m2605",
+    "locator": "p. 1",
+    "url": "https://www.whitehouse.gov/wp-content/uploads/2026/01/M-26-05-Adopting-a-Risk-Based-Approach-to-Software-and-Hardware-Security.pdf",
+    "quote": "Agencies shall continue to maintain a complete inventory of software and hardware and develop software and hardware assurance policies and processes that match their risk determinations and mission needs.",
+    "result": "matched",
+    "source": {
+      "status": 200,
+      "final_url": "https://www.whitehouse.gov/wp-content/uploads/2026/01/M-26-05-Adopting-a-Risk-Based-Approach-to-Software-and-Hardware-Security.pdf",
+      "type": "pdf"
+    }
+  },
+  {
+    "file": "omb.json",
+    "activity": "breach-plan",
+    "doc": "m1712",
+    "locator": "§ VII, p. 15",
+    "url": "https://www.whitehouse.gov/wp-content/uploads/legacy_drupal_files/omb/memoranda/2017/m-17-12_0.pdf",
+    "quote": "the SAOP shall develop and implement a breach response plan.",
+    "result": "matched",
+    "source": {
+      "status": 200,
+      "final_url": "https://www.whitehouse.gov/wp-content/uploads/legacy_drupal_files/omb/memoranda/2017/m-17-12_0.pdf",
+      "type": "pdf"
+    }
+  },
+  {
+    "file": "omb.json",
+    "activity": "breach-exercise",
+    "doc": "m1712",
+    "locator": "§ X.A, p. 35",
+    "url": "https://www.whitehouse.gov/wp-content/uploads/legacy_drupal_files/omb/memoranda/2017/m-17-12_0.pdf",
+    "quote": "The SAOP shall periodically, but not less than annually, convene the agency's breach response team to hold a tabletop exercise.",
+    "result": "matched",
+    "source": {
+      "status": 200,
+      "final_url": "https://www.whitehouse.gov/wp-content/uploads/legacy_drupal_files/omb/memoranda/2017/m-17-12_0.pdf",
+      "type": "pdf"
+    }
+  },
+  {
+    "file": "omb.json",
+    "activity": "zero-trust-authentication",
+    "doc": "m2209",
+    "locator": "Appendix B, Identity",
+    "url": "https://www.whitehouse.gov/wp-content/uploads/2022/01/M-22-09.pdf",
+    "quote": "Agencies must require their users to use a phishing-resistant method to access agency-hosted accounts.",
+    "result": "matched",
+    "source": {
+      "status": 200,
+      "final_url": "https://www.whitehouse.gov/wp-content/uploads/2022/01/M-22-09.pdf",
+      "type": "pdf"
+    }
+  },
+  {
+    "file": "omb.json",
+    "activity": "public-sign-on",
+    "doc": "m2618",
+    "locator": "§ I.A, pp. 2–3",
+    "url": "https://www.whitehouse.gov/wp-content/uploads/2026/08/M-26-18-Scaling-Use-of-Login.gov-to-Deliver-a-Universal-Sign-on-for-Public-Services.pdf",
+    "quote": "agencies must offer Login.gov, the single sign-on identity platform developed by the Administrator of General Services, as a sign-on option for all in-scope public-facing websites",
+    "result": "matched",
+    "source": {
+      "status": 200,
+      "final_url": "https://www.whitehouse.gov/wp-content/uploads/2026/08/M-26-18-Scaling-Use-of-Login.gov-to-Deliver-a-Universal-Sign-on-for-Public-Services.pdf",
+      "type": "pdf"
+    }
+  },
+  {
+    "file": "omb.json",
+    "activity": "post-quantum",
+    "doc": "m2615",
+    "locator": "§ 3, p. 3",
+    "url": "https://www.whitehouse.gov/wp-content/uploads/2026/06/m-26-15-execution-of-the-migration-to-post-quantum-cryptography.pdf",
+    "quote": "Agencies must incorporate PQC upgrades into planned cloud migrations, software development lifecycles, and hardware-refresh schedules to maximize efficiency and minimize costs.",
+    "result": "matched",
+    "source": {
+      "status": 200,
+      "final_url": "https://www.whitehouse.gov/wp-content/uploads/2026/06/m-26-15-execution-of-the-migration-to-post-quantum-cryptography.pdf",
+      "type": "pdf"
+    }
+  },
+  {
+    "file": "rmf.json",
+    "activity": "rmf-scope",
+    "doc": "44usc3554",
+    "locator": "§ 3554(a)(1)(A)(ii)",
+    "url": "https://uscode.house.gov/us/usc/119-142/t44/s3554/",
+    "quote": "information systems used or operated by an agency or by a contractor of an agency or other organization on behalf of an agency",
+    "result": "matched",
+    "source": {
+      "status": 200,
+      "final_url": "https://uscode.house.gov/us/usc/119-142/t44/s3554/",
+      "type": "html"
+    }
+  },
+  {
+    "file": "rmf.json",
+    "activity": "rmf-workflow",
+    "doc": "sp80037r2",
+    "locator": "Abstract",
+    "url": "https://csrc.nist.gov/pubs/sp/800/37/r2/final",
+    "quote": "The RMF includes activities to prepare organizations to execute the framework at appropriate risk management levels.",
+    "result": "matched",
+    "source": {
+      "status": 200,
+      "final_url": "https://csrc.nist.gov/pubs/sp/800/37/r2/final",
+      "type": "html"
+    }
+  },
+  {
+    "file": "rmf.json",
+    "activity": "rmf-select-controls",
+    "doc": "sp80053b",
+    "locator": "Abstract; 2025 release note",
+    "url": "https://csrc.nist.gov/pubs/sp/800/53/b/upd1/final",
+    "quote": "In addition to the control baselines, this publication provides tailoring guidance and a set of working assumptions that help guide and inform the control selection process.",
+    "result": "matched",
+    "source": {
+      "status": 200,
+      "final_url": "https://csrc.nist.gov/pubs/sp/800/53/b/upd1/final",
+      "type": "html"
+    }
+  },
+  {
+    "file": "rmf.json",
+    "activity": "rmf-select-controls",
+    "doc": "sp80053r5",
+    "locator": "Release 5.2.0 planning note",
+    "url": "https://csrc.nist.gov/pubs/sp/800/53/r5/upd1/final",
+    "quote": "On August 27, 2025, NIST issued a minor release of SP 800-53 (Release 5.2.0)",
+    "result": "matched",
+    "source": {
+      "status": 200,
+      "final_url": "https://csrc.nist.gov/pubs/sp/800/53/r5/upd1/final",
+      "type": "html"
+    }
+  },
+  {
+    "file": "rmf.json",
+    "activity": "rmf-select-controls",
+    "doc": "sp80053r5",
+    "locator": "AC-2, PDF p. 46",
+    "url": "https://nvlpubs.nist.gov/nistpubs/SpecialPublications/NIST.SP.800-53r5.pdf#page=46",
+    "quote": "AC-2 ACCOUNT MANAGEMENT",
+    "result": "matched",
+    "source": {
+      "status": 200,
+      "final_url": "https://nvlpubs.nist.gov/nistpubs/SpecialPublications/NIST.SP.800-53r5.pdf#page=46",
+      "type": "pdf"
+    }
+  },
+  {
+    "file": "rmf.json",
+    "activity": "rmf-planning",
+    "doc": "sp80018r2",
+    "locator": "Abstract",
+    "url": "https://csrc.nist.gov/pubs/sp/800/18/r2/final",
+    "quote": "The system security plan, system privacy plan, and cybersecurity supply chain risk management plan are collectively referred to as system plans.",
+    "result": "matched",
+    "source": {
+      "status": 200,
+      "final_url": "https://csrc.nist.gov/pubs/sp/800/18/r2/final",
+      "type": "html"
+    }
+  },
+  {
+    "file": "rmf.json",
+    "activity": "rmf-planning",
+    "doc": "sp80053r5",
+    "locator": "PL-2, PDF p. 222",
+    "url": "https://nvlpubs.nist.gov/nistpubs/SpecialPublications/NIST.SP.800-53r5.pdf#page=222",
+    "quote": "Protect the plans from unauthorized disclosure and modification.",
+    "result": "matched",
+    "source": {
+      "status": 200,
+      "final_url": "https://nvlpubs.nist.gov/nistpubs/SpecialPublications/NIST.SP.800-53r5.pdf#page=222",
+      "type": "pdf"
+    }
+  },
+  {
+    "file": "rmf.json",
+    "activity": "rmf-assessment",
+    "doc": "sp80053ar5",
+    "locator": "Abstract; release 5.2.0 note",
+    "url": "https://csrc.nist.gov/pubs/sp/800/53/a/r5/final",
+    "quote": "The assessment procedures, executed at various phases of the system development life cycle, are consistent with the security and privacy controls in NIST Special Publication 800-53, Revision 5.",
+    "result": "matched",
+    "source": {
+      "status": 200,
+      "final_url": "https://csrc.nist.gov/pubs/sp/800/53/a/r5/final",
+      "type": "html"
+    }
+  },
+  {
+    "file": "rmf.json",
+    "activity": "rmf-assessment",
+    "doc": "sp80053r5",
+    "locator": "CA-2, PDF p. 111",
+    "url": "https://nvlpubs.nist.gov/nistpubs/SpecialPublications/NIST.SP.800-53r5.pdf#page=111",
+    "quote": "Develop a control assessment plan that describes the scope of the assessment",
+    "result": "matched",
+    "source": {
+      "status": 200,
+      "final_url": "https://nvlpubs.nist.gov/nistpubs/SpecialPublications/NIST.SP.800-53r5.pdf#page=111",
+      "type": "pdf"
+    }
+  },
+  {
+    "file": "rmf.json",
+    "activity": "rmf-monitoring",
+    "doc": "sp80053r5",
+    "locator": "CA-7, PDF p. 117",
+    "url": "https://nvlpubs.nist.gov/nistpubs/SpecialPublications/NIST.SP.800-53r5.pdf#page=117",
+    "quote": "Develop a system-level continuous monitoring strategy and implement continuous monitoring in accordance with the organization-level continuous monitoring strategy",
+    "result": "matched",
+    "source": {
+      "status": 200,
+      "final_url": "https://nvlpubs.nist.gov/nistpubs/SpecialPublications/NIST.SP.800-53r5.pdf#page=117",
+      "type": "pdf"
+    }
+  },
+  {
+    "file": "security.json",
+    "activity": "inventory",
+    "doc": "44usc3505",
+    "locator": "Second subsection (c)(1)",
+    "url": "https://uscode.house.gov/us/usc/t44/s3505/",
+    "quote": "The head of each agency shall develop and maintain an inventory of the information systems (including national security systems) operated by or under the control of such agency",
+    "result": "matched",
+    "source": {
+      "status": 200,
+      "final_url": "https://uscode.house.gov/us/usc/t44/s3505/",
+      "type": "html"
+    }
+  },
+  {
+    "file": "security.json",
+    "activity": "inventory",
+    "doc": "44usc3505",
+    "locator": "Second subsection (c)(2)",
+    "url": "https://uscode.house.gov/us/usc/t44/s3505/",
+    "quote": "The identification of information systems in an inventory under this subsection shall include an identification of the interfaces between each such system and all other systems or networks, including those not operated by or under the control of the agency",
+    "result": "matched",
+    "source": {
+      "status": 200,
+      "final_url": "https://uscode.house.gov/us/usc/t44/s3505/",
+      "type": "html"
+    }
+  },
+  {
+    "file": "security.json",
+    "activity": "inventory",
+    "doc": "44usc3505",
+    "locator": "Second subsection (c)(3)(A)",
+    "url": "https://uscode.house.gov/us/usc/t44/s3505/",
+    "quote": "updated at least annually",
+    "result": "matched",
+    "source": {
+      "status": 200,
+      "final_url": "https://uscode.house.gov/us/usc/t44/s3505/",
+      "type": "html"
+    }
+  },
+  {
+    "file": "security.json",
+    "activity": "risk",
+    "doc": "44usc3554",
+    "locator": "§ 3554(b)(1)",
+    "url": "https://uscode.house.gov/us/usc/119-142/t44/s3554/",
+    "quote": "periodic assessments of the risk and magnitude of the harm that could result from the unauthorized access, use, disclosure, disruption, modification, or destruction of information and information systems that support the operations and assets of the agency",
+    "result": "matched",
+    "source": {
+      "status": 200,
+      "final_url": "https://uscode.house.gov/us/usc/119-142/t44/s3554/",
+      "type": "html"
+    }
+  },
+  {
+    "file": "security.json",
+    "activity": "risk",
+    "doc": "44usc3554",
+    "locator": "§ 3554(a)(1)(A)(ii)",
+    "url": "https://uscode.house.gov/us/usc/119-142/t44/s3554/",
+    "quote": "information systems used or operated by an agency or by a contractor of an agency or other organization on behalf of an agency",
+    "result": "matched",
+    "source": {
+      "status": 200,
+      "final_url": "https://uscode.house.gov/us/usc/119-142/t44/s3554/",
+      "type": "html"
+    }
+  },
+  {
+    "file": "security.json",
+    "activity": "categorize",
+    "doc": "fips199",
+    "locator": "§ 3, Information Systems",
+    "url": "https://nvlpubs.nist.gov/nistpubs/FIPS/NIST.FIPS.199.pdf",
+    "quote": "the potential impact values assigned to the respective security objectives (confidentiality, integrity, availability) shall be the highest values (i.e., high water mark) from among those security categories that have been determined for each type of information resident on the information system.",
+    "result": "matched",
+    "source": {
+      "status": 200,
+      "final_url": "https://nvlpubs.nist.gov/nistpubs/FIPS/NIST.FIPS.199.pdf",
+      "type": "pdf"
+    }
+  },
+  {
+    "file": "security.json",
+    "activity": "controls",
+    "doc": "40usc11331",
+    "locator": "§ 11331(b)(2)(B), read with (a)(1) and (b)(2)(A)",
+    "url": "https://uscode.house.gov/us/usc/t40/s11331/",
+    "quote": "Information security standards described in subparagraph (A) shall be compulsory and binding.",
+    "result": "matched",
+    "source": {
+      "status": 200,
+      "final_url": "https://uscode.house.gov/us/usc/t40/s11331/",
+      "type": "html"
+    }
+  },
+  {
+    "file": "security.json",
+    "activity": "controls",
+    "doc": "fips200",
+    "locator": "§ 4",
+    "url": "https://nvlpubs.nist.gov/nistpubs/FIPS/NIST.FIPS.200.pdf",
+    "quote": "The resulting set of security controls must be documented in the security plan for the information system.",
+    "result": "matched",
+    "source": {
+      "status": 200,
+      "final_url": "https://nvlpubs.nist.gov/nistpubs/FIPS/NIST.FIPS.200.pdf",
+      "type": "pdf"
+    }
+  },
+  {
+    "file": "security.json",
+    "activity": "controls",
+    "doc": "fips200",
+    "locator": "§ 4",
+    "url": "https://nvlpubs.nist.gov/nistpubs/FIPS/NIST.FIPS.200.pdf",
+    "quote": "Organizations must employ all security controls in the respective security control baselines unless specific exceptions are allowed based on the tailoring guidance provided in NIST Special Publication 800-53.",
+    "result": "matched",
+    "source": {
+      "status": 200,
+      "final_url": "https://nvlpubs.nist.gov/nistpubs/FIPS/NIST.FIPS.200.pdf",
+      "type": "pdf"
+    }
+  },
+  {
+    "file": "security.json",
+    "activity": "controls",
+    "doc": "sp80053b",
+    "locator": "Abstract; release note, August 27, 2025",
+    "url": "https://csrc.nist.gov/pubs/sp/800/53/b/upd1/final",
+    "quote": "There are three security control baselines (one for each system impact level—low-impact, moderate-impact, and high-impact), as well as a privacy baseline that is applied to systems irrespective of impact level.",
+    "result": "matched",
+    "source": {
+      "status": 200,
+      "final_url": "https://csrc.nist.gov/pubs/sp/800/53/b/upd1/final",
+      "type": "html"
+    }
+  },
+  {
+    "file": "security.json",
+    "activity": "controls",
+    "doc": "a130",
+    "locator": "Appendix I § 5(d)",
+    "url": "https://www.archives.gov/files/records-mgmt/pdf/a130revised.pdf",
+    "quote": "Agencies must include a justification, in their information system security plans or overlays, for any tailoring actions that result in changes to the initial security control baselines.",
+    "result": "matched",
+    "source": {
+      "status": 200,
+      "final_url": "https://www.archives.gov/files/records-mgmt/pdf/a130revised.pdf",
+      "type": "pdf"
+    }
+  },
+  {
+    "file": "security.json",
+    "activity": "authorize",
+    "doc": "a130",
+    "locator": "Appendix I § 4(d)(2)",
+    "url": "https://www.archives.gov/files/records-mgmt/pdf/a130revised.pdf",
+    "quote": "Complete an initial authorization to operate for each information system and all agency-designated common controls based on a determination of, and explicit acceptance of, the risk to agency operations and assets, individuals, other organizations, and the Nation, and prior to operational status;",
+    "result": "matched",
+    "source": {
+      "status": 200,
+      "final_url": "https://www.archives.gov/files/records-mgmt/pdf/a130revised.pdf",
+      "type": "pdf"
+    }
+  },
+  {
+    "file": "security.json",
+    "activity": "monitor",
+    "doc": "a130",
+    "locator": "Appendix I § 5(e)",
+    "url": "https://www.archives.gov/files/records-mgmt/pdf/a130revised.pdf",
+    "quote": "agencies must continuously monitor all implemented security and privacy controls (i.e., system-specific, hybrid, and common controls) with a frequency determined by the agency in accordance with the ISCM and PCM strategies.",
+    "result": "matched",
+    "source": {
+      "status": 200,
+      "final_url": "https://www.archives.gov/files/records-mgmt/pdf/a130revised.pdf",
+      "type": "pdf"
+    }
+  },
+  {
+    "file": "security.json",
+    "activity": "monitor",
+    "doc": "44usc3554",
+    "locator": "§ 3554(b)(5)",
+    "url": "https://uscode.house.gov/us/usc/119-142/t44/s3554/",
+    "quote": "periodic testing and evaluation of the effectiveness of information security policies, procedures, and practices, to be performed with a frequency depending on risk, but no less than annually",
+    "result": "matched",
+    "source": {
+      "status": 200,
+      "final_url": "https://uscode.house.gov/us/usc/119-142/t44/s3554/",
+      "type": "html"
+    }
+  },
+  {
+    "file": "security.json",
+    "activity": "monitor",
+    "doc": "a130",
+    "locator": "Appendix I § 4(c)(14)",
+    "url": "https://www.archives.gov/files/records-mgmt/pdf/a130revised.pdf",
+    "quote": "Conduct and document security and privacy control assessments prior to the operation of an information system, and periodically thereafter, consistent with the frequency defined in the agency information security continuous monitoring (ISCM) and privacy continuous monitoring (PCM) strategies and the agency risk tolerance;",
+    "result": "matched",
+    "source": {
+      "status": 200,
+      "final_url": "https://www.archives.gov/files/records-mgmt/pdf/a130revised.pdf",
+      "type": "pdf"
+    }
+  },
+  {
+    "file": "security.json",
+    "activity": "monitor",
+    "doc": "44usc3554",
+    "locator": "§ 3554(b)(5)(A)",
+    "url": "https://uscode.house.gov/us/usc/119-142/t44/s3554/",
+    "quote": "shall include testing of management, operational, and technical controls of every information system identified in the inventory required under section 3505(c)",
+    "result": "matched",
+    "source": {
+      "status": 200,
+      "final_url": "https://uscode.house.gov/us/usc/119-142/t44/s3554/",
+      "type": "html"
+    }
+  },
+  {
+    "file": "security.json",
+    "activity": "audit",
+    "doc": "44usc3555",
+    "locator": "§ 3555(a)(1)",
+    "url": "https://uscode.house.gov/us/usc/t44/s3555/",
+    "quote": "Each year each agency shall have performed an independent evaluation of the information security program and practices of that agency to determine the effectiveness of such program and practices.",
+    "result": "matched",
+    "source": {
+      "status": 200,
+      "final_url": "https://uscode.house.gov/us/usc/t44/s3555/",
+      "type": "html"
+    }
+  },
+  {
+    "file": "security.json",
+    "activity": "incident",
+    "doc": "44usc3554",
+    "locator": "§ 3554(b)(7)",
+    "url": "https://uscode.house.gov/us/usc/119-142/t44/s3554/",
+    "quote": "procedures for detecting, reporting, and responding to security incidents",
+    "result": "matched",
+    "source": {
+      "status": 200,
+      "final_url": "https://uscode.house.gov/us/usc/119-142/t44/s3554/",
+      "type": "html"
+    }
+  },
+  {
+    "file": "security.json",
+    "activity": "incident",
+    "doc": "44usc3554",
+    "locator": "§ 3554(b)(7)(C)(ii)",
+    "url": "https://uscode.house.gov/us/usc/119-142/t44/s3554/",
+    "quote": "notifying and consulting with the Federal information security incident center established in section 3556",
+    "result": "matched",
+    "source": {
+      "status": 200,
+      "final_url": "https://uscode.house.gov/us/usc/119-142/t44/s3554/",
+      "type": "html"
+    }
+  },
+  {
+    "file": "security.json",
+    "activity": "incident",
+    "doc": "44usc3554",
+    "locator": "§ 3554(b)(7)(C)(iii)(III)(aa)",
+    "url": "https://uscode.house.gov/us/usc/119-142/t44/s3554/",
+    "quote": "not later than 7 days after the date on which there is a reasonable basis to conclude that the major incident has occurred",
+    "result": "matched",
+    "source": {
+      "status": 200,
+      "final_url": "https://uscode.house.gov/us/usc/119-142/t44/s3554/",
+      "type": "html"
+    }
+  },
+  {
+    "file": "security.json",
+    "activity": "lifecycle",
+    "doc": "44usc3554",
+    "locator": "§ 3554(b)(2)(C)",
+    "url": "https://uscode.house.gov/us/usc/119-142/t44/s3554/",
+    "quote": "ensure that information security is addressed throughout the life cycle of each agency information system",
+    "result": "matched",
+    "source": {
+      "status": 200,
+      "final_url": "https://uscode.house.gov/us/usc/119-142/t44/s3554/",
+      "type": "html"
+    }
+  },
+  {
+    "file": "security.json",
+    "activity": "configuration",
+    "doc": "44usc3554",
+    "locator": "§ 3554(b)(2)(D)(iii)",
+    "url": "https://uscode.house.gov/us/usc/119-142/t44/s3554/",
+    "quote": "minimally acceptable system configuration requirements, as determined by the agency",
+    "result": "matched",
+    "source": {
+      "status": 200,
+      "final_url": "https://uscode.house.gov/us/usc/119-142/t44/s3554/",
+      "type": "html"
+    }
+  },
+  {
+    "file": "security.json",
+    "activity": "security-plan",
+    "doc": "44usc3554",
+    "locator": "§ 3554(b)(3)",
+    "url": "https://uscode.house.gov/us/usc/119-142/t44/s3554/",
+    "quote": "subordinate plans for providing adequate information security for networks, facilities, and systems or groups of information systems, as appropriate",
+    "result": "matched",
+    "source": {
+      "status": 200,
+      "final_url": "https://uscode.house.gov/us/usc/119-142/t44/s3554/",
+      "type": "html"
+    }
+  },
+  {
+    "file": "security.json",
+    "activity": "security-plan",
+    "doc": "a130",
+    "locator": "Appendix I § 4(c)(8)",
+    "url": "https://www.archives.gov/files/records-mgmt/pdf/a130revised.pdf",
+    "quote": "Develop and maintain security plans for information systems to document which security controls have been selected and how those controls have been implemented;",
+    "result": "matched",
+    "source": {
+      "status": 200,
+      "final_url": "https://www.archives.gov/files/records-mgmt/pdf/a130revised.pdf",
+      "type": "pdf"
+    }
+  },
+  {
+    "file": "security.json",
+    "activity": "privacy-plan",
+    "doc": "a130",
+    "locator": "Appendix I § 4(c)(9)",
+    "url": "https://www.archives.gov/files/records-mgmt/pdf/a130revised.pdf",
+    "quote": "Develop and maintain a privacy plan that details the privacy controls selected for an information system that are in place or planned for meeting applicable privacy requirements and managing privacy risks, details how the controls have been implemented, and describes the methodologies and metrics that will be used to assess the controls;",
+    "result": "matched",
+    "source": {
+      "status": 200,
+      "final_url": "https://www.archives.gov/files/records-mgmt/pdf/a130revised.pdf",
+      "type": "pdf"
+    }
+  },
+  {
+    "file": "security.json",
+    "activity": "training",
+    "doc": "44usc3554",
+    "locator": "§ 3554(b)(4)",
+    "url": "https://uscode.house.gov/us/usc/119-142/t44/s3554/",
+    "quote": "security awareness training to inform personnel, including contractors and other users of information systems that support the operations and assets of the agency",
+    "result": "matched",
+    "source": {
+      "status": 200,
+      "final_url": "https://uscode.house.gov/us/usc/119-142/t44/s3554/",
+      "type": "html"
+    }
+  },
+  {
+    "file": "security.json",
+    "activity": "remediation",
+    "doc": "44usc3554",
+    "locator": "§ 3554(b)(6)",
+    "url": "https://uscode.house.gov/us/usc/119-142/t44/s3554/",
+    "quote": "a process for planning, implementing, evaluating, and documenting remedial action to address any deficiencies in the information security policies, procedures, and practices of the agency",
+    "result": "matched",
+    "source": {
+      "status": 200,
+      "final_url": "https://uscode.house.gov/us/usc/119-142/t44/s3554/",
+      "type": "html"
+    }
+  },
+  {
+    "file": "security.json",
+    "activity": "remediation",
+    "doc": "a130",
+    "locator": "Appendix I § 4(c)(15)",
+    "url": "https://www.archives.gov/files/records-mgmt/pdf/a130revised.pdf",
+    "quote": "Use agency plans of action and milestones (POA&Ms), and make available or provide access to OMB, DHS, inspectors general, and the U.S. Government Accountability Office, upon request, to record and manage the mitigation and remediation of identified weaknesses and deficiencies, not associated with accepted risks, in agency information systems;",
+    "result": "matched",
+    "source": {
+      "status": 200,
+      "final_url": "https://www.archives.gov/files/records-mgmt/pdf/a130revised.pdf",
+      "type": "pdf"
+    }
+  },
+  {
+    "file": "security.json",
+    "activity": "continuity",
+    "doc": "44usc3554",
+    "locator": "§ 3554(b)(8)",
+    "url": "https://uscode.house.gov/us/usc/119-142/t44/s3554/",
+    "quote": "plans and procedures to ensure continuity of operations for information systems that support the operations and assets of the agency",
+    "result": "matched",
+    "source": {
+      "status": 200,
+      "final_url": "https://uscode.house.gov/us/usc/119-142/t44/s3554/",
+      "type": "html"
+    }
+  },
+  {
+    "file": "security.json",
+    "activity": "connections",
+    "doc": "a130",
+    "locator": "Appendix I § 4(c)(16)",
+    "url": "https://www.archives.gov/files/records-mgmt/pdf/a130revised.pdf",
+    "quote": "Obtain approval from the authorizing official for connections from the information system, as defined by its authorization boundary, to other information systems based on the risk to the agency’s operations and assets, individuals, other organizations, and the Nation.",
+    "result": "matched",
+    "source": {
+      "status": 200,
+      "final_url": "https://www.archives.gov/files/records-mgmt/pdf/a130revised.pdf",
+      "type": "pdf"
+    }
+  },
+  {
+    "file": "security.json",
+    "activity": "reauthorization",
+    "doc": "a130",
+    "locator": "Appendix I § 4(d)(4)",
+    "url": "https://www.archives.gov/files/records-mgmt/pdf/a130revised.pdf",
+    "quote": "Reauthorize information systems and common controls as needed, on a time- or event-driven basis in accordance with agency risk tolerance;",
+    "result": "matched",
+    "source": {
+      "status": 200,
+      "final_url": "https://www.archives.gov/files/records-mgmt/pdf/a130revised.pdf",
+      "type": "pdf"
+    }
+  },
+  {
+    "file": "security.json",
+    "activity": "reauthorization",
+    "doc": "a130",
+    "locator": "Appendix I § 4(d)(3)",
+    "url": "https://www.archives.gov/files/records-mgmt/pdf/a130revised.pdf",
+    "quote": "Transition information systems and common controls to an ongoing authorization process when eligible for such a process and with the formal approval of the respective authorizing officials;",
+    "result": "matched",
+    "source": {
+      "status": 200,
+      "final_url": "https://www.archives.gov/files/records-mgmt/pdf/a130revised.pdf",
+      "type": "pdf"
+    }
+  }
+]

@@ -1,0 +1,128 @@
+[
+  {
+    "id": "software-assurance",
+    "title": "Manage software and hardware assurance",
+    "action": "Maintain an inventory and risk-based assurance processes.",
+    "actor": "Agency head and security officials",
+    "when": "Ongoing.",
+    "scope": "Federal agencies; contractual SBOM and attestation choices depend on agency requirements.",
+    "steps": [
+      {
+        "doc": "m2605",
+        "title": "OMB M-26-05: Adopting a Risk-based Approach to Software and Hardware Security",
+        "issuer": "OMB",
+        "kind": "Policy",
+        "date": "2026-01-23",
+        "locator": "p. 1",
+        "url": "https://www.whitehouse.gov/wp-content/uploads/2026/01/M-26-05-Adopting-a-Risk-Based-Approach-to-Software-and-Hardware-Security.pdf",
+        "quote": "Agencies shall continue to maintain a complete inventory of software and hardware and develop software and hardware assurance policies and processes that match their risk determinations and mission needs.",
+        "relation": "Requires inventory and risk-based assurance. M-22-18 and M-23-16 were rescinded; a government-wide attestation form is optional under this memo."
+      }
+    ]
+  },
+  {
+    "id": "breach-plan",
+    "title": "Prepare for a PII breach",
+    "action": "Develop and implement an agency breach response plan within the incident response plan.",
+    "actor": "Senior agency official for privacy",
+    "when": "Prepare and maintain; exercise at least annually.",
+    "scope": "Federal agency breaches of personally identifiable information, including paper and electronic incidents.",
+    "steps": [
+      {
+        "doc": "m1712",
+        "title": "OMB M-17-12: Preparing for and Responding to a Breach of Personally Identifiable Information",
+        "issuer": "OMB",
+        "kind": "Policy",
+        "date": "2017-01-03",
+        "locator": "§ VII, p. 15",
+        "url": "https://www.whitehouse.gov/wp-content/uploads/legacy_drupal_files/omb/memoranda/2017/m-17-12_0.pdf",
+        "quote": "the SAOP shall develop and implement a breach response plan.",
+        "relation": "Establishes the agency privacy official’s planning responsibility."
+      }
+    ]
+  },
+  {
+    "id": "breach-exercise",
+    "title": "Exercise breach response",
+    "action": "Convene the breach response team for a tabletop exercise.",
+    "actor": "Senior agency official for privacy",
+    "when": "Periodically, at least annually.",
+    "scope": "Agency PII breach response teams.",
+    "steps": [
+      {
+        "doc": "m1712",
+        "title": "OMB M-17-12: Preparing for and Responding to a Breach of Personally Identifiable Information",
+        "issuer": "OMB",
+        "kind": "Policy",
+        "date": "2017-01-03",
+        "locator": "§ X.A, p. 35",
+        "url": "https://www.whitehouse.gov/wp-content/uploads/legacy_drupal_files/omb/memoranda/2017/m-17-12_0.pdf",
+        "quote": "The SAOP shall periodically, but not less than annually, convene the agency's breach response team to hold a tabletop exercise.",
+        "relation": "Sets the exercise frequency."
+      }
+    ]
+  },
+  {
+    "id": "zero-trust-authentication",
+    "title": "Use phishing-resistant authentication",
+    "action": "Require phishing-resistant methods for users accessing agency-hosted accounts.",
+    "actor": "Agency",
+    "when": "Per implementation plan and ongoing operations.",
+    "scope": "Federal agency enterprise users including staff, contractors, and partners; see memorandum for scope and other controls.",
+    "steps": [
+      {
+        "doc": "m2209",
+        "title": "OMB M-22-09: Moving the U.S. Government Toward Zero Trust Cybersecurity Principles",
+        "issuer": "OMB",
+        "kind": "Policy",
+        "date": "2022-01-26",
+        "locator": "Appendix B, Identity",
+        "url": "https://www.whitehouse.gov/wp-content/uploads/2022/01/M-22-09.pdf",
+        "quote": "Agencies must require their users to use a phishing-resistant method to access agency-hosted accounts.",
+        "relation": "Identifies a zero-trust identity requirement; M-26-18 cites M-22-09 as existing policy."
+      }
+    ]
+  },
+  {
+    "id": "public-sign-on",
+    "title": "Offer Login.gov for public services",
+    "action": "Offer Login.gov on in-scope public-facing websites and assess verification requirements.",
+    "actor": "Agency",
+    "when": "Existing sites follow the appendix deadlines; see exceptions and required notice.",
+    "scope": "Covered public-facing authenticated services for individuals; exclusions and statutory exceptions apply.",
+    "steps": [
+      {
+        "doc": "m2618",
+        "title": "OMB M-26-18: Scaling Use of Login.gov to Deliver a Universal Sign-on for Public Services",
+        "issuer": "OMB",
+        "kind": "Policy",
+        "date": "2026-08-31",
+        "locator": "§ I.A, pp. 2–3",
+        "url": "https://www.whitehouse.gov/wp-content/uploads/2026/08/M-26-18-Scaling-Use-of-Login.gov-to-Deliver-a-Universal-Sign-on-for-Public-Services.pdf",
+        "quote": "agencies must offer Login.gov, the single sign-on identity platform developed by the Administrator of General Services, as a sign-on option for all in-scope public-facing websites",
+        "relation": "Applies to websites within the memorandum’s scope; exceptions and timing are stated separately."
+      }
+    ]
+  },
+  {
+    "id": "post-quantum",
+    "title": "Plan post-quantum system modernization",
+    "action": "Incorporate PQC upgrades in planned cloud, software, and hardware refresh work.",
+    "actor": "Agency",
+    "when": "During planned migrations, development, and refresh; review memorandum phases and deadlines.",
+    "scope": "Federal systems covered by M-26-15; national security systems are excluded.",
+    "steps": [
+      {
+        "doc": "m2615",
+        "title": "OMB M-26-15: Execution of the Migration to Post-Quantum Cryptography",
+        "issuer": "OMB",
+        "kind": "Policy",
+        "date": "2026-06-24",
+        "locator": "§ 3, p. 3",
+        "url": "https://www.whitehouse.gov/wp-content/uploads/2026/06/m-26-15-execution-of-the-migration-to-post-quantum-cryptography.pdf",
+        "quote": "Agencies must incorporate PQC upgrades into planned cloud migrations, software development lifecycles, and hardware-refresh schedules to maximize efficiency and minimize costs.",
+        "relation": "Requires PQC consideration in specified modernization activities."
+      }
+    ]
+  }
+]

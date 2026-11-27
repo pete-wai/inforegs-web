@@ -1,0 +1,172 @@
+[
+  {
+    "id": "rmf-scope",
+    "title": "Determine system responsibility",
+    "action": "Identify whether information or a system is used or operated by the agency or on its behalf; establish agency accountability.",
+    "actor": "Agency head and system owner",
+    "when": "At scoping and when arrangements change.",
+    "scope": "Agency information and systems, including systems operated on the agency’s behalf by a contractor or other organization. A contract alone does not establish on-behalf operation.",
+    "steps": [
+      {
+        "doc": "44usc3554",
+        "title": "44 U.S.C. § 3554: Federal agency responsibilities",
+        "issuer": "Congress",
+        "kind": "Law",
+        "date": "2014",
+        "locator": "§ 3554(a)(1)(A)(ii)",
+        "url": "https://uscode.house.gov/us/usc/119-142/t44/s3554/",
+        "quote": "information systems used or operated by an agency or by a contractor of an agency or other organization on behalf of an agency",
+        "relation": "Identifies systems included in the agency head’s responsibility for risk-commensurate protection."
+      }
+    ]
+  },
+  {
+    "id": "rmf-workflow",
+    "title": "Apply the Risk Management Framework",
+    "action": "Prepare, categorize, select, implement and assess controls; authorize and monitor the system.",
+    "actor": "Agency risk officials and system owners",
+    "when": "Across the system life cycle.",
+    "scope": "NIST guidance supports agency implementation; specific obligations and NSS applicability arise from applicable policy and law.",
+    "steps": [
+      {
+        "doc": "sp80037r2",
+        "title": "NIST SP 800-37 Rev. 2: Risk Management Framework for Information Systems and Organizations",
+        "issuer": "NIST",
+        "kind": "Guidance",
+        "date": "2018-12",
+        "locator": "Abstract",
+        "url": "https://csrc.nist.gov/pubs/sp/800/37/r2/final",
+        "quote": "The RMF includes activities to prepare organizations to execute the framework at appropriate risk management levels.",
+        "relation": "Describes the framework; it is guidance applied with governing requirements."
+      }
+    ]
+  },
+  {
+    "id": "rmf-select-controls",
+    "title": "Choose and tailor controls",
+    "action": "Select an impact-based baseline, apply justified tailoring, specify parameters, and review individual controls in the catalog.",
+    "actor": "Agency security and privacy officials",
+    "when": "After categorization and when risk or system context changes.",
+    "scope": "Agency-selected controls apply after baseline selection, tailoring, parameters and any applicable legal or policy requirements; catalog controls alone do not establish universal duties.",
+    "steps": [
+      {
+        "doc": "sp80053b",
+        "title": "NIST SP 800-53B: Control Baselines for Information Systems and Organizations",
+        "issuer": "NIST",
+        "kind": "Guidance",
+        "date": "2020-09",
+        "locator": "Abstract; 2025 release note",
+        "url": "https://csrc.nist.gov/pubs/sp/800/53/b/upd1/final",
+        "quote": "In addition to the control baselines, this publication provides tailoring guidance and a set of working assumptions that help guide and inform the control selection process.",
+        "relation": "Explains the baseline and tailoring resource; NIST identifies release 5.2.0 as unchanged baselines."
+      },
+      {
+        "doc": "sp80053r5",
+        "title": "NIST SP 800-53 Rev. 5: Security and Privacy Controls for Information Systems and Organizations",
+        "issuer": "NIST",
+        "kind": "Guidance",
+        "date": "2020-09",
+        "locator": "Release 5.2.0 planning note",
+        "url": "https://csrc.nist.gov/pubs/sp/800/53/r5/upd1/final",
+        "quote": "On August 27, 2025, NIST issued a minor release of SP 800-53 (Release 5.2.0)",
+        "relation": "Identifies the current listed catalog release; consult NIST CPRT for 5.2.0 changes."
+      },
+      {
+        "doc": "sp80053r5",
+        "title": "NIST SP 800-53 Rev. 5: Security and Privacy Controls for Information Systems and Organizations",
+        "issuer": "NIST",
+        "kind": "Guidance",
+        "date": "2020-09",
+        "locator": "AC-2, PDF p. 46",
+        "url": "https://nvlpubs.nist.gov/nistpubs/SpecialPublications/NIST.SP.800-53r5.pdf#page=46",
+        "quote": "AC-2 ACCOUNT MANAGEMENT",
+        "relation": "A concrete catalog control: account management. Its baseline inclusion and assigned parameters depend on selection and tailoring."
+      }
+    ]
+  },
+  {
+    "id": "rmf-planning",
+    "title": "Document system plans",
+    "action": "Document the system, selected controls, implementation, privacy and supply-chain considerations as applicable.",
+    "actor": "System owner and agency officials",
+    "when": "Develop and maintain through changes.",
+    "scope": "Executive-branch systems under A-130; NIST guidance supports plan content and is not itself an independent universal obligation.",
+    "steps": [
+      {
+        "doc": "sp80018r2",
+        "title": "NIST SP 800-18 Rev. 2: Developing Security, Privacy, and Cybersecurity Supply Chain Risk Management Plans for Systems",
+        "issuer": "NIST",
+        "kind": "Guidance",
+        "date": "2026-06",
+        "locator": "Abstract",
+        "url": "https://csrc.nist.gov/pubs/sp/800/18/r2/final",
+        "quote": "The system security plan, system privacy plan, and cybersecurity supply chain risk management plan are collectively referred to as system plans.",
+        "relation": "Revision 2 superseded Revision 1 in June 2026; provides planning guidance."
+      },
+      {
+        "doc": "sp80053r5",
+        "title": "NIST SP 800-53 Rev. 5: Security and Privacy Controls for Information Systems and Organizations",
+        "issuer": "NIST",
+        "kind": "Guidance",
+        "date": "2020-09",
+        "locator": "PL-2, PDF p. 222",
+        "url": "https://nvlpubs.nist.gov/nistpubs/SpecialPublications/NIST.SP.800-53r5.pdf#page=222",
+        "quote": "Protect the plans from unauthorized disclosure and modification.",
+        "relation": "PL-2 includes plan protection when selected; the full control includes other elements."
+      }
+    ]
+  },
+  {
+    "id": "rmf-assessment",
+    "title": "Assess selected controls",
+    "action": "Select assessors, define assessment scope and procedures, and assess control effectiveness.",
+    "actor": "Agency and control assessors",
+    "when": "Before operation and periodically under applicable monitoring strategy.",
+    "scope": "Assess selected controls; applicability and assessment frequency follow agency policy and A-130.",
+    "steps": [
+      {
+        "doc": "sp80053ar5",
+        "title": "NIST SP 800-53A Rev. 5: Assessing Security and Privacy Controls in Information Systems and Organizations",
+        "issuer": "NIST",
+        "kind": "Guidance",
+        "date": "2022-01",
+        "locator": "Abstract; release 5.2.0 note",
+        "url": "https://csrc.nist.gov/pubs/sp/800/53/a/r5/final",
+        "quote": "The assessment procedures, executed at various phases of the system development life cycle, are consistent with the security and privacy controls in NIST Special Publication 800-53, Revision 5.",
+        "relation": "Provides assessment procedures; NIST identifies release 5.2.0 updates."
+      },
+      {
+        "doc": "sp80053r5",
+        "title": "NIST SP 800-53 Rev. 5: Security and Privacy Controls for Information Systems and Organizations",
+        "issuer": "NIST",
+        "kind": "Guidance",
+        "date": "2020-09",
+        "locator": "CA-2, PDF p. 111",
+        "url": "https://nvlpubs.nist.gov/nistpubs/SpecialPublications/NIST.SP.800-53r5.pdf#page=111",
+        "quote": "Develop a control assessment plan that describes the scope of the assessment",
+        "relation": "CA-2 describes assessment planning when the control is selected."
+      }
+    ]
+  },
+  {
+    "id": "rmf-monitoring",
+    "title": "Monitor selected controls",
+    "action": "Implement system-level monitoring aligned to the agency strategy and respond to results.",
+    "actor": "Agency and system owners",
+    "when": "Ongoing at organization-defined frequencies.",
+    "scope": "The selected control and A-130 apply subject to system scope and agency monitoring strategy.",
+    "steps": [
+      {
+        "doc": "sp80053r5",
+        "title": "NIST SP 800-53 Rev. 5: Security and Privacy Controls for Information Systems and Organizations",
+        "issuer": "NIST",
+        "kind": "Guidance",
+        "date": "2020-09",
+        "locator": "CA-7, PDF p. 117",
+        "url": "https://nvlpubs.nist.gov/nistpubs/SpecialPublications/NIST.SP.800-53r5.pdf#page=117",
+        "quote": "Develop a system-level continuous monitoring strategy and implement continuous monitoring in accordance with the organization-level continuous monitoring strategy",
+        "relation": "CA-7 is an example catalog control; it specifies further monitoring elements."
+      }
+    ]
+  }
+]

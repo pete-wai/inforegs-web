@@ -1,0 +1,170 @@
+[
+  {
+    "id": "pra-collection",
+    "title": "Clear public information collections",
+    "action": "Conduct required review and public notice, obtain OMB approval or inferred approval and display the assigned control number.",
+    "actor": "Agency",
+    "when": "Before adopting or revising a covered collection.",
+    "scope": "Paperwork Reduction Act collections as defined in 44 U.S.C. § 3502; exceptions and special procedures apply.",
+    "steps": [
+      {
+        "doc": "44usc3507",
+        "title": "44 U.S.C. § 3507: Public information collection activities",
+        "issuer": "Congress",
+        "kind": "Law",
+        "date": "1995-05-22",
+        "locator": "§ 3507(a)(3)",
+        "url": "https://uscode.house.gov/us/usc/t44/s3507/",
+        "quote": "the agency has obtained from the Director a control number to be displayed upon the collection of information.",
+        "relation": "A control number is one of several statutory prerequisites."
+      }
+    ]
+  },
+  {
+    "id": "irm-planning",
+    "title": "Plan information resources management",
+    "action": "Integrate information resources management operations and decisions with agency planning and budgeting.",
+    "actor": "Agency",
+    "when": "On an ongoing basis.",
+    "scope": "Agency information resources management under 44 U.S.C. chapter 35.",
+    "steps": [
+      {
+        "doc": "44usc3506",
+        "title": "44 U.S.C. § 3506: Federal agency responsibilities",
+        "issuer": "Congress",
+        "kind": "Law",
+        "date": "1995-05-22",
+        "locator": "§ 3506(b)(3)(A)",
+        "url": "https://uscode.house.gov/us/usc/t44/s3506/",
+        "quote": "ensure that information resources management operations and decisions are integrated with organizational planning, budget, financial management, human resources management, and program decisions",
+        "relation": "Specifies an ongoing agency management process."
+      }
+    ]
+  },
+  {
+    "id": "open-data",
+    "title": "Publish public data assets",
+    "action": "Make public data assets available as open Government data assets under an open license, in accordance with OMB guidance.",
+    "actor": "Agency",
+    "when": "When managing and disseminating covered public data assets.",
+    "scope": "Public data assets, as defined by statute; this does not make protected or nonpublic data public.",
+    "steps": [
+      {
+        "doc": "44usc3506",
+        "title": "44 U.S.C. § 3506: Federal agency responsibilities",
+        "issuer": "Congress",
+        "kind": "Law",
+        "date": "1995-05-22",
+        "locator": "§ 3506(b)(6)(B)",
+        "url": "https://uscode.house.gov/us/usc/t44/s3506/",
+        "quote": "make each public data asset of the agency available",
+        "relation": "The following statutory clauses require open Government data and open license treatment, in accordance with Director guidance."
+      }
+    ]
+  },
+  {
+    "id": "data-catalog",
+    "title": "Submit public data to federal catalogue",
+    "action": "Submit public data assets or online links for inclusion in the Federal data catalogue.",
+    "actor": "Agency head",
+    "when": "In accordance with applicable Director guidance.",
+    "scope": "Public data assets; inventory provisions cover additional data assets and are subject to access restrictions.",
+    "steps": [
+      {
+        "doc": "44usc3511",
+        "title": "44 U.S.C. § 3511: Data inventory and Federal data catalogue",
+        "issuer": "Congress",
+        "kind": "Law",
+        "date": "2019-01-14",
+        "locator": "§ 3511(b)",
+        "url": "https://uscode.house.gov/us/usc/t44/s3511/",
+        "quote": "The head of each agency shall submit public data assets, or links to public data assets available online, as open Government data assets",
+        "relation": "The statute continues with catalogue inclusion and applicable guidance."
+      }
+    ]
+  },
+  {
+    "id": "foia-reading-room",
+    "title": "Provide electronic access to FOIA records",
+    "action": "Make specified categories of records available for public inspection electronically and maintain the required indexes.",
+    "actor": "Agency",
+    "when": "For records within the categories of 5 U.S.C. § 552(a)(2).",
+    "scope": "FOIA reading-room records; exemptions, redaction and other statutory limits apply.",
+    "steps": [
+      {
+        "doc": "5usc552",
+        "title": "5 U.S.C. § 552: Public information",
+        "issuer": "Congress",
+        "kind": "Law",
+        "date": "2016-06-30",
+        "locator": "§ 552(a)(2)",
+        "url": "https://uscode.house.gov/us/usc/t5/s552/",
+        "quote": "Each agency, in accordance with published rules, shall make available for public inspection in an electronic format",
+        "relation": "The enumerated categories immediately following this clause define the disclosure scope."
+      }
+    ]
+  },
+  {
+    "id": "it-investment",
+    "title": "Manage IT investment risk",
+    "action": "Implement a process to maximize value and assess and manage IT acquisition risks.",
+    "actor": "Executive agency head",
+    "when": "Throughout IT investment selection and management.",
+    "scope": "Executive agency IT acquisitions; related statutory criteria and CIO authorities apply.",
+    "steps": [
+      {
+        "doc": "40usc11312",
+        "title": "40 U.S.C. § 11312: Capital planning and investment control",
+        "issuer": "Congress",
+        "kind": "Law",
+        "date": "2002-08-21",
+        "locator": "§ 11312(a)",
+        "url": "https://uscode.house.gov/us/usc/t40/s11312/",
+        "quote": "the head of each executive agency shall design and implement in the executive agency a process for maximizing the value, and assessing and managing the risks, of the information technology acquisitions of the executive agency.",
+        "relation": "Requires an agency capital planning and investment control process."
+      }
+    ]
+  },
+  {
+    "id": "idea-sites",
+    "title": "Modernize public websites",
+    "action": "Ensure new or redesigned public websites and digital services meet the Act’s listed requirements to the greatest extent practicable.",
+    "actor": "Executive agency",
+    "when": "When creating or redesigning an in-scope public website or digital service.",
+    "scope": "Public-facing websites, forms, applications and digital services within 21st Century IDEA § 3(a); practicability and specified criteria apply.",
+    "steps": [
+      {
+        "doc": "idea",
+        "title": "21st Century Integrated Digital Experience Act",
+        "issuer": "Congress",
+        "kind": "Law",
+        "date": "2018-12-20",
+        "locator": "§ 3(a)(1), 44 U.S.C. § 3501 note",
+        "url": "https://uscode.house.gov/us/usc/t44/s3501/",
+        "quote": "is accessible to individuals with disabilities in accordance with section 508 of the Rehabilitation Act of 1973",
+        "relation": "One listed requirement for covered new or redesigned services; other criteria appear in § 3(a)."
+      }
+    ]
+  },
+  {
+    "id": "egov-pia",
+    "title": "Conduct privacy impact assessments",
+    "action": "Conduct and review a privacy impact assessment and make it public if practicable, subject to statutory protections.",
+    "actor": "Agency and CIO or equivalent",
+    "when": "Before covered IT development or procurement or a qualifying new information collection.",
+    "scope": "E-Government Act § 208 triggers include identifiable information; the ten-person test applies to the collection trigger.",
+    "steps": [
+      {
+        "doc": "egov208",
+        "title": "E-Government Act of 2002",
+        "issuer": "Congress",
+        "kind": "Law",
+        "date": "2002-12-17",
+        "locator": "§ 208(b)(1)(B)(i)",
+        "url": "https://www.govinfo.gov/content/pkg/PLAW-107publ347/html/PLAW-107publ347.htm",
+        "quote": "conduct a privacy impact assessment",
+        "relation": "An operative agency activity required when the triggers in § 208(b)(1)(A) are met."
+      }
+    ]
+  }
+]

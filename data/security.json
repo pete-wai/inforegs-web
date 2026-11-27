@@ -1,0 +1,524 @@
+[
+  {
+    "id": "inventory",
+    "title": "Maintain a system inventory",
+    "action": "Inventory agency-controlled information systems, identify interfaces, and make the inventory available to the Comptroller General.",
+    "actor": "Agency head",
+    "when": "Maintain and update at least annually.",
+    "scope": "Systems operated by or under agency control, including national security systems.",
+    "steps": [
+      {
+        "doc": "44usc3505",
+        "title": "44 U.S.C. § 3505: Assignment of tasks and deadlines",
+        "issuer": "Congress",
+        "kind": "Law",
+        "date": "2002",
+        "locator": "Second subsection (c)(1)",
+        "url": "https://uscode.house.gov/us/usc/t44/s3505/",
+        "quote": "The head of each agency shall develop and maintain an inventory of the information systems (including national security systems) operated by or under the control of such agency",
+        "relation": "Establishes the inventory duty."
+      },
+      {
+        "doc": "44usc3505",
+        "title": "44 U.S.C. § 3505: Assignment of tasks and deadlines",
+        "issuer": "Congress",
+        "kind": "Law",
+        "date": "2002",
+        "locator": "Second subsection (c)(2)",
+        "url": "https://uscode.house.gov/us/usc/t44/s3505/",
+        "quote": "The identification of information systems in an inventory under this subsection shall include an identification of the interfaces between each such system and all other systems or networks, including those not operated by or under the control of the agency",
+        "relation": "Requires identification of system interfaces."
+      },
+      {
+        "doc": "44usc3505",
+        "title": "44 U.S.C. § 3505: Assignment of tasks and deadlines",
+        "issuer": "Congress",
+        "kind": "Law",
+        "date": "2002",
+        "locator": "Second subsection (c)(3)(A)",
+        "url": "https://uscode.house.gov/us/usc/t44/s3505/",
+        "quote": "updated at least annually",
+        "relation": "The following clauses require at least annual updates and availability to the Comptroller General."
+      }
+    ]
+  },
+  {
+    "id": "risk",
+    "title": "Assess security risk",
+    "action": "Assess the potential harm to systems and information that support agency operations.",
+    "actor": "Agency",
+    "when": "Periodically.",
+    "scope": "Systems supporting agency operations and assets, including those provided or managed on the agency’s behalf.",
+    "steps": [
+      {
+        "doc": "44usc3554",
+        "title": "44 U.S.C. § 3554: Federal agency responsibilities",
+        "issuer": "Congress",
+        "kind": "Law",
+        "date": "2014",
+        "locator": "§ 3554(b)(1)",
+        "url": "https://uscode.house.gov/us/usc/119-142/t44/s3554/",
+        "quote": "periodic assessments of the risk and magnitude of the harm that could result from the unauthorized access, use, disclosure, disruption, modification, or destruction of information and information systems that support the operations and assets of the agency",
+        "relation": "Includes risk assessment in the agency-wide security program."
+      },
+      {
+        "doc": "44usc3554",
+        "title": "44 U.S.C. § 3554: Federal agency responsibilities",
+        "issuer": "Congress",
+        "kind": "Law",
+        "date": "2014",
+        "locator": "§ 3554(a)(1)(A)(ii)",
+        "url": "https://uscode.house.gov/us/usc/119-142/t44/s3554/",
+        "quote": "information systems used or operated by an agency or by a contractor of an agency or other organization on behalf of an agency",
+        "relation": "Includes systems operated on the agency’s behalf in the agency head’s protection responsibility."
+      }
+    ]
+  },
+  {
+    "id": "categorize",
+    "title": "Categorize information and systems",
+    "action": "Determine the potential impact for confidentiality, integrity, and availability.",
+    "actor": "Federal agency",
+    "when": "During security categorization, before selecting a control baseline.",
+    "scope": "Covered federal information and systems; FIPS 199 excludes national security systems and classified information.",
+    "steps": [
+      {
+        "doc": "fips199",
+        "title": "FIPS 199: Standards for Security Categorization of Federal Information and Information Systems",
+        "issuer": "NIST",
+        "kind": "Standard",
+        "date": "2004-02",
+        "locator": "§ 3, Information Systems",
+        "url": "https://nvlpubs.nist.gov/nistpubs/FIPS/NIST.FIPS.199.pdf",
+        "quote": "the potential impact values assigned to the respective security objectives (confidentiality, integrity, availability) shall be the highest values (i.e., high water mark) from among those security categories that have been determined for each type of information resident on the information system.",
+        "relation": "Specifies how information-type categories inform each system objective."
+      }
+    ]
+  },
+  {
+    "id": "controls",
+    "title": "Select and document controls",
+    "action": "Meet the 17 FIPS 200 security areas, select and tailor the baseline for system impact, and document the resulting controls.",
+    "actor": "Agency and designated organizational officials",
+    "when": "During control selection and as the control set changes.",
+    "scope": "Covered federal information systems; FIPS 200 excludes national security systems and classified information.",
+    "steps": [
+      {
+        "doc": "40usc11331",
+        "title": "40 U.S.C. § 11331 · Responsibilities for Federal information systems standards",
+        "issuer": "Congress",
+        "kind": "Law",
+        "date": "2002",
+        "locator": "§ 11331(b)(2)(B), read with (a)(1) and (b)(2)(A)",
+        "url": "https://uscode.house.gov/us/usc/t40/s11331/",
+        "quote": "Information security standards described in subparagraph (A) shall be compulsory and binding.",
+        "relation": "Congress directs Commerce to prescribe standards developed by NIST. This section was enacted in 2002 and amended in 2022. Subsection (a)(2) addresses national security systems separately."
+      },
+      {
+        "doc": "fips200",
+        "title": "FIPS 200: Minimum Security Requirements for Federal Information and Information Systems",
+        "issuer": "NIST",
+        "kind": "Standard",
+        "date": "2006-03",
+        "locator": "§ 4",
+        "url": "https://nvlpubs.nist.gov/nistpubs/FIPS/NIST.FIPS.200.pdf",
+        "quote": "The resulting set of security controls must be documented in the security plan for the information system.",
+        "relation": "Requires documentation of the tailored set."
+      },
+      {
+        "doc": "fips200",
+        "title": "FIPS 200: Minimum Security Requirements for Federal Information and Information Systems",
+        "issuer": "NIST",
+        "kind": "Standard",
+        "date": "2006-03",
+        "locator": "§ 4",
+        "url": "https://nvlpubs.nist.gov/nistpubs/FIPS/NIST.FIPS.200.pdf",
+        "quote": "Organizations must employ all security controls in the respective security control baselines unless specific exceptions are allowed based on the tailoring guidance provided in NIST Special Publication 800-53.",
+        "relation": "Defines baseline use and tailoring."
+      },
+      {
+        "doc": "sp80053b",
+        "title": "NIST SP 800-53B: Control Baselines for Information Systems and Organizations",
+        "issuer": "NIST",
+        "kind": "Guidance",
+        "date": "2020-09",
+        "locator": "Abstract; release note, August 27, 2025",
+        "url": "https://csrc.nist.gov/pubs/sp/800/53/b/upd1/final",
+        "quote": "There are three security control baselines (one for each system impact level—low-impact, moderate-impact, and high-impact), as well as a privacy baseline that is applied to systems irrespective of impact level.",
+        "relation": "Provides baselines and tailoring guidance; NIST says its 2025 release made no baseline changes."
+      },
+      {
+        "doc": "a130",
+        "title": "OMB Circular A-130, Managing Information as a Strategic Resource",
+        "issuer": "OMB",
+        "kind": "Policy",
+        "date": "2016-07",
+        "locator": "Appendix I § 5(d)",
+        "url": "https://www.archives.gov/files/records-mgmt/pdf/a130revised.pdf",
+        "quote": "Agencies must include a justification, in their information system security plans or overlays, for any tailoring actions that result in changes to the initial security control baselines.",
+        "relation": "Requires justification of changes to the starting baseline."
+      }
+    ]
+  },
+  {
+    "id": "authorize",
+    "title": "Authorize operation",
+    "action": "Obtain initial authorization based on an explicit acceptance of risk.",
+    "actor": "Designated senior federal authorizing official",
+    "when": "Before operational status.",
+    "scope": "Executive-branch agency systems and agency-designated common controls; A-130 application to national security systems is discretionary.",
+    "steps": [
+      {
+        "doc": "a130",
+        "title": "OMB Circular A-130, Managing Information as a Strategic Resource",
+        "issuer": "OMB",
+        "kind": "Policy",
+        "date": "2016-07",
+        "locator": "Appendix I § 4(d)(2)",
+        "url": "https://www.archives.gov/files/records-mgmt/pdf/a130revised.pdf",
+        "quote": "Complete an initial authorization to operate for each information system and all agency-designated common controls based on a determination of, and explicit acceptance of, the risk to agency operations and assets, individuals, other organizations, and the Nation, and prior to operational status;",
+        "relation": "States the initial authorization requirement."
+      }
+    ]
+  },
+  {
+    "id": "monitor",
+    "title": "Monitor and assess controls",
+    "action": "Monitor selected controls and assess their effectiveness at agency-defined frequencies.",
+    "actor": "Agency",
+    "when": "Continuously at frequencies set by the agency’s strategies; initial assessment before operation.",
+    "scope": "Executive-branch systems and selected controls; national security system applicability is discretionary under A-130.",
+    "steps": [
+      {
+        "doc": "a130",
+        "title": "OMB Circular A-130, Managing Information as a Strategic Resource",
+        "issuer": "OMB",
+        "kind": "Policy",
+        "date": "2016-07",
+        "locator": "Appendix I § 5(e)",
+        "url": "https://www.archives.gov/files/records-mgmt/pdf/a130revised.pdf",
+        "quote": "agencies must continuously monitor all implemented security and privacy controls (i.e., system-specific, hybrid, and common controls) with a frequency determined by the agency in accordance with the ISCM and PCM strategies.",
+        "relation": "Explains monitoring frequency and control coverage."
+      },
+      {
+        "doc": "44usc3554",
+        "title": "44 U.S.C. § 3554: Federal agency responsibilities",
+        "issuer": "Congress",
+        "kind": "Law",
+        "date": "2014",
+        "locator": "§ 3554(b)(5)",
+        "url": "https://uscode.house.gov/us/usc/119-142/t44/s3554/",
+        "quote": "periodic testing and evaluation of the effectiveness of information security policies, procedures, and practices, to be performed with a frequency depending on risk, but no less than annually",
+        "relation": "Establishes risk-based program testing at least annually; it does not say every control is assessed annually."
+      },
+      {
+        "doc": "a130",
+        "title": "OMB Circular A-130, Managing Information as a Strategic Resource",
+        "issuer": "OMB",
+        "kind": "Policy",
+        "date": "2016-07",
+        "locator": "Appendix I § 4(c)(14)",
+        "url": "https://www.archives.gov/files/records-mgmt/pdf/a130revised.pdf",
+        "quote": "Conduct and document security and privacy control assessments prior to the operation of an information system, and periodically thereafter, consistent with the frequency defined in the agency information security continuous monitoring (ISCM) and privacy continuous monitoring (PCM) strategies and the agency risk tolerance;",
+        "relation": "Requires initial and periodic documented assessments."
+      },
+      {
+        "doc": "44usc3554",
+        "title": "44 U.S.C. § 3554: Federal agency responsibilities",
+        "issuer": "Congress",
+        "kind": "Law",
+        "date": "2014",
+        "locator": "§ 3554(b)(5)(A)",
+        "url": "https://uscode.house.gov/us/usc/119-142/t44/s3554/",
+        "quote": "shall include testing of management, operational, and technical controls of every information system identified in the inventory required under section 3505(c)",
+        "relation": "Includes controls of every inventoried system in program testing."
+      }
+    ]
+  },
+  {
+    "id": "audit",
+    "title": "Obtain an independent evaluation",
+    "action": "Have the agency security program and practices independently evaluated for effectiveness.",
+    "actor": "Agency and inspector general or independent external auditor as applicable",
+    "when": "Each year.",
+    "scope": "Agency information security program and practices.",
+    "steps": [
+      {
+        "doc": "44usc3555",
+        "title": "44 U.S.C. § 3555: Annual independent evaluation",
+        "issuer": "Congress",
+        "kind": "Law",
+        "date": "2014",
+        "locator": "§ 3555(a)(1)",
+        "url": "https://uscode.house.gov/us/usc/t44/s3555/",
+        "quote": "Each year each agency shall have performed an independent evaluation of the information security program and practices of that agency to determine the effectiveness of such program and practices.",
+        "relation": "Requires a yearly independent evaluation."
+      }
+    ]
+  },
+  {
+    "id": "incident",
+    "title": "Detect and respond to incidents",
+    "action": "Maintain incident detection, reporting, and response procedures, including federal incident center notification.",
+    "actor": "Agency",
+    "when": "Maintain procedures; apply them when incidents occur.",
+    "scope": "Agency-wide information security program and systems supporting agency operations and assets.",
+    "steps": [
+      {
+        "doc": "44usc3554",
+        "title": "44 U.S.C. § 3554: Federal agency responsibilities",
+        "issuer": "Congress",
+        "kind": "Law",
+        "date": "2014",
+        "locator": "§ 3554(b)(7)",
+        "url": "https://uscode.house.gov/us/usc/119-142/t44/s3554/",
+        "quote": "procedures for detecting, reporting, and responding to security incidents",
+        "relation": "Requires incident procedures as part of the agency program."
+      },
+      {
+        "doc": "44usc3554",
+        "title": "44 U.S.C. § 3554: Federal agency responsibilities",
+        "issuer": "Congress",
+        "kind": "Law",
+        "date": "2014",
+        "locator": "§ 3554(b)(7)(C)(ii)",
+        "url": "https://uscode.house.gov/us/usc/119-142/t44/s3554/",
+        "quote": "notifying and consulting with the Federal information security incident center established in section 3556",
+        "relation": "Identifies a required notification and consultation."
+      },
+      {
+        "doc": "44usc3554",
+        "title": "44 U.S.C. § 3554: Federal agency responsibilities",
+        "issuer": "Congress",
+        "kind": "Law",
+        "date": "2014",
+        "locator": "§ 3554(b)(7)(C)(iii)(III)(aa)",
+        "url": "https://uscode.house.gov/us/usc/119-142/t44/s3554/",
+        "quote": "not later than 7 days after the date on which there is a reasonable basis to conclude that the major incident has occurred",
+        "relation": "Sets the congressional notification clock for a major incident."
+      }
+    ]
+  },
+  {
+    "id": "lifecycle",
+    "title": "Address security across the life cycle",
+    "action": "Build information security into each agency system’s life cycle.",
+    "actor": "Agency",
+    "when": "Throughout the system life cycle.",
+    "scope": "Agency information systems, including systems supporting agency operations and assets provided or managed by another agency, contractor, or other source.",
+    "steps": [
+      {
+        "doc": "44usc3554",
+        "title": "44 U.S.C. § 3554: Federal agency responsibilities",
+        "issuer": "Congress",
+        "kind": "Law",
+        "date": "2014",
+        "locator": "§ 3554(b)(2)(C)",
+        "url": "https://uscode.house.gov/us/usc/119-142/t44/s3554/",
+        "quote": "ensure that information security is addressed throughout the life cycle of each agency information system",
+        "relation": "Makes life-cycle security part of agency policies and procedures."
+      }
+    ]
+  },
+  {
+    "id": "configuration",
+    "title": "Enforce minimum configuration",
+    "action": "Enforce agency-determined minimum acceptable system configurations.",
+    "actor": "Agency",
+    "when": "When establishing and operating the system.",
+    "scope": "Agency information systems, including systems supporting agency operations and assets provided or managed by another agency, contractor, or other source.",
+    "steps": [
+      {
+        "doc": "44usc3554",
+        "title": "44 U.S.C. § 3554: Federal agency responsibilities",
+        "issuer": "Congress",
+        "kind": "Law",
+        "date": "2014",
+        "locator": "§ 3554(b)(2)(D)(iii)",
+        "url": "https://uscode.house.gov/us/usc/119-142/t44/s3554/",
+        "quote": "minimally acceptable system configuration requirements, as determined by the agency",
+        "relation": "Identifies a configuration requirement to be enforced by agency policies and procedures."
+      }
+    ]
+  },
+  {
+    "id": "security-plan",
+    "title": "Maintain security plans",
+    "action": "Document selected controls and their implementation in system security plans.",
+    "actor": "Agency",
+    "when": "During control selection, implementation, and subsequent changes.",
+    "scope": "Executive-branch agency systems; A-130 application to national security systems is discretionary.",
+    "steps": [
+      {
+        "doc": "44usc3554",
+        "title": "44 U.S.C. § 3554: Federal agency responsibilities",
+        "issuer": "Congress",
+        "kind": "Law",
+        "date": "2014",
+        "locator": "§ 3554(b)(3)",
+        "url": "https://uscode.house.gov/us/usc/119-142/t44/s3554/",
+        "quote": "subordinate plans for providing adequate information security for networks, facilities, and systems or groups of information systems, as appropriate",
+        "relation": "Requires subordinate security plans as part of the agency program."
+      },
+      {
+        "doc": "a130",
+        "title": "OMB Circular A-130, Managing Information as a Strategic Resource",
+        "issuer": "OMB",
+        "kind": "Policy",
+        "date": "2016-07",
+        "locator": "Appendix I § 4(c)(8)",
+        "url": "https://www.archives.gov/files/records-mgmt/pdf/a130revised.pdf",
+        "quote": "Develop and maintain security plans for information systems to document which security controls have been selected and how those controls have been implemented;",
+        "relation": "Specifies security plan content."
+      }
+    ]
+  },
+  {
+    "id": "privacy-plan",
+    "title": "Maintain privacy plans",
+    "action": "Document selected privacy controls, implementation, and assessment methods and metrics.",
+    "actor": "Agency",
+    "when": "When planning and maintaining applicable privacy controls.",
+    "scope": "Executive-branch agency systems; A-130 application to national security systems is discretionary.",
+    "steps": [
+      {
+        "doc": "a130",
+        "title": "OMB Circular A-130, Managing Information as a Strategic Resource",
+        "issuer": "OMB",
+        "kind": "Policy",
+        "date": "2016-07",
+        "locator": "Appendix I § 4(c)(9)",
+        "url": "https://www.archives.gov/files/records-mgmt/pdf/a130revised.pdf",
+        "quote": "Develop and maintain a privacy plan that details the privacy controls selected for an information system that are in place or planned for meeting applicable privacy requirements and managing privacy risks, details how the controls have been implemented, and describes the methodologies and metrics that will be used to assess the controls;",
+        "relation": "Specifies privacy plan content."
+      }
+    ]
+  },
+  {
+    "id": "training",
+    "title": "Train system users",
+    "action": "Inform personnel about risks and their security responsibilities.",
+    "actor": "Agency",
+    "when": "Within the agency security awareness program.",
+    "scope": "Agency information systems, including systems supporting agency operations and assets provided or managed by another agency, contractor, or other source.",
+    "steps": [
+      {
+        "doc": "44usc3554",
+        "title": "44 U.S.C. § 3554: Federal agency responsibilities",
+        "issuer": "Congress",
+        "kind": "Law",
+        "date": "2014",
+        "locator": "§ 3554(b)(4)",
+        "url": "https://uscode.house.gov/us/usc/119-142/t44/s3554/",
+        "quote": "security awareness training to inform personnel, including contractors and other users of information systems that support the operations and assets of the agency",
+        "relation": "Includes contractors and other users in the awareness program."
+      }
+    ]
+  },
+  {
+    "id": "remediation",
+    "title": "Correct security deficiencies",
+    "action": "Plan, implement, evaluate, and document corrective action; track applicable weaknesses in plans of action and milestones.",
+    "actor": "Agency",
+    "when": "As deficiencies are identified and remediated.",
+    "scope": "Agency information systems, including systems supporting agency operations and assets provided or managed by another agency, contractor, or other source.",
+    "steps": [
+      {
+        "doc": "44usc3554",
+        "title": "44 U.S.C. § 3554: Federal agency responsibilities",
+        "issuer": "Congress",
+        "kind": "Law",
+        "date": "2014",
+        "locator": "§ 3554(b)(6)",
+        "url": "https://uscode.house.gov/us/usc/119-142/t44/s3554/",
+        "quote": "a process for planning, implementing, evaluating, and documenting remedial action to address any deficiencies in the information security policies, procedures, and practices of the agency",
+        "relation": "Requires a corrective-action process."
+      },
+      {
+        "doc": "a130",
+        "title": "OMB Circular A-130, Managing Information as a Strategic Resource",
+        "issuer": "OMB",
+        "kind": "Policy",
+        "date": "2016-07",
+        "locator": "Appendix I § 4(c)(15)",
+        "url": "https://www.archives.gov/files/records-mgmt/pdf/a130revised.pdf",
+        "quote": "Use agency plans of action and milestones (POA&Ms), and make available or provide access to OMB, DHS, inspectors general, and the U.S. Government Accountability Office, upon request, to record and manage the mitigation and remediation of identified weaknesses and deficiencies, not associated with accepted risks, in agency information systems;",
+        "relation": "Specifies tracking and access for weaknesses outside accepted risks."
+      }
+    ]
+  },
+  {
+    "id": "continuity",
+    "title": "Plan for continuity",
+    "action": "Maintain plans and procedures for continuity of system operations.",
+    "actor": "Agency",
+    "when": "As part of the agency security program.",
+    "scope": "Agency information systems, including systems supporting agency operations and assets provided or managed by another agency, contractor, or other source.",
+    "steps": [
+      {
+        "doc": "44usc3554",
+        "title": "44 U.S.C. § 3554: Federal agency responsibilities",
+        "issuer": "Congress",
+        "kind": "Law",
+        "date": "2014",
+        "locator": "§ 3554(b)(8)",
+        "url": "https://uscode.house.gov/us/usc/119-142/t44/s3554/",
+        "quote": "plans and procedures to ensure continuity of operations for information systems that support the operations and assets of the agency",
+        "relation": "Requires continuity planning."
+      }
+    ]
+  },
+  {
+    "id": "connections",
+    "title": "Approve system connections",
+    "action": "Obtain risk-based approval for connections across the authorization boundary.",
+    "actor": "Authorizing official",
+    "when": "When establishing connections to other systems.",
+    "scope": "Executive-branch agency systems; A-130 application to national security systems is discretionary.",
+    "steps": [
+      {
+        "doc": "a130",
+        "title": "OMB Circular A-130, Managing Information as a Strategic Resource",
+        "issuer": "OMB",
+        "kind": "Policy",
+        "date": "2016-07",
+        "locator": "Appendix I § 4(c)(16)",
+        "url": "https://www.archives.gov/files/records-mgmt/pdf/a130revised.pdf",
+        "quote": "Obtain approval from the authorizing official for connections from the information system, as defined by its authorization boundary, to other information systems based on the risk to the agency’s operations and assets, individuals, other organizations, and the Nation.",
+        "relation": "Requires approval based on risk."
+      }
+    ]
+  },
+  {
+    "id": "reauthorization",
+    "title": "Reauthorize when needed",
+    "action": "Reauthorize systems and common controls in accordance with agency risk tolerance.",
+    "actor": "Agency and authorizing official",
+    "when": "When time or events warrant; ongoing authorization requires eligibility and formal approval.",
+    "scope": "Executive-branch agency systems; A-130 application to national security systems is discretionary.",
+    "steps": [
+      {
+        "doc": "a130",
+        "title": "OMB Circular A-130, Managing Information as a Strategic Resource",
+        "issuer": "OMB",
+        "kind": "Policy",
+        "date": "2016-07",
+        "locator": "Appendix I § 4(d)(4)",
+        "url": "https://www.archives.gov/files/records-mgmt/pdf/a130revised.pdf",
+        "quote": "Reauthorize information systems and common controls as needed, on a time- or event-driven basis in accordance with agency risk tolerance;",
+        "relation": "States reauthorization triggers."
+      },
+      {
+        "doc": "a130",
+        "title": "OMB Circular A-130, Managing Information as a Strategic Resource",
+        "issuer": "OMB",
+        "kind": "Policy",
+        "date": "2016-07",
+        "locator": "Appendix I § 4(d)(3)",
+        "url": "https://www.archives.gov/files/records-mgmt/pdf/a130revised.pdf",
+        "quote": "Transition information systems and common controls to an ongoing authorization process when eligible for such a process and with the formal approval of the respective authorizing officials;",
+        "relation": "Sets conditions for transition to ongoing authorization."
+      }
+    ]
+  }
+]
