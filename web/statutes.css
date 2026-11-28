@@ -1,0 +1,103 @@
+/* Homepage statutory index */
+.statutes {
+  min-height: 100svh;
+  display: flex;
+  align-items: center;
+  padding-block: clamp(48px, 6vh, 72px);
+}
+.statutes-heading {
+  display: grid;
+  gap: 10px;
+  margin-bottom: 24px;
+}
+.statutes-heading h2 { margin: 0; }
+.statutes-heading > p {
+  margin: 0 0 3px;
+  color: #46584a;
+  max-width: 70ch;
+  line-height: 1.5;
+}
+.statutes-list {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  border-top: 1px solid #b8c5b5;
+  column-gap: 24px;
+}
+.statutes-list li { min-width: 0; border-bottom: 1px solid #c9d1c2; }
+.statutes-list a {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  min-height: 72px;
+  padding: 9px 0;
+  color: inherit;
+  text-decoration: none;
+  line-height: 1.25;
+}
+.statutes-list a:hover { color: #2c6b39; }
+.statutes-list a span { font-size: 15px; font-weight: 600; }
+.statutes-list a small { margin-top: 4px; color: #5c6d5f; font-size: 12px; }
+.statutes-footer {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 24px;
+  margin-top: 26px;
+  color: #526455;
+  font-size: 14px;
+}
+.statutes-footer p { margin: 0; }
+.statutes-footer a { white-space: nowrap; }
+@media (max-width: 900px) {
+
+  .statutes-list { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+
+}
+@media (max-width: 600px) {
+  .statutes-heading { grid-template-columns: 1fr; gap: 16px; }
+  .statutes-list { grid-template-columns: 1fr; }
+  .statutes { --h: 2; min-height: 200svh; padding-block: 32px; }
+  .statutes-list a { min-height: 60px; }
+  .statutes-footer { align-items: flex-start; flex-direction: column; }
+}
+.illustrated {
+  background: linear-gradient(90deg, #132619 18%, #132619ee 38%, #13261999 53%, transparent 75%), url("authority.webp") right center / auto 100% no-repeat, #132619;
+}
+.illustrated .hero-copy { max-width: min(55%, 660px); margin: 0; text-align: left; }
+.illustrated h1 { font-size: clamp(52px, 6.5vw, 98px); }
+.illustrated .hero-copy p { margin-inline: 0; max-width: 38ch; }
+.explorer { display: grid; align-items: center; min-height: 100svh; padding-block: 56px; background: #1a3022; color: #f4f6ef; }
+.explorer h2 { margin: 0; }
+.explorer .wrap > p { max-width: 62ch; color: #d2decd; line-height: 1.5; }
+.explorer :is(a, select):focus-visible { outline-color: #ddffc2; }
+.statutes-inner { width: min(1200px, calc(100% - 64px)); }
+@media(max-width: 800px) {
+  .statutes-inner { width: calc(100% - 40px); }
+}
+@media(max-width: 600px) {
+  .illustrated { background: linear-gradient(0deg, #132619 38%, #132619c2 56%, #13261922 76%, #132619db 100%), url("authority-mobile.webp") 62% top / auto 59% no-repeat, #132619; align-content: end; padding-bottom: max(40px, 8svh); }
+  .illustrated .hero-copy { max-width: 100%; }
+  .illustrated h1 { font-size: clamp(44px, 12vw, 64px); }
+  .statutes-inner { width: calc(100% - 32px); }
+}
+.explorer { --mo-light: #43684a77; --ink: #b9d6b5; }
+@media (max-width: 900px) {
+  .map-panel .diagram { display: flex; flex-direction: column; align-items: stretch; padding: 20px; }
+  .diagram .connector, .diagram .connector.fork { position: relative; height: 28px; width: 1px; border: 0; border-left: 1px solid #9fb393; margin: 0 auto; }
+  .diagram .connector::after, .diagram .connector.fork::before { display: none; }
+  .diagram .connector span { display: block; top: 50%; left: 8px; transform: translateY(-50%); }
+  .diagram .layer:last-child { display: grid; grid-template-columns: repeat(2,minmax(0,1fr)); gap: 8px; }
+  .diagram .layer:last-child:has(.node:only-of-type) { grid-template-columns: 1fr; }
+  .diagram .layername { display: block; grid-column: 1/-1; margin-bottom: 4px; }
+  .diagram .node > span { display: block; }
+}
+@media (max-width: 600px) {
+  .map-panel .diagram { padding: 14px; }
+  .explorer { padding-block: 32px; }
+}
+.mapfoot .path-button { color: #15311a; margin-block: 8px; padding: 9px 14px; }
+.home-footer .statutes-list { border-top: 0; }
+.home-footer .site-footer__closing { border-top: 0; }

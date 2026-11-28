@@ -12,6 +12,7 @@ const types = {
   ".svg": "image/svg+xml",
   ".woff2": "font/woff2",
   ".jpg": "image/jpeg",
+  ".webp": "image/webp",
 };
 const server = http.createServer(async (req, res) => {
   try {

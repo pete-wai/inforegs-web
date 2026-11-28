@@ -1,24 +1,9 @@
-GATE: OPEN 17 (rounds used up)
+# Homepage design review
 
-The software layout uses the forest-and-lime palette, Geist type, and a centered hero over the live authority map. The dark field separates the diagram from the paper-colored reading pages. The landing page uses a static dot ground and a scrollable issuer-name moment with a pause control. Reading pages keep the passages stationary. All visual content comes from the site's actual data. Sources supply every quoted example and date.
+The November 27 design revision addressed the 17 blocking findings from the first public edition. The standalone consistency check reported zero failures and nine advisory warnings at desktop and phone widths. The layout check returned no findings at 1440, 1024, 820, 768, and 390 pixels. No findings were waived.
 
-The landing-page copy check returned zero failures and one warning for a run of numbers. The figures are dataset counts and statutory dates requested for the index. The performance check returned zero failures and warnings, approximately 106 KiB transferred for the landing page, zero broken requests and zero measured layout shift. Layout checks ran at desktop, both tablet widths, and phone sizes. The [independent UI checks](ui.md) also covered 320 px, passage navigation and touchscreen input.
+The landing page introduces the reviewed collection, then leads into the interactive authority map. Readers can follow a branch to its cited passage or open an activity to read the whole path. The connector lines follow the positions of the linked sources when a reader changes paths or resizes the window. On narrow screens, the sources stack vertically and the relationship labels stay visible.
 
-## Open design findings
+The statutory directory replaces the scrolling issuer strip and expandable entries. All 20 entries show dates and link directly to their source readers. A note explains which edition or amendment the year identifies. Both the directory and the footer links have named navigation landmarks.
 
-No findings were waived. The third gate run reported the following 17 findings.
-
-| Count | Check | Element or behavior |
-|---:|---|---|
-| 1 | Focus visibility | Automated keyboard walk reported the first statute disclosure outside its visible area. |
-| 1 | Hero screen | The checker treats the live map as a docked strip and expects a shorter element. |
-| 2 | Section height | The compact footer and expanding statute index differ from fixed viewport-height sections. |
-| 1 | One section | The end of the index shares a viewport with the footer. |
-| 5 | Container edges | Skip-link position, footer structure and three groups of labels inside the interactive map. |
-| 2 | Row lines | The branching diagram and the dealt issuer-name marquee. |
-| 1 | Hero actions | The phone map has several linked source nodes. |
-| 1 | One-sided bleed | The marquee repeats its issuer names inside a clipped region. |
-| 2 | Footer alignment | Two footer items use their own horizontal positions. |
-| 1 | Screen height | The variable-length statute index exceeds a prescribed screen multiple. |
-
-The gate did not pass. The site keeps source nodes individually operable, allows disclosures to expand with their contents, and provides a short footer. Keyboard testing of the skip link and disclosure controls succeeded in the separate browser review. The visual checks cover selected layouts and representative reading paths.
+The measured homepage transfer was 229 KiB on desktop and 159 KiB on mobile, with zero measured layout shift and no failed requests. The performance check passed without warnings. Keyboard, touchscreen and passage-navigation results are recorded in the [UI review](ui.md).
