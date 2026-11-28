@@ -1,0 +1,64 @@
+/* A ruled source index. Colour identifies document type, not authority. */
+.source-stack {
+  --stack-ink: #eaf1e8;
+  --stack-rule: #48634e;
+  color: var(--stack-ink);
+  border-top: 1px solid #6b846e;
+  border-bottom: 1px solid #6b846e;
+  font-size: 12px;
+}
+.source-stack__group {
+  --stack-accent: #e7ca77;
+  display: grid;
+  grid-template-columns: 104px minmax(0, 1fr);
+  gap: 16px;
+  padding-block: 8px;
+  border-bottom: 1px solid var(--stack-rule);
+}
+.source-stack__group:last-child { border-bottom: 0; }
+.source-stack__group--policy { --stack-accent: #dcb184; }
+.source-stack__group--rule { --stack-accent: #a9d5bb; }
+.source-stack__group--directive { --stack-accent: #e4ae98; }
+.source-stack__group--standard { --stack-accent: #9fc8d4; }
+.source-stack__group--guidance { --stack-accent: #c0b1dc; }
+.source-stack__heading {
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+  gap: 8px;
+  padding-top: 5px;
+  color: var(--stack-accent);
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: .05em;
+  text-transform: uppercase;
+}
+.source-stack__count { font-variant-numeric: tabular-nums; opacity: .85; }
+.source-stack__items { display: flex; flex-wrap: wrap; gap: 4px; margin: 0; padding: 0; list-style: none; }
+.source-stack__items li { min-width: 0; }
+.source-stack__items a {
+  display: inline-flex;
+  align-items: baseline;
+  gap: 5px;
+  max-width: 100%;
+  min-height: 25px;
+  padding: 4px 7px;
+  border: 1px solid color-mix(in srgb, var(--stack-accent) 46%, transparent);
+  border-radius: 2px;
+  color: var(--stack-ink);
+  background: color-mix(in srgb, var(--stack-accent) 7%, transparent);
+  line-height: 1.25;
+  text-decoration: none;
+}
+.source-stack__items a:hover, .source-stack__items a[aria-current="true"] {
+  background: color-mix(in srgb, var(--stack-accent) 25%, #173021);
+  border-color: var(--stack-accent);
+}
+.source-stack__items a:focus-visible { outline: 2px solid #f0f9e6; outline-offset: 2px; }
+.source-stack__items time { color: #c6d5c5; font: inherit; font-size: .9em; font-variant-numeric: tabular-nums; }
+@media (max-width: 700px) {
+  .source-stack__group { grid-template-columns: 1fr; gap: 5px; padding-block: 10px; }
+  .source-stack__heading { justify-content: flex-start; gap: 10px; padding: 0; }
+  .source-stack__items a { min-height: 40px; align-items: center; padding: 7px 9px; }
+}
+@media (prefers-reduced-motion: reduce) { .source-stack__items a { transition: none; } }

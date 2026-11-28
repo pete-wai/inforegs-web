@@ -1,5 +1,8 @@
 import { mkdir, readFile, writeFile } from "node:fs/promises";
 import path from "node:path";
+import { stackOverview, sourceLayers } from "./stack-overview.mjs";
+import { sourceStack } from "./source-stack.mjs";
+import { activityStack } from "./activity-stack.mjs";
 import { createHash } from "node:crypto";
 
 const escape = (value) =>
@@ -73,12 +76,12 @@ function short(s) {
 function page(route, title, desc, body, section = "", footerDirectory = "") {
   const root = "../".repeat(route.split("/").filter(Boolean).length) || "./";
   const nav = [
-    ["#authority-map", "Authority map"],
+    ["#requirements-stack", "Requirements stack"],
     ["activities/", "Activities"],
     ["sources/", "Sources"],
     ["coverage/", "Coverage"],
   ];
-  return `<!doctype html><html lang="en" data-type="software" data-radius="sharp"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="page-type" content="software"><meta name="site-kind" content="software"><meta name="theme-color" content="#0f1f10"><title>${escape(title)} · InfoRegs</title><meta name="description" content="${escape(desc)}"><meta property="og:title" content="${escape(title)} · InfoRegs"><meta property="og:type" content="website"><meta name="twitter:card" content="summary_large_image"><meta property="og:image" content="${base}share.jpg"><meta property="og:url" content="${base + route}"><meta property="og:description" content="${escape(desc)}"><link rel="canonical" href="${base + route}"><link rel="icon" href="${root}icon.svg"><link rel="stylesheet" href="${root}style.css"><link rel="stylesheet" href="${root}kit/motion/motion.css"><link rel="stylesheet" href="${root}chrome.css"><link rel="stylesheet" href="${root}statutes.css"><link rel="stylesheet" href="${root}layout-finish.css"><script>document.documentElement.classList.add("m-enter");setTimeout(()=>document.documentElement.classList.add("m-enter-done"),700)</script><script type="module" src="${root}kit/motion/motion.js"></script><script defer src="${root}app.js"></script></head><body><header class="nav"><a class="skip skip-link" href="#main">Skip to content</a><div class="wrap bar"><a class="brand" href="${root}">${mark}InfoRegs</a><nav aria-label="Main navigation">${nav.map(([r, n]) => `<a href="${root + r}" ${section === r ? 'aria-current="page"' : ""}>${n}</a>`).join("")}</nav></div></header><main id="main" tabindex="-1">${body}</main>${footerDirectory ? `<footer class="closing site-footer home-footer"><div class="wrap home-footer__inner">${footerDirectory}<div class="site-footer__closing"><div class="site-footer__about"><a class="brand" href="${root}">${mark}InfoRegs</a><p>Independent federal policy research</p></div><nav class="site-footer__nav" aria-label="Footer navigation">${nav.map(([r, n]) => `<a href="${root + r}">${n}</a>`).join("")}</nav></div></div></footer>` : `<footer class="site-footer"><div class="wrap site-footer__inner"><div class="site-footer__about"><a class="brand" href="${root}">${mark}InfoRegs</a><p>Independent federal policy research</p></div><nav class="site-footer__nav" aria-label="Footer navigation">${nav.map(([r, n]) => `<a href="${root + r}">${n}</a>`).join("")}</nav></div></footer>`}</body></html>`;
+  return `<!doctype html><html lang="en" data-type="software" data-radius="sharp"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="page-type" content="software"><meta name="site-kind" content="software"><meta name="theme-color" content="#0f1f10"><title>${escape(title)} · InfoRegs</title><meta name="description" content="${escape(desc)}"><meta property="og:title" content="${escape(title)} · InfoRegs"><meta property="og:type" content="website"><meta name="twitter:card" content="summary_large_image"><meta property="og:image" content="${base}share.jpg"><meta property="og:url" content="${base + route}"><meta property="og:description" content="${escape(desc)}"><link rel="canonical" href="${base + route}"><link rel="icon" href="${root}icon.svg"><link rel="stylesheet" href="${root}style.css"><link rel="stylesheet" href="${root}kit/motion/motion.css"><link rel="stylesheet" href="${root}chrome.css"><link rel="stylesheet" href="${root}statutes.css"><link rel="stylesheet" href="${root}layout-finish.css">${route === "" ? '<link rel="stylesheet" href="stack.css"><link rel="stylesheet" href="source-stack.css"><link rel="stylesheet" href="activity-stack.css"><script defer src="stack.js"></script>' : ""}<script>document.documentElement.classList.add("m-enter");setTimeout(()=>document.documentElement.classList.add("m-enter-done"),700)</script><script type="module" src="${root}kit/motion/motion.js"></script><script defer src="${root}app.js"></script></head><body><header class="nav"><a class="skip skip-link" href="#main">Skip to content</a><div class="wrap bar"><a class="brand" href="${root}">${mark}InfoRegs</a><nav aria-label="Main navigation">${nav.map(([r, n]) => `<a href="${root + r}" ${section === r ? 'aria-current="page"' : ""}>${n}</a>`).join("")}</nav></div></header><main id="main" tabindex="-1">${body}</main>${footerDirectory ? `<footer class="closing site-footer home-footer"><div class="wrap home-footer__inner">${footerDirectory}<div class="site-footer__closing"><div class="site-footer__about"><a class="brand" href="${root}">${mark}InfoRegs</a><p>Independent federal policy research</p></div><nav class="site-footer__nav" aria-label="Footer navigation">${nav.map(([r, n]) => `<a href="${root + r}">${n}</a>`).join("")}</nav></div></div></footer>` : `<footer class="site-footer"><div class="wrap site-footer__inner"><div class="site-footer__about"><a class="brand" href="${root}">${mark}InfoRegs</a><p>Independent federal policy research</p></div><nav class="site-footer__nav" aria-label="Footer navigation">${nav.map(([r, n]) => `<a href="${root + r}">${n}</a>`).join("")}</nav></div></footer>`}</body></html>`;
 }
 async function save(dist, route, html) {
   const dir = path.join(dist, route);
@@ -194,20 +197,23 @@ function heroMap(activities) {
   return `<div class="map app-frame" data-visual data-diagram><div class="maphead"><b><i></i> Authority map</b><label for="map-path">Path <select id="map-path">${mapPaths.map((p) => `<option value="map-${p.id}">${p.name}</option>`).join("")}</select></label></div>${panels.join("")}</div>`;
 }
 function home(activities, docs) {
-  const laws = [...docs.values()]
-    .filter((s) => s.kind === "Law")
-    .sort((a, b) => a.date.localeCompare(b.date));
-  const srcRows = laws
-    .map((s) => `<li><a href="sources/${escape(s.doc)}/"><span>${escape(statutoryNames[s.doc] || short(s))}</span><small>${escape([statutoryNames[s.doc] && short(s), s.date.slice(0, 4)].filter(Boolean).join(" · "))}</small></a></li>`)
-    .join("");
-  return page(
-    "",
-    "Federal system requirements",
-    "Trace federal system duties to the passages that establish them.",
-    `<section class="hero illustrated" data-enter><div class="wrap"><div class="hero-copy hero-text"><h1>Federal system requirements</h1><p>Trace ${activities.length} activities through ${docs.size} laws, policies, and technical sources governing federal information systems.</p><a class="button" href="#authority-map">Explore requirements <span>→</span></a></div></div></section><section class="explorer" id="authority-map" aria-labelledby="explorer-title"><div class="wrap" data-moment="cursor-spotlight"><h2 id="explorer-title">Explore authority paths</h2><p>Choose a path to see how a law connects to policy and technical requirements. Select a source to read the cited passage.</p>${heroMap(activities)}</div></section><script type="module" src="kit/moments/moments.js"></script>`,
-    "",
-    `<nav class="paper statutes" aria-labelledby="statutes-heading"><div class="statutes-inner"><div class="statutes-heading"><div><h2 id="statutes-heading">Federal statutes</h2></div><p>Explore cited provisions and related activities. Years identify the cited provision or amendment.</p></div><ul class="statutes-list">${srcRows}</ul><div class="statutes-footer"><p>${laws.length} cited laws and Code sections <span aria-hidden="true">·</span> Reviewed ${review}</p><a class="button ink" href="sources/">Browse all sources <span aria-hidden="true">→</span></a></div></div></nav>`,
-  );
+  const passages = [...docs.values()].reduce((total, doc) => total + doc.passages.size, 0);
+  const sourceOptions = [...docs.values()].sort((a, b) => short(a).localeCompare(short(b)))
+    .map(s => `<option value="${escape(s.doc)}">${escape(short(s))}</option>`).join("");
+  const body = `<section class="stack-intro" id="requirements-stack" data-enter><div class="wrap stack-lead">
+    <div><p class="stack-kicker">Federal civilian systems · Reviewed ${review}</p><h1>Requirements stack</h1>
+    <p class="stack-deck">Explore the authorities that govern federal information systems and the work each one requires.</p>
+    <dl class="stack-counts"><div><dt>Activities</dt><dd><a href="#activity-atlas">${activities.length}</a></dd></div><div><dt>Sources</dt><dd><a href="#all-sources">${docs.size}</a></dd></div><div><dt>Distinct passages</dt><dd>${passages}</dd></div></dl>
+    <a class="stack-coverage" href="coverage/">Coverage and applicability ↗</a></div>${sourceLayers(docs)}
+    </div></section>
+    <section class="stack-sources" id="all-sources"><div class="wrap"><div class="stack-source-head"><div><h2>Sources in the stack</h2><p>Select a source to see the activities it supports. Years identify cited provisions or editions.</p></div><a href="#activity-atlas" data-show-all>View all ${activities.length} activities ↓</a></div>${sourceStack(docs, {escape, short, statutoryNames})}</div></section>
+    <div class="stack-tools" hidden><div class="wrap stack-tool-row"><label>Filter activities by source <select id="register-source"><option value="">All sources</option>${sourceOptions}</select></label><button type="button" id="reset-register" hidden>Clear filter</button><span id="register-status" role="status"></span></div></div>
+    <section class="activity-atlas" id="activity-atlas"><div class="wrap"><div class="atlas-intro"><div><h2>Activities in the stack</h2><p>Each entry pairs an activity with its cited passages, colored by source type. Select a title to read the action, scope, and evidence.</p><a href="#authority-map">Explore four guided paths →</a></div>${stackOverview(activities, escape)}</div>
+    <ol class="atlas-list">${activities.map((a,i) => `<li data-atlas-docs="${escape([...new Set(a.steps.map(s => s.doc))].join(" "))}"><a href="#requirement-${escape(a.id)}"><small>${String(i+1).padStart(2,"0")}</small><span>${escape(a.title)}</span><span class="atlas-evidence" aria-label="${a.steps.length} cited passages">${a.steps.map(s=>`<i data-kind="${escape(s.kind)}"></i>`).join("")}</span></a></li>`).join("")}</ol></div></section>
+    ${activityStack(activities, {escape, short, urlFor})}
+    <section class="explorer guided-paths" id="authority-map" aria-labelledby="explorer-title"><div class="wrap" data-moment="cursor-spotlight"><h2 id="explorer-title">Four guided authority paths</h2><p>Follow a documented connection from statute to implementation.</p>${heroMap(activities)}</div></section>
+    <script type="module" src="kit/moments/moments.js"></script>`;
+  return page("", "Federal system requirements", "Explore all reviewed sources, activities, and cited passages in the federal requirements stack.", body, "#requirements-stack");
 }
 const crumb = (path, title) => `<a class="crumb" href="${path}">← ${title}</a>`;
 function activity(a) {

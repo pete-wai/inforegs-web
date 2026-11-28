@@ -15,7 +15,7 @@ mise exec -- npm run check:size
 mise exec -- node scripts/preview.mjs
 ```
 
-Open the localhost URL printed by the preview command. The production mount is `/inforegs-web/`. Each activity and source has a static HTML address. The four paths on the homepage identify specific relationships; other entries link authorities through the activity they support. Both indexes filter entirely in the browser.
+Open the localhost URL printed by the preview command. The production mount is `/inforegs-web/`. Each activity and source has a static HTML address. The homepage displays every reviewed source and activity, with every selected passage expanded. Source filters can be shared by URL. The four guided paths identify specific authority relationships. Other entries group sources by the activity they support. Both indexes filter entirely in the browser.
 
 ## Sources and updates
 
