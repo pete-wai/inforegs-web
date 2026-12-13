@@ -67,10 +67,25 @@ function cloud() {
   </g>`;
 }
 
+export const hatch = `<pattern id="hatch" width="4" height="4" patternUnits="userSpaceOnUse"><rect width="4" height="4" fill="#183928" stroke="none"/><path d="M0 0V4" stroke-width="1" stroke="#599171"/></pattern>`;
+
+// Place each operating model on a common 3D base, centered at (135, 0).
+export function routeModel(route) {
+  const symbol = {
+    agency: () => `<g transform="translate(9 -138) scale(.59)">${agency()}</g>`,
+    host: () => `<g transform="translate(-221 -202) scale(.74)">${rack()}</g>`,
+    cloud: () => `<g transform="translate(-137 -118) scale(.68)">${cloud()}</g>
+      <path d="M83 -18v10l52 26 47 -23v-22M135 18v11" stroke="#f5d486" stroke-width="2"/>
+      <circle cx="135" cy="29" r="3" fill="#f5d486"/>
+      <g transform="translate(-128 -75) scale(.485)">${cloud()}</g>`,
+  }[route];
+  return `<g stroke="#c9eac0" stroke-width="1.7" stroke-linecap="round" fill="none">${symbol()}</g>`;
+}
+
 export function illustration() {
   return `<svg aria-hidden="true" class="blueprint" viewBox="0 -34 620 392" fill="none" stroke="#b8dcb3" stroke-linejoin="round" stroke-linecap="round" stroke-width="1.35">
     <defs>
-      <pattern id="hatch" width="4" height="4" patternUnits="userSpaceOnUse"><rect width="4" height="4" fill="#183928" stroke="none"/><path d="M0 0V4" stroke-width="1" stroke="#599171"/></pattern>
+      ${hatch}
       <pattern id="mesh" width="72" height="36" patternUnits="userSpaceOnUse"><path d="M0 0L72 36M0 36L72 0" stroke="#6da681" stroke-width=".8"/><path d="M33 18h6m-3-3v6" stroke-width="1"/></pattern>
       <radialGradient id="fade"><stop offset=".33" stop-color="white"/><stop offset="1" stop-color="white" stop-opacity="0"/></radialGradient>
       <mask id="grid"><ellipse cx="310" cy="164" rx="390" ry="230" fill="url(#fade)"/></mask>

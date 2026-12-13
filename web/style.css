@@ -214,7 +214,7 @@ header {
 .bar a,
 .card,
 .btn,
-.map a,
+.scope-row a,
 .index-link,
 .group > a,
 .toolbar a,
@@ -408,27 +408,6 @@ code {
 .dark .btn.primary:hover {
   background: #defbbe;
 }
-.map {
-  padding-left: 8%;
-}
-.map a {
-  display: grid;
-  grid-template-columns: 2ch 1fr auto 6ch;
-  gap: 16px;
-  align-items: center;
-  min-height: 48px;
-  border-bottom: 1px solid var(--line);
-}
-.map a:last-child {
-  border: 0;
-}
-.map .mono {
-  color: #c3d7c3;
-}
-.bars {
-  display: flex;
-  gap: 3px;
-}
 .prerequisite {
   --type: #428259;
 }
@@ -454,11 +433,6 @@ i {
   height: 9px;
   border-radius: 1px;
   flex: none;
-}
-.bars i {
-  height: 15px;
-  width: 5px;
-  filter: brightness(1.7);
 }
 .context h3 {
   margin-bottom: 12px;
@@ -802,13 +776,6 @@ mark {
   .split {
     gap: 32px;
   }
-  .map {
-    padding: 0;
-  }
-  .map a {
-    gap: 10px;
-    font-size: 15px;
-  }
   .cards {
     gap: 14px;
   }
@@ -860,9 +827,6 @@ mark {
   }
   .hero__lead {
     font-size: 17px;
-  }
-  .map a {
-    min-height: 44px;
   }
   .card {
     display: grid;
@@ -952,16 +916,6 @@ mark {
     padding-inline: 12px;
     font-size: 14px;
     flex: 1 1 auto;
-  }
-  .map a {
-    grid-template-columns: 2ch 1fr 5ch;
-    font-size: 14px;
-  }
-  .map .mono {
-    font-size: 11px;
-  }
-  .bars {
-    display: none;
   }
   .choose,
   .context,
@@ -1250,4 +1204,357 @@ mark {
 .panel .review > a {
   display: block;
   padding-block: 10px;
+}
+
+/* Route totals and the six planes of the activity map. */
+.scope-layout {
+  display: grid;
+  grid-template-columns: minmax(0, 39fr) minmax(0, 61fr);
+  align-items: center;
+  gap: clamp(24px, 3vw, 50px);
+  padding-block: 36px 42px;
+}
+.route-hero h1 {
+  font-size: clamp(44px, 4.4vw, 64px);
+}
+.route-hero .hero__lead {
+  font-size: clamp(17px, 1.35vw, 20px);
+  margin-top: 16px;
+}
+.route-hero .eyebrow {
+  font-size: 12px;
+  margin-bottom: 18px;
+}
+.scope-sum {
+  margin: 26px 0 10px;
+  border-top: 1px solid var(--line);
+  padding-top: 19px;
+}
+.scope-sum div {
+  display: flex;
+  align-items: baseline;
+  gap: 12px;
+  flex-wrap: wrap;
+}
+.scope-sum strong {
+  font-size: clamp(43px, 4.1vw, 60px);
+  font-weight: 500;
+  line-height: 1.08;
+  letter-spacing: -0.05em;
+  color: var(--lime);
+}
+.scope-sum span {
+  font-size: 19px;
+  font-weight: 510;
+  letter-spacing: -0.02em;
+}
+.scope-sum p {
+  font-variant-numeric: tabular-nums;
+  margin-top: 6px;
+  color: var(--paper);
+}
+.dark p.scope-note {
+  font-size: 14px;
+  color: #b4cdbb;
+  max-width: 52ch;
+}
+.scope-note a {
+  color: inherit;
+}
+.scope-diagram {
+  --art: min(44%, 310px);
+  isolation: isolate;
+  margin: 0;
+  padding-block: 44px 58px;
+  position: relative;
+  font-variant-numeric: tabular-nums;
+}
+.scope-diagram::before {
+  content: "";
+  position: absolute;
+  inset: -3% auto -2% -8%;
+  width: calc(var(--art) + 10%);
+  z-index: -1;
+  background:
+    repeating-linear-gradient(
+      26.565deg,
+      transparent 0 21px,
+      #9bdb9b25 21px 22px
+    ),
+    repeating-linear-gradient(
+      -26.565deg,
+      transparent 0 21px,
+      #9bdb9b25 21px 22px
+    );
+  mask-image: radial-gradient(ellipse closest-side, #000 28%, transparent 100%);
+}
+.scope-tools {
+  display: flex;
+  align-items: center;
+  margin: 0 0 18px var(--art);
+  padding-left: 12px;
+}
+.scope-tools > span {
+  display: flex;
+  gap: 8px;
+  align-items: center;
+  color: #f3d17d;
+  font-size: 13px;
+}
+.scope-tools > span::before {
+  content: "";
+  width: 13px;
+  height: 9px;
+  background: #f3d17d;
+  clip-path: polygon(0 50%, 50% 0, 100% 50%, 50% 100%);
+}
+@media (max-width: 1120px) and (min-width: 941px), (max-width: 680px) {
+  .scope-tools > span {
+    display: none;
+  }
+  .scope-tools {
+    padding-left: 0;
+  }
+}
+.scope-diagram fieldset {
+  display: flex;
+  width: max-content;
+  max-width: 100%;
+  margin: 0 0 0 auto;
+  padding: 3px;
+  border-radius: 6px;
+  border: 1px solid #547662;
+  background: #0d261d;
+  gap: 2px;
+}
+.scope-diagram label {
+  display: grid;
+  place-items: center;
+  min-height: 44px;
+  position: relative;
+  cursor: pointer;
+  font-size: 14px;
+  font-weight: 500;
+  color: #cadfcc;
+  padding-inline: 18px;
+  border-radius: 3px;
+}
+.scope-diagram input {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  margin: 0;
+  opacity: 0;
+  cursor: pointer;
+}
+.scope-diagram label:hover {
+  background: #1d4634;
+}
+.scope-diagram label:has(:checked) {
+  background: #ceefb6;
+  color: var(--pine);
+}
+.scope-diagram label:has(:focus-visible) {
+  outline: 3px solid white;
+  outline-offset: 3px;
+}
+.scope-row {
+  --edge: #35664e;
+  --shade: #204532;
+  --surface: #28553e;
+  --ink: #a9d8ae;
+  position: relative;
+  padding-left: var(--art);
+}
+.scope-diagram:not(:has([value="level"]:checked)) .most-phase,
+.scope-diagram:has([value="level"]:checked) .most-level {
+  --ink: #f3d17d;
+  --edge: #8d6628;
+  --shade: #614d26;
+  --surface: #745e2e;
+}
+.scope-plate {
+  display: block;
+  width: var(--art);
+  height: auto;
+  overflow: visible;
+  position: absolute;
+  top: 50%;
+  left: 0;
+  transform: translateY(-50%);
+  z-index: var(--order);
+  color: var(--ink);
+  stroke-width: 1.25;
+  pointer-events: none;
+}
+.deck {
+  transition:
+    transform 0.22s ease,
+    filter 0.22s ease;
+}
+.scope-row:hover .deck,
+.scope-row:focus-within .deck {
+  transform: translateY(-6px);
+  filter: brightness(1.25);
+}
+.scope-row > :is(a, div) {
+  display: grid;
+  grid-template-columns: 3ch 1fr auto;
+  align-items: center;
+  gap: 8px;
+  min-height: 54px;
+  line-height: 1.25;
+  font-size: clamp(14px, 1.1vw, 16px);
+  padding: 6px 0 6px 12px;
+}
+.scope-row + .scope-row > :is(a, div) {
+  border-top: 1px solid var(--line);
+}
+.scope-row .mono {
+  color: var(--ink);
+}
+.scope-row strong {
+  font-size: 19px;
+  font-weight: 550;
+  color: var(--ink);
+  letter-spacing: -0.025em;
+}
+.phase-count::before {
+  content: "";
+  position: absolute;
+  inset: 0 auto 0 0;
+  width: var(--art);
+}
+.scope-row a:hover span:nth-child(2) {
+  text-decoration: underline;
+}
+.scope-diagram:not(:has([value="level"]:checked)) .level-count,
+.scope-diagram:has([value="level"]:checked) .phase-count {
+  display: none;
+}
+@media (max-width: 1120px) {
+  .route-hero .eyebrow {
+    font-size: 11px;
+    letter-spacing: 0.06em;
+  }
+  .scope-diagram {
+    --art: 41%;
+    padding-block: 24px 44px;
+  }
+  .scope-row > :is(a, div) {
+    font-size: 14px;
+    padding-left: 8px;
+    gap: 6px;
+  }
+  .scope-row strong {
+    font-size: 17px;
+  }
+  .route-hero .buttons {
+    gap: 8px;
+  }
+  .route-hero .btn {
+    padding-inline: 10px;
+    font-size: 14px;
+  }
+}
+@media (max-width: 940px) {
+  .scope-layout {
+    grid-template-columns: 1fr;
+    gap: 14px;
+    padding-block: 34px 18px;
+    max-width: 740px;
+  }
+  .route-hero .hero__lead,
+  .dark p.scope-note {
+    max-width: none;
+  }
+  .scope-sum {
+    margin: 18px 0 8px;
+    padding-top: 16px;
+  }
+  .route-hero .buttons {
+    margin-top: 18px;
+  }
+  .scope-diagram {
+    --art: min(44%, 300px);
+    padding-block: 36px 60px;
+  }
+  .scope-row > :is(a, div) {
+    font-size: 16px;
+    padding-left: 12px;
+    gap: 8px;
+  }
+}
+@media (max-width: 680px) {
+  .scope-layout {
+    gap: 10px;
+    padding-block: 24px 10px;
+  }
+  .route-hero .eyebrow {
+    font-size: 10px;
+    margin-bottom: 12px;
+  }
+  .route-hero h1 {
+    font-size: clamp(34px, 9vw, 44px);
+  }
+  .route-hero .hero__lead {
+    margin-top: 10px;
+    font-size: 16px;
+  }
+  .scope-sum {
+    margin-top: 14px;
+    padding-top: 12px;
+  }
+  .scope-sum strong {
+    font-size: 38px;
+  }
+  .scope-sum span {
+    font-size: 17px;
+  }
+  .scope-sum p,
+  .dark p.scope-note {
+    font-size: 14px;
+  }
+  .scope-diagram {
+    --art: 36%;
+    padding-block: 10px 30px;
+  }
+  .scope-tools {
+    margin-bottom: 8px;
+  }
+  .scope-diagram label {
+    font-size: 13px;
+    min-height: 44px;
+    padding-inline: 12px;
+  }
+  .scope-row > :is(a, div) {
+    min-height: 47px;
+    font-size: 13px;
+    gap: 5px;
+    padding-left: 5px;
+    grid-template-columns: 2.4ch 1fr auto;
+  }
+  .scope-row .mono {
+    font-size: 10px;
+    letter-spacing: 0;
+  }
+  .scope-row strong {
+    font-size: 15px;
+  }
+  .scope-plate {
+    stroke-width: 2;
+  }
+}
+@media (max-width: 370px) {
+  .scope-diagram {
+    --art: 34%;
+  }
+  .route-hero .btn {
+    font-size: 12px;
+    padding-inline: 6px;
+  }
+  .route-hero .eyebrow {
+    letter-spacing: 0.04em;
+  }
 }

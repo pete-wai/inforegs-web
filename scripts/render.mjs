@@ -1,4 +1,5 @@
 import { models, phases, notes, labels, gsa } from "./editorial.mjs";
+import { scopeDiagram, scopeSummary, scopeFor } from "./scope.mjs";
 import { illustration } from "./illustration.mjs";
 import { outcomes } from "../web/journey.js";
 
@@ -77,7 +78,7 @@ ${brand}<nav aria-label="Routes"><a href="${root}"${!id ? ' aria-current="page"'
 </body></html>`;
 }
 
-function home(catalog) {
+function home(catalog, scopes) {
   return page(
     catalog,
     "",
@@ -96,7 +97,7 @@ function home(catalog) {
       const data = catalog.routes.find((r) => r.route_id === id);
       return `<a class="card" href="${id}/"><div class="card-top">${icon(id)}<span class="mono">Route ${number(i + 1)}</span></div>
       <h3>${m.name}</h3><p>${m.intro}</p>
-      <div class="card-base"><span>${data.step_count} activities <b>·</b> ${data.sources} sources</span>${arrow}</div></a>`;
+      <div class="card-base"><span>${data.step_count} main activities <b>·</b> ${data.sources} sources<br>${scopes[id].total.toLocaleString("en-US")} including substeps</span>${arrow}</div></a>`;
     })}</div>
   </div></section>
   <section><div class="wrap split explain"><div><h2>One service, three routes</h2>
@@ -108,21 +109,15 @@ function home(catalog) {
   );
 }
 
-function overview(id, map) {
+function overview(id, map, scope) {
   const m = models[id];
-  return `<section class="hero dark" data-enter><div class="wrap split">
-    <div><p class="eyebrow">Route ${number(Object.keys(models).indexOf(id) + 1)} · ${Object.keys(map.steps).length} activities</p>
+  return `<section class="hero dark route-hero" data-enter><div class="wrap scope-layout">
+    <div><p class="eyebrow">Route ${number(Object.keys(models).indexOf(id) + 1)} · Federal system requirements</p>
       <h1>${m.name}</h1><p class="hero__lead">${m.intro}</p>
+      ${scopeSummary(scope)}
       <div class="buttons"><a class="btn primary" href="#activities">Browse activities ↓</a><button class="btn" data-start hidden>Start walkthrough ${arrow}</button></div>
     </div>
-    <div class="map" data-enter-media>${map.outline.stages
-      .map(
-        (stage, i) => `<a href="#phase-${i + 1}">
-      <span class="mono">${number(i + 1)}</span>${stage.name}
-      <span class="bars" aria-hidden="true">${stage.steps.map((key) => `<i class="${notes[key].kind}"></i>`).join("")}</span>
-      <span class="mono">${number(map.steps[stage.steps[0]].position)}–${number(map.steps[stage.steps.at(-1)].position)}</span></a>`,
-      )
-      .join("")}</div>
+    ${scopeDiagram(id, scope)}
   </div></section>
   <div class="wrap split context"><div><h2>How this route works</h2><p>${m.journey}</p>
     <p class="fine">This unclassified civilian system stores personally identifiable information (PII). ${caveat} <a href="#coverage">Full scope</a></p></div>
@@ -323,7 +318,7 @@ function activity(maps, r, s, passages, actions) {
   </article>`;
 }
 
-function route(bundle, id, passages, actions) {
+function route(bundle, id, passages, actions, scope) {
   const map = bundle.maps[id],
     m = models[id];
   const steps = Object.fromEntries(
@@ -356,7 +351,7 @@ function route(bundle, id, passages, actions) {
     m.name,
     m.intro,
     `
-    ${overview(id, map)}
+    ${overview(id, map, scope)}
     ${toolbar(map)}
     ${index(map, actions)}
     <div class="register wrap">
@@ -375,8 +370,14 @@ function route(bundle, id, passages, actions) {
 }
 
 export function render(bundle, passages, actions) {
-  const pages = { "": home(bundle.catalog) };
+  const scopes = Object.fromEntries(
+    Object.entries(bundle.maps).map(([key, map]) => [
+      key,
+      scopeFor(map, actions),
+    ]),
+  );
+  const pages = { "": home(bundle.catalog, scopes) };
   for (const id of Object.keys(models))
-    pages[id + "/"] = route(bundle, id, passages, actions);
+    pages[id + "/"] = route(bundle, id, passages, actions, scopes[id]);
   return pages;
 }

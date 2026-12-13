@@ -87,9 +87,16 @@ for (const name of [
 ]) {
   await cp(`web/${name}`, `dist/${name}`, { recursive: true });
 }
+const styleVersion = createHash("sha256")
+  .update(await readFile("dist/style.css"))
+  .digest("hex")
+  .slice(0, 12);
 for (const [route, html] of Object.entries(pages)) {
   await mkdir(`dist/${route}`, { recursive: true });
-  await writeFile(`dist/${route}index.html`, html);
+  await writeFile(
+    `dist/${route}index.html`,
+    html.replace('style.css"', `style.css?v=${styleVersion}"`),
+  );
 }
 console.log(
   `Built ${catalog.routes.length} routes from ${ids.size} decisions reviewed ${catalog.reviewed}.`,

@@ -8,6 +8,12 @@ A static guide for owners of new civilian federal web services that store person
 | `host/` | Contractor operation without cloud services | 46 | 142 |
 | `cloud/` | Mixed team with multiple cloud services | 52 | 157 |
 
+## Route diagrams
+
+The isometric diagram on each route shows the complete activity map. **By phase** links each layer to its section. **By level** starts with the main activities and breaks the substeps down by depth. Gold marks the highest count in each view. The layers have equal dimensions to keep smaller phases legible.
+
+The build walks each activity and its descendants once. The totals include groups, checks, control catalog entries and alternatives, including branches a specific system can skip. They exclude source documents and repeated visits. The counts describe the scope of the guide, not the number of mandates or hours of work. Shared entries appear in each applicable route.
+
 ## Local development
 
 Use the pinned Node and npm versions. The build has no external dependencies and needs no archive server.
