@@ -103,7 +103,7 @@ function home(catalog) {
     <p>Imagine a civilian agency launching a website that stores personal information. A public page might show statistics while signed-in users see their own records. Who runs the system changes how the agency protects those records.</p>
     <a href="agency/#release">See the public disclosure decision ${arrow}</a></div>
     <div><h3>Reading the guide</h3>
-    <p>Browse any activity or follow a guided walkthrough. The six phases cover planning, information use, delivery, controls, approval and ongoing operations. Each activity shows when to act, who to involve and which sources to check.</p>
+    <p>Expand an activity to see its sub-activities in order. In the walkthrough, review each check or go straight to the main decision. The six phases cover planning, information use, delivery, controls, approval and ongoing operations. Each activity shows when to act, who to involve and which sources to check.</p>
     <a href="#coverage">Check the assumptions and review date ↓</a></div></div></section>`,
   );
 }
@@ -132,16 +132,19 @@ function overview(id, map) {
       .join("")}</div></div>`;
 }
 
-function stepLink(s, showKind = false) {
+function stepLink(s, groups = 0) {
   const title =
     s.id === "pia"
       ? "Check the privacy threshold, then complete any required PIA"
       : s.title;
-  return `<a class="index-link" href="#${s.id}"><span class="mono">${number(s.position)}</span><span>${escape(title)}</span>${showKind ? `<small>${labels[notes[s.id].kind]}</small>` : arrow}</a>`;
+  return `<a class="index-link" href="#${s.id}"><span class="mono">${number(s.position)}</span><span>${escape(title)}</span>${groups ? `<small>${labels[notes[s.id].kind]} <span class="group-count">· ${groupCount(groups)}</span></small>` : arrow}</a>`;
 }
-function index(map) {
+function groupCount(n) {
+  return n + (n === 1 ? " group" : " groups");
+}
+function index(map, actions) {
   return `<section class="atlas" id="activities"><div class="wrap">
-    <h2>Activities in order</h2><p>The numbers show a practical review order. Each activity identifies the work it affects. Follow the outcomes to find the next applicable step.</p>
+    <h2>Activities in order</h2><p>The numbers show a practical review order. Open an activity to see its groups of sub-activities. Each group can include checks and alternative paths. Follow only the branches that apply.</p>
     <ul class="legend">${entries(labels, (k, t) => `<li><i class="${k}"></i>${t}</li>`)}</ul>
     ${map.outline.stages
       .map(
@@ -149,7 +152,7 @@ function index(map) {
           stage,
           i,
         ) => `<div class="group" id="list-${i + 1}"><a href="#phase-${i + 1}"><h3><small class="mono">Phase ${number(i + 1)}</small>${stage.name} ↓</h3></a>
-      <ol start="${map.steps[stage.steps[0]].position}">${stage.steps.map((id) => `<li class="${notes[id].kind}">${stepLink(map.steps[id], true)}</li>`).join("")}</ol></div>`,
+      <ol start="${map.steps[stage.steps[0]].position}">${stage.steps.map((id) => `<li class="${notes[id].kind}">${stepLink(map.steps[id], actions.steps[id].sets.length)}</li>`).join("")}</ol></div>`,
       )
       .join("")}
   </div></section>`;
@@ -263,7 +266,27 @@ function next(map, s) {
     .join("")}</div>`;
 }
 
-function activity(maps, r, s, passages) {
+function subactivities(s, data) {
+  const groups = data.children.get(s.id);
+  return `<details class="subactivities">
+    <summary>Sub-activities <small>${groupCount(groups.length)}</small></summary>
+    <p>Review the groups in order where applicable. Complexity and difficulty are planning estimates from 1 to 5.</p>
+    <ol role="list">${groups
+      .map((node, i) => {
+        const ref = data.sources[node.origin.source];
+        return `<li><details class="subnode" data-node="${node.id}">
+        <summary><span class="mono">${number(i + 1)}</span><span>${escape(node.title)}</span></summary>
+        <p>${escape(node.summary)}</p>
+        <small><a href="${escape(ref.url)}">${escape(ref.label)} ↗</a> · Complexity ${node.complexity}/5 · Difficulty ${node.difficulty}/5</small>
+        <div class="subcontent"></div>
+      </details></li>`;
+      })
+      .join("")}</ol>
+    <noscript>Enable JavaScript for individual checks and branching reviews.</noscript>
+  </details>`;
+}
+
+function activity(maps, r, s, passages, actions) {
   const map = maps[r],
     n = notes[s.id],
     ref = map.sources[n.basis];
@@ -281,9 +304,10 @@ function activity(maps, r, s, passages) {
       <p>${escape(n.why)}</p>
       ${s.id === "pia" ? privacy : ""}
       ${s.id === "facility" || (s.id === "model" && r === "agency") ? '<p><a href="../cloud/#services">Review an external service under the cloud route →</a></p>' : ""}
+      ${subactivities(s, actions)}
       <details><summary>Implementation details</summary><p>${escape(s.action)}</p></details>
       <div class="step-tools"><button data-guide hidden>Walk through this activity</button><button data-copy hidden>Copy archive citation</button></div>
-      <div class="panel"></div></div>
+      </div>
       <div class="support"><dl>
         <div><dt>When</dt><dd>${escape(n.when || s.timing)}</dd></div>
         ${s.repeat ? `<div><dt>Repeat for</dt><dd>${escape(s.repeat)}</dd></div>` : ""}
@@ -294,11 +318,12 @@ function activity(maps, r, s, passages) {
         ${next(map, s)}
       </div>
     </div>
+    <div class="panel"></div>
     <div class="compare">Compare ${compare}</div>
   </article>`;
 }
 
-function route(bundle, id, passages) {
+function route(bundle, id, passages, actions) {
   const map = bundle.maps[id],
     m = models[id];
   const steps = Object.fromEntries(
@@ -306,6 +331,9 @@ function route(bundle, id, passages) {
       key,
       {
         title: s.title,
+        sets: actions.steps[key].sets,
+        owner: s.owner,
+        timing: notes[key].when || s.timing,
         position: s.position,
         transitions: s.transitions,
         inherited_from: s.inherited_from,
@@ -318,6 +346,7 @@ function route(bundle, id, passages) {
   );
   const payload = JSON.stringify({
     version: bundle.catalog.version,
+    actionVersion: actions.version,
     id,
     steps,
   }).replaceAll("<", "\\u003c");
@@ -329,14 +358,14 @@ function route(bundle, id, passages) {
     `
     ${overview(id, map)}
     ${toolbar(map)}
-    ${index(map)}
+    ${index(map, actions)}
     <div class="register wrap">
       ${map.outline.stages
         .map(
           (stage, i) => `<section id="phase-${i + 1}" class="phase">
         <div class="split chapter"><div><span class="mono">Phase ${number(i + 1)}</span><h2>${stage.name}</h2><p>${phases[i][1]}</p></div>
         <div><p>${stage.application}</p><p>${phases[i][2]}</p></div></div>
-        ${stage.steps.map((k) => activity(bundle.maps, id, map.steps[k], passages)).join("")}
+        ${stage.steps.map((k) => activity(bundle.maps, id, map.steps[k], passages, actions)).join("")}
       </section>`,
         )
         .join("")}
@@ -345,9 +374,9 @@ function route(bundle, id, passages) {
   );
 }
 
-export function render(bundle, passages) {
+export function render(bundle, passages, actions) {
   const pages = { "": home(bundle.catalog) };
   for (const id of Object.keys(models))
-    pages[id + "/"] = route(bundle, id, passages);
+    pages[id + "/"] = route(bundle, id, passages, actions);
   return pages;
 }

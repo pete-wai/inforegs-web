@@ -2,6 +2,7 @@ import { cp, mkdir, readFile, rm, writeFile } from "node:fs/promises";
 import assert from "node:assert/strict";
 import { createHash } from "node:crypto";
 import { models, phases, notes, labels } from "./editorial.mjs";
+import { loadActions, writeActions } from "./subactions.mjs";
 import { render } from "./render.mjs";
 
 const raw = await readFile("data/routes/snapshot.json");
@@ -67,9 +68,11 @@ for (const {
   }
 }
 assert.equal(ids.size, Object.keys(notes).length);
-const pages = render(bundle, passages);
+const actions = await loadActions(bundle);
+const pages = render(bundle, passages, actions);
 await rm("dist", { recursive: true, force: true });
 await mkdir("dist");
+await writeActions(actions);
 for (const name of [
   "fonts",
   "icon.svg",
@@ -78,6 +81,8 @@ for (const name of [
   "kit/motion",
   "kit/LICENSE",
   "guide.js",
+  "subactions.js",
+  "subactivity-ui.js",
   "journey.js",
 ]) {
   await cp(`web/${name}`, `dist/${name}`, { recursive: true });

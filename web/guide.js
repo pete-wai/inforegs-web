@@ -10,10 +10,13 @@ import {
   outcomes,
 } from "./journey.js";
 
+import { subactivities } from "./subactivity-ui.js";
+
 const $ = (selector) => document.querySelector(selector);
 const route = JSON.parse($("#route-data").textContent);
 const { steps } = route;
-const storageKey = `inforegs:1:${route.version}:${route.id}`;
+const reviewPanel = subactivities(route);
+const storageKey = `inforegs:2:${route.version}:${route.actionVersion}:${route.id}`;
 const articles = [...document.querySelectorAll(".activity")];
 const resume = $("[data-resume]");
 const start = $("[data-start]");
@@ -47,14 +50,15 @@ function element(tag, text, parent) {
   parent.append(el);
   return el;
 }
+function change(fn) {
+  fn();
+  save();
+  render(true);
+}
 function button(text, parent, fn) {
   const b = element("button", text, parent);
   b.type = "button";
-  b.onclick = () => {
-    fn();
-    save();
-    render(true);
-  };
+  b.onclick = () => change(fn);
   return b;
 }
 function position(id) {
@@ -69,8 +73,7 @@ function go(id) {
   if (panel.childElementCount) {
     panel.tabIndex = -1;
     panel.focus({ preventScroll: true });
-    if (panel.getBoundingClientRect().bottom > innerHeight)
-      panel.scrollIntoView();
+    panel.scrollIntoView();
   }
 }
 function begin(id) {
@@ -145,12 +148,13 @@ function dependencies(panel, id, item) {
   );
 }
 
-function walkthrough(panel, id) {
+function walkthrough(region, id) {
   const item = state.current?.item;
   const step = steps[id];
   const record = state.current && state.records[keyOf(state.current)];
-  panel.setAttribute("role", "region");
-  panel.setAttribute("aria-label", "Walkthrough");
+  region.setAttribute("role", "region");
+  region.setAttribute("aria-label", "Walkthrough");
+  const panel = element("div", "", region);
   element("h4", "Walkthrough · " + position(id), panel);
   if (state.message)
     element("p", state.message, panel).setAttribute("role", "status");
@@ -159,14 +163,39 @@ function walkthrough(panel, id) {
     if (step.question && !step.inherited_from)
       element("strong", step.question, panel);
     else element("strong", step.title, panel);
-    if (record?.pending) {
+    const key = keyOf(state.current);
+    // Conditional work follows a positive parent decision. For unconditional
+    // work, offer the review before the reader declares the work complete.
+    const conditional = step.question && !step.inherited_from;
+    const applicable = conditional
+      ? record?.pending && !["no", "excluded"].includes(record.answer)
+      : !record?.pending;
+    if (id === "pia" && !state.reviews?.[key] && !record?.pending)
+      element(
+        "p",
+        "Check the agency’s threshold procedure first. Complete a Privacy Threshold Assessment if the agency requires one.",
+        panel,
+      );
+    if (
+      conditional &&
+      applicable &&
+      state.reviews?.[key] &&
+      !state.reviews[key].stop
+    )
+      element("p", "Answer · " + outcomes[record.answer], panel);
+    const reviewing = applicable && reviewPanel(panel, state, key, change);
+    if (reviewing) {
+      if (state.reviews[key].stop && step.transitions.blocked)
+        button("Return as blocked", panel, () =>
+          choose(state, steps, "blocked"),
+        );
+    } else if (record?.pending) {
       element(
         "p",
         outcomes[record.answer] + " — " + confirmText(id, record.answer),
         panel,
       );
-      if (record.answer !== "no" && record.answer !== "excluded")
-        element("p", "Evidence to check · " + step.evidence, panel);
+
       const check = element("label", "", panel);
       const box = document.createElement("input");
       box.type = "checkbox";
@@ -188,7 +217,8 @@ function walkthrough(panel, id) {
         next.disabled = !box.checked;
       };
       button("Change answer", row, () => {
-        delete state.records[keyOf(state.current)];
+        delete state.records[key];
+        delete state.reviews?.[key];
       });
     } else {
       if (record?.review)
@@ -211,7 +241,22 @@ function walkthrough(panel, id) {
         "../cloud/#services";
     }
   }
-  const history = element("details", "", panel);
+  const context = element("div", "", region);
+  if (state.current) {
+    const info = element("dl", "", context);
+    for (const [label, value] of [
+      ["When", step.timing],
+      ["Repeat for", step.repeat],
+      ["Owner", step.owner],
+      ["Evidence", step.evidence],
+    ]) {
+      if (!value) continue;
+      const row = element("div", "", info);
+      element("dt", label, row);
+      element("dd", value, row);
+    }
+  }
+  const history = element("details", "", context);
   element(
     "summary",
     "Walkthrough history (" + state.history.length + ")",
@@ -224,7 +269,8 @@ function walkthrough(panel, id) {
       steps[past.id].title +
       (past.item ? " · " + groups[past.id] + " " + past.item : "") +
       " — " +
-      outcomes[past.answer];
+      outcomes[past.answer] +
+      (past.reviewed ? " · " + past.reviewed + " sub-activities reviewed" : "");
     element("a", label, history).href = "#" + past.id;
   }
   element(
@@ -232,9 +278,9 @@ function walkthrough(panel, id) {
     temporary
       ? "Temporary session only. Storage is unavailable."
       : "Choices stay in this tab. Keep evidence and personal information in agency systems.",
-    panel,
+    context,
   );
-  element("button", "Reset walkthrough", panel).onclick = restart;
+  element("button", "Reset walkthrough", context).onclick = restart;
 }
 
 function render(jump) {
@@ -260,13 +306,18 @@ function render(jump) {
       : "Walk through this activity";
     tool.onclick = () => begin(id);
     const status = a.querySelector(".status");
-    status.textContent = record?.review
-      ? "Review again"
-      : record?.pending
-        ? "Evidence pending"
-        : record?.answer === "unknown"
-          ? "Open"
-          : outcomes[record?.outcome] || "";
+    status.textContent =
+      state.current?.id === id &&
+      state.reviews?.[keyOf(state.current)] &&
+      !state.reviews[keyOf(state.current)].stop
+        ? "Review in progress"
+        : record?.review
+          ? "Review again"
+          : record?.pending
+            ? "Evidence pending"
+            : record?.answer === "unknown"
+              ? "Open"
+              : outcomes[record?.outcome] || "";
     panel.replaceChildren();
     panel.removeAttribute("role");
     panel.removeAttribute("tabindex");

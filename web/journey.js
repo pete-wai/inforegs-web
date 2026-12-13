@@ -1,3 +1,5 @@
+import { reviewedCount } from "./subactions.js";
+
 // One transition per deliberate action. Never traverse a cycle automatically.
 export const outcomes = {
   done: "Work complete",
@@ -106,6 +108,10 @@ export function advance(state, steps) {
   const record = state.records[keyOf(current)];
   const { answer } = record;
   const target = steps[id].transitions[answer];
+  const key = keyOf(current);
+  const review = state.reviews?.[key];
+  if (review && review.stop !== "$return_step" && answer !== "blocked")
+    throw Error("Sub-activity review still open");
   if (
     !target ||
     ["$investigate", "$hold"].includes(target) ||
@@ -116,7 +122,10 @@ export function advance(state, steps) {
   delete record.pending;
   record.outcome = answer;
   record.confirmed = !["blocked", "coverage_missing"].includes(answer);
-  state.history.push({ ...current, answer });
+  const entry = { ...current, answer };
+  if (review?.stop === "$return_step") entry.reviewed = reviewedCount(review);
+  delete state.reviews?.[key];
+  state.history.push(entry);
   if (answer === "blocked") {
     state.message =
       id === "facility"

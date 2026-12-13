@@ -486,7 +486,7 @@ i {
 .index-link:hover {
   background: #ddebd8;
 }
-.index-link span:last-child {
+.index-link > span:last-child {
   color: #42704f;
   font-size: 19px;
 }
@@ -651,7 +651,7 @@ i {
   gap: 0 20px;
 }
 .step-tools button,
-.panel > button {
+.panel > div > button {
   font-size: 14px;
   text-decoration: underline;
   text-underline-offset: 3px;
@@ -739,10 +739,19 @@ mark {
   margin-top: 16px;
 }
 .panel {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: clamp(24px, 6vw, 96px);
   padding: 20px;
   margin-top: 16px;
   background: #e6efdf;
   border-left: 3px solid #35694a;
+}
+@media (max-width: 900px) {
+  .panel {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 16px;
+  }
 }
 .panel h4 {
   margin-bottom: 10px;
@@ -1067,4 +1076,178 @@ mark {
     transition: none !important;
     animation: none !important;
   }
+}
+
+/* Each activity keeps a single reading order, down to individual checks. */
+.group-count {
+  white-space: nowrap;
+}
+.subactivities,
+.review {
+  overflow-wrap: anywhere;
+}
+.subactivities > summary {
+  min-height: 52px;
+  color: #24573b;
+}
+.subactivities > summary small {
+  margin-left: auto;
+  font-weight: 450;
+}
+.subactivities ol {
+  list-style: none;
+  padding: 0;
+}
+.subactivities > ol {
+  margin: 12px 0 18px;
+  background: var(--card);
+  border-bottom: 1px solid var(--line);
+}
+.subactivities .subnode {
+  padding: 0 14px;
+}
+.subnode > summary {
+  line-height: 1.35;
+  padding: 12px 0;
+  gap: 12px;
+}
+.subnode > summary:before {
+  order: 1;
+  flex: none;
+  margin-left: auto;
+  color: #35694a;
+}
+.subnode > summary .mono {
+  color: #447051;
+  flex: none;
+  white-space: nowrap;
+}
+.subnode > summary small {
+  margin: 3px 0 0;
+  font-weight: 400;
+}
+.subnode[open] > summary {
+  color: #24573b;
+}
+.subnode[open] {
+  box-shadow: inset 2px 0 #85a48b;
+}
+.activity .subactivities p,
+.activity .review p {
+  font-size: 15px;
+  margin: 4px 0 10px;
+}
+.subnode ol {
+  margin-top: 12px;
+}
+.subnode small,
+.subnode strong {
+  display: block;
+  margin: 4px 0 10px;
+}
+.subnode small,
+.review small {
+  font-size: 13px;
+}
+.subnode > details:not(.subnode),
+.subcontent > details,
+.review details {
+  color: var(--muted);
+  margin: 10px 0 0;
+  font-size: 14px;
+}
+.subnode code,
+.review code {
+  padding-bottom: 8px;
+  font-size: 12px;
+  display: block;
+  overflow-wrap: anywhere;
+  user-select: all;
+}
+.subnode details > a {
+  display: block;
+  padding-block: 8px;
+}
+.subnode label {
+  display: block;
+  margin-top: 14px;
+  font-weight: 550;
+}
+.subnode input {
+  display: block;
+  width: 100%;
+  min-height: 44px;
+  border: 1px solid #76917a;
+  border-radius: 4px;
+  padding: 8px;
+  font-size: 16px;
+  margin: 6px 0;
+}
+.control-hits button {
+  display: block;
+  text-align: left;
+  width: 100%;
+  padding: 8px 0;
+  border-bottom: 1px solid var(--line);
+  text-decoration: underline;
+}
+.review-start,
+.review {
+  margin: 14px 0;
+  padding: 14px;
+  background: var(--card);
+  border-left: 2px solid #679070;
+}
+.review-start {
+  padding-top: 6px;
+}
+.review h5 {
+  margin: 8px 0;
+  font-size: 19px;
+  line-height: 1.3;
+}
+.review .kind,
+.subnode .kind {
+  font-weight: 600;
+  color: #35694a;
+}
+.review .work button:first-child {
+  background: var(--pine);
+  color: white;
+}
+.review .work button:first-child:hover {
+  background: #285039;
+}
+.review-start button,
+.review > button,
+.review-nav button,
+.subcontent small button {
+  color: #24573b;
+  text-decoration: underline;
+  text-underline-offset: 3px;
+  font-weight: 550;
+  text-align: left;
+}
+.review-nav {
+  display: flex;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 0 14px;
+  font-size: 14px;
+}
+@media (max-width: 680px) {
+  .subactivities .subnode {
+    padding: 0 6px 0 10px;
+  }
+  .subnode > summary {
+    gap: 6px;
+  }
+  .review,
+  .review-start {
+    padding-inline: 10px;
+  }
+}
+.review > a {
+  display: block;
+  padding-block: 10px;
 }
