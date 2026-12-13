@@ -20,35 +20,35 @@ const phases = {
   ],
   select: [
     "Choose and tailor controls",
-    "Start with the approved baseline. Review Privacy independently, decide what applies and assign each control to a named role.",
+    "Start with the list of safeguards for the approved impact level. Check privacy risks separately. Decide which safeguards apply and who will be responsible for each one.",
     "System owner, security and privacy leads",
     "For AC-2, decide which local accounts are permitted, who approves them and how often to review them. Assign responsibility on this system. If a control assumes a connection that does not exist, document the facts and obtain review before changing its scope.",
     "A tailored control list with owners, parameter values, alternatives and approvals.",
   ],
   implement: [
     "Put controls in place",
-    "Apply each selected statement with its full context. Document the actual settings, procedures and deviations.",
+    "Put the chosen safeguards into practice. Record how the computer is set up, what staff do and where the result differs from the plan.",
     "Implementers and control owners",
     "For AC-2, configure the permitted account types on the workstation. Compare local permissions with approved roles, record how access is removed and retain a dated configuration record.",
     "An updated system plan and evidence of how each control operates.",
   ],
   assess: [
     "Check that controls work",
-    "Plan the assessment first. Choose methods and samples for the applicable objectives, record findings and retest corrections.",
+    "Decide what evidence would show that each safeguard works. Examine records, interview staff or run tests. Report problems and check the fixes.",
     "Assessment lead and control owners",
     "For AC-2, compare a sample of local accounts with approvals. Ask the account manager about removals and check a test account through the removal process. Record any discrepancy, its impact and the retest result.",
     "An assessment report, unresolved findings and a remediation plan.",
   ],
   authorize: [
     "Decide whether to operate",
-    "Give the authorizing official a clear record of the system, open findings, residual risks and proposed operating conditions.",
+    "Give the official who can approve operation a clear account of the system, what could still go wrong and which conditions would reduce that risk.",
     "Authorizing official",
     "If local account reviews are overdue, describe the exposure, interim measures and remediation date. Record the official’s decision and conditions. Keep operation on hold if authorization is absent or denied.",
     "A signed decision covering the boundary, conditions and review triggers.",
   ],
   monitor: [
     "Review changes and risk",
-    "Revisit controls when the monitoring schedule or a change calls for it. Carry findings back to the people who can act.",
+    "Keep checking the safeguards after launch. Report changes and new problems to the people who can act on them.",
     "System owner and authorizing official",
     "Compare local accounts and settings with the approved record. A new connection, central login service or external backup changes this example. Revisit the boundary and impact, then determine which controls and decisions need review.",
     "A current risk record, reassessment results and decisions about changes or retirement.",
@@ -92,24 +92,40 @@ function tray(total) {
  <path d="M18 -2l193 35M260 4h40" stroke-dasharray="3 3"/><circle cx="260" cy="4" r="2.6" fill="currentColor"/>
  <g stroke-width=".78">${tiles}</g></svg>`;
 }
-function overview(p) {
+const accountStory = {
+  select: "Decide who can approve an account and how often to review it.",
+  implement:
+    "Set up the approved account types and record who manages each one.",
+  assess:
+    "Compare a sample of accounts with the requests that authorized them.",
+  monitor: "When a staff member leaves, check that access actually ended.",
+};
+function overview(p, data) {
   const totals = keys.map((k) => p.phases[k].total);
   const total = totals.reduce((a, b) => a + b);
   const system = keys.reduce((a, k) => a + p.phases[k].system, 0);
   return `<section class="dark route-hero"><div class="wrap scope-layout rmf-hero">
  <div><p class="eyebrow">Standalone system · ${profile(p)}</p>
  <h1>Risk Management Framework</h1>
- <p class="hero__lead">One workstation runs the application and stores its records locally. It uses no other systems and assumes no inherited controls.</p>
- <div class="scope-sum"><div><strong>${n(total)}</strong><span>RMF activities</span></div>
+ <p class="hero__lead">How much work would security and privacy take on just one computer? This example uses local accounts and storage. No other system provides any of its safeguards.</p>
+ <div class="scope-sum"><div><strong>${n(total)}</strong><span>tasks and checkpoints</span></div>
  <p>${system} system checkpoints + ${n(total - system)} tasks across ${p.controls} controls and enhancements</p></div>
- <p class="scope-note">These counts describe the starting plan before tailoring. Keep them separate from delivery route totals.</p>
- <div class="buttons"><a class="btn primary" href="prepare/">Start with Prepare →</a><a class="btn" href="select/#ac-2">Follow AC-2</a></div></div>
+ <p class="scope-note">These are the tasks in a starting plan. Teams adjust it to fit the system. The website routes already include some of this work, so adding their totals would count it twice.</p>
+ <div class="buttons"><a class="btn primary" href="prepare/">Start at phase 1 →</a><a class="btn" href="#accounts">Follow a user account</a></div></div>
  <figure class="rmf-map" aria-label="Work by RMF phase">
  ${join(keys, (k, i) => `<a class="phase-tray ${totals[i] === Math.max(...totals) ? "peak" : ""}" href="${k}/">${tray(totals[i])}<span class="mono">${num(i + 1)}</span><span>${cap(k)}</span><strong>${n(totals[i])}</strong><span aria-hidden="true">↗</span></a>`)}
- <figcaption>Each block represents up to 25 activities. Gold marks the largest phase.</figcaption>
+ <figcaption>Each block represents up to 25 tasks or checkpoints. Gold shows the largest count. Just two authorization checkpoints can decide whether the system may operate.</figcaption>
  </figure></div></section>
- <div class="wrap plan-intro split"><div><h2>What counts as work?</h2><p>Each system checkpoint counts once, with its checks listed beneath it. Control tasks include scope and ownership decisions, parameter choices, implementation statements, assessment objectives and recurring reviews. Method options and evidence examples do not add to the total.</p></div>
- <div><h3>Try one control</h3><p>Follow Account Management (AC-2) from the first scope decision to the next account review. Each link opens the same control in a different phase.</p>${controlLinks("ac-2", null, "", null)}</div></div>
+ <section class="wrap example" id="accounts">
+ <div><p class="mono">One control · Account management</p><h2>What happens when a clerk leaves?</h2>
+ <p>The clerk’s account could still open sensitive records. A safeguard, called a <strong>control</strong>, covers how the team grants, reviews and removes access.</p>
+ <p>The National Institute of Standards and Technology (NIST) calls this control <strong>AC-2</strong>. See how one control creates work in four phases.</p></div>
+ <ol role="list">${join(detail, (q) => {
+   const count = data.controls["ac-2"].work[q].length;
+   return `<li><span class="mono">${num(keys.indexOf(q) + 1)}</span><div><h3>${cap(q)}</h3><p>${accountStory[q]}</p><a href="${q}/#ac-2">See ${count === 1 ? "the task" : "all " + count + " tasks"} for AC-2 →</a></div></li>`;
+ })}</ol></section>
+ <div class="wrap plan-intro split"><div><h2>What is a baseline?</h2><p>It’s the starting set of safeguards for a given level of potential harm. Choose Low, Moderate or High to compare the plans. Privacy depends on how information is used. Add the Privacy controls to see what changes.</p></div>
+ <div><h3>What gets counted?</h3><p>Each decision for the whole system counts once. The tasks for each control include assigning responsibility, choosing settings, putting protections in place and checking the results. A team can choose among test methods without adding to the count.</p></div></div>
  <section class="wrap phase-list"><h2>Seven phases, one system</h2>
  ${join(keys, (k, i) => `<a href="${k}/"><span class="mono">${num(i + 1)}</span><div><h3>${cap(k)}</h3><p>${phases[k][1]}</p></div><span>${n(totals[i])} activities →</span></a>`)}</section>`;
 }
@@ -118,9 +134,9 @@ function settings(p, k, root) {
     root + dir(b + (priv ? "-privacy" : "")) + (k ? k + "/" : "");
   const extra = Object.values(p.links).filter((v) => !v).length;
   return `<div class="dark plan-settings"><div class="wrap">
- <nav aria-label="Security baseline"><span class="mono">Baseline</span>${join(["low", "moderate", "high"], (b) => `<a href="${href(b, p.include_privacy)}" ${p.baseline === b ? 'aria-current="true"' : ""}>${cap(b)}</a>`)}</nav>
+ <nav aria-label="Security baseline"><span class="mono">Security baseline</span>${join(["low", "moderate", "high"], (b) => `<a href="${href(b, p.include_privacy)}" ${p.baseline === b ? 'aria-current="true"' : ""}>${cap(b)}</a>`)}</nav>
  <a class="privacy-switch" href="${href(p.baseline, !p.include_privacy)}"><span aria-hidden="true">${p.include_privacy ? "✓" : "+"}</span> ${p.include_privacy ? "Remove" : "Add"} Privacy</a>
- <span>${extra ? extra + " Privacy-only additions · shared controls counted once" : "Review Privacy separately at every impact level."}</span></div></div>`;
+ <span>${extra ? extra + " Privacy-only additions · shared controls counted once" : "Privacy needs its own review at every level."}</span></div></div>`;
 }
 function controlLinks(id, k, prefix, c) {
   return `<div class="plan-links">${join(detail, (q) => {
@@ -170,8 +186,19 @@ function parameterText(text) {
     link("#" + id, id),
   );
 }
+// Keep archive IDs available via the parameter links, without interrupting the sentence.
+function readableText(text) {
+  return e(text).replace(
+    /\[([\w.-]+) · ([^\[\]]+)\]/g,
+    (_, id, description) =>
+      `<a class="parameter" href="../select/#${id}" title="Review setting ${id}">${description}</a>`,
+  );
+}
 function task(item, control, data, id) {
   let text = item.text;
+  if (item.id === id + ".scope")
+    text =
+      "Does this safeguard apply to the workstation? Check other requirements before proposing a change. Record the reason, authority, alternative, remaining risk and approval.";
   if (item.id === id + ".owner")
     text =
       "Assign the local owner and operator. Confirm that no part relies on another system. Document gaps and agree on review triggers.";
@@ -202,11 +229,12 @@ function task(item, control, data, id) {
   // The archive generally includes the full parent wording in text.
   const context = (item.context ?? []).filter((t) => !text.includes(t.text));
   return `<li id="${e(item.id)}">
- <div class="task-meta"><span>${e(item.id)}${item.locator ? " · " + e(item.locator) : ""}</span> ${link(data.sources[item.source], refs[item.source])}</div>
- ${join(context, (t) => `<p>${e(t.text)}</p>`)}<p>${e(text)}</p>
+
+ ${join(context, (t) => `<p>${readableText(t.text)}</p>`)}<p>${readableText(text)}</p>
  ${param?.select ? `<ul>${join(param.select.choice, (t) => `<li>${parameterText(t)}</li>`)}</ul>` : ""}
  ${join(param?.guidelines ?? [], (g) => `<p class="hint">${parameterText(g.prose)}</p>`)}
- ${links ? `<div class="task-meta">${links}</div>` : ""}${tick(item.id, item.id)}</li>`;
+ <div class="task-foot">${tick(item.id, item.id)}<details><summary>Source and reference</summary>
+ <div class="task-meta">${link(data.sources[item.source], refs[item.source])}<span>${e(item.id)}${item.locator ? " · " + e(item.locator) : ""}</span>${links}</div></details></div></li>`;
 }
 function controlRow(id, k, p, data) {
   const c = data.controls[id];
@@ -218,9 +246,10 @@ function controlRow(id, k, p, data) {
     : "<p>Privacy-only addition for this plan. There is no master activity in this security baseline.</p>";
   return `<details class="control-row" id="${id}" data-family="${e(c.family)}" data-tags="${e(tags.join(" "))}" data-count="${c.work[k].length}">
  <summary><span class="control-id">${e(c.label)}</span><span>${e(c.title)}${!uri ? " · Privacy only" : ""}</span><span class="count">${c.work[k].length}</span></summary>
- <div class="control-body"><small>${e(c.family)} · Profiles · ${c.profiles.map(cap).join(", ")}</small>
+ <div class="control-body">${id === "ac-2" ? `<p class="case-note"><strong>For the clerk’s account</strong><br>${accountStory[k]}</p>` : ""}<small>${e(c.family)} · Profiles · ${c.profiles.map(cap).join(", ")}</small>
  ${parent ? `<p>Enhancement of ${parent in p.links ? link("#" + parent, e(data.controls[parent].label)) : e(parent.toUpperCase()) + " · check the parent separately"}</p>` : ""}
  ${controlLinks(id, k, "../", c)}
+ ${(k === "assess" || k === "implement") && c.work[k].some((item) => item.text.includes(" · ")) ? `<p class="hint">Dotted links show settings the agency must choose. Follow a link to see the decision in the Select phase.</p>` : ""}
  ${k === "assess" ? `<details class="methods"><summary>Assessment methods and evidence</summary><p>Choose suitable methods and samples for each objective. Record the evidence, findings and results of any retest in the approved assessment record.</p>${join(c.methods, (m) => `<h4>${cap(m.method.toLowerCase())}</h4>${join(m.objects, (o) => `<p>${e(o)}</p>`)}`)}</details>` : ""}
  ${c.overlaps.length ? `<details class="methods"><summary>Possible evidence reuse (${c.overlaps.length})</summary><p>Check scope, dates and applicability before reusing evidence. These links are partial and do not establish equivalence.</p>${join(c.overlaps, (t) => `<p>${e(t.authority)} · ${e(t.title)} · ${e(t.group)}<br>${join(t.routes, (r) => link("../../" + (p.baseline === "moderate" && !p.include_privacy ? "" : "../") + r + "/#" + t.group.split(".")[0], { host: "Contractor", agency: "Agency", cloud: "Multi-cloud" }[r]) + " ")}</p>`)}</details>` : ""}
  ${k === "select" ? `<label hidden class="decision">Scope review for ${e(c.label)} <select data-decision="${id}"><option value="">Open</option><option value="local">Proposed local implementation</option><option value="exception">Change needs approval</option><option value="revisit">Needs more information</option></select></label>` : ""}
@@ -237,12 +266,23 @@ function controls(k, p, data) {
     ),
   ].sort();
   const options = (a) => join(a, (t) => `<option>${e(t)}</option>`);
-  return `<section class="control-list" id="controls"><h2>Control activities</h2>
+  const labels = new Map(
+    rows.flatMap((c) =>
+      c.overlaps.flatMap((o) => [
+        [o.group, o.title],
+        [o.source, o.authority],
+      ]),
+    ),
+  );
+  const topics = tags
+    .map((t) => [t, labels.get(t) || t])
+    .sort((a, b) => a[1].localeCompare(b[1], "en"));
+  return `<section class="control-list" id="controls"><h2>Work for each safeguard</h2>
  <p>${p.controls} controls and enhancements in catalog order. The number on each row counts its ${{ select: "selection tasks", implement: "implementation tasks", assess: "assessment objectives", monitor: "monitoring tasks" }[k]}.</p>
  <div class="filters" hidden>
  <label>Find a control<input type="search" placeholder="AC-2(1) or account management"></label>
  <label>Family<select id="family"><option value="">All families</option>${options(families)}</select></label>
- <label>Evidence overlap<select id="overlap"><option value="">All controls</option>${options(tags)}</select></label>
+ <label>Related requirement<select id="overlap"><option value="">All controls</option>${join(topics, ([key, label]) => `<option value="${e(key)}">${e(label)} · ${e(key)}</option>`)}</select></label>
  <button type="button">Clear filters</button></div>
  <p class="result-count" role="status"></p>
  ${join(ids, (id) => controlRow(id, k, p, data))}
@@ -306,7 +346,7 @@ export async function renderRMF(bundle, actions) {
       const root = "../".repeat((k ? 1 : 0) + (dir(name) ? 1 : 0)) || "./";
       const html =
         settings(p, k, root) +
-        (k ? phasePage(k, p, data, actions, bundle) : overview(p));
+        (k ? phasePage(k, p, data, actions, bundle) : overview(p, data));
       pages[path] = page(
         bundle.catalog,
         path.slice(0, -1),

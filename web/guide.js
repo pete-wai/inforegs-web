@@ -163,6 +163,7 @@ function walkthrough(region, id) {
     if (step.question && !step.inherited_from)
       element("strong", step.question, panel);
     else element("strong", step.title, panel);
+    element("p", step.why, panel);
     const key = keyOf(state.current);
     // Conditional work follows a positive parent decision. For unconditional
     // work, offer the review before the reader declares the work complete.

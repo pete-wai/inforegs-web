@@ -4,7 +4,7 @@ export const models = {
     name: "Agency build",
     short: "Agency",
     intro:
-      "Federal employees build and operate the service on agency infrastructure.",
+      "Agency staff build and run the site. Which protections do they get from the agency’s own facilities and systems?",
     journey:
       "Start with the agency’s mission and the information people will entrust to you. Establish which safeguards the agency already provides, then test what the application team must do. Check purchases separately, even when the agency runs the whole service.",
     highlights: ["internal", "buy", "release", "authorize"],
@@ -13,16 +13,16 @@ export const models = {
     name: "Contractor hosting",
     short: "Contractor",
     intro:
-      "One contractor builds and runs the service for the agency without cloud services.",
+      "A contractor runs the site without cloud services. Can the agency inspect its backups and recover its records?",
     journey:
       "Trace every copy of agency data, including backups and subcontractor access. Verify the hosting arrangement before award. Put inspection, incident reporting and return of records into the contract so the agency can exercise those rights through exit.",
     highlights: ["facility", "privacycontract", "agreement", "transfer"],
   },
   cloud: {
-    name: "Mixed team and cloud",
+    name: "Multiple cloud services",
     short: "Multi-cloud",
     intro:
-      "Federal staff and contractors build one system across multiple cloud services.",
+      "Agency staff and contractors connect several cloud services. Who tests the connections between them?",
     journey:
       "Check each offering and dependency separately, including logging and support. Identify who secures each connection, then test the combined system. The agency makes its own authorization decision and reports each covered use to FedRAMP.",
     highlights: ["services", "reuse", "tenant", "notify"],
@@ -33,7 +33,7 @@ export const phases = [
   [
     "Authority",
     "What authorizes the work, and how serious could a failure be?",
-    "Begin assigning accountable officials at concept. Use the information inventory to test impact before selecting a baseline.",
+    "Name the people who will make decisions. List the information the system handles and what could go wrong before choosing safeguards.",
   ],
   [
     "Information",
@@ -48,11 +48,11 @@ export const phases = [
   [
     "Controls",
     "Who will implement and test the safeguards?",
-    "Assign responsibility for each control. Design access, accessibility and recovery together so the team can test complete user journeys.",
+    "A control is a safeguard, such as removing access when a clerk leaves. Assign someone to put each safeguard in place and someone to check it.",
   ],
   [
     "Approval",
-    "What has the agency authorized for operation and release?",
+    "What can go live, and what can people see?",
     "Resolve applicable deadlines as they arise. Keep system authorization and the decision to publish specific information separate.",
   ],
   [
@@ -82,13 +82,13 @@ export const notes = {
     "prerequisite",
     "44-3554",
     "Before funding or committing to a design",
-    "Identify the program authority for the work and each use of data. FISMA assigns security responsibilities even when someone else runs the system. Collection and publication need their own legal basis.",
+    "Find the law that lets the agency run the program. Check separately what it can collect and publish. Under the Federal Information Security Modernization Act, the agency still has security duties when a contractor runs the service.",
   ),
   scope: note(
     "review",
     "44-3552",
     "At concept, before adopting the civilian requirements",
-    "Check the national security definition and exclusions with counsel. Move any classified or excluded component to the appropriate review before applying this route to the remaining system.",
+    "Ask agency lawyers whether any part of the service falls under national security rules. Move any classified or excluded component to the appropriate review before applying this route to the remaining system.",
   ),
   inventory: note(
     "prerequisite",
@@ -106,7 +106,7 @@ export const notes = {
     "prerequisite",
     "f200",
     "Once the impact ratings are supported",
-    "Turn the approved category into minimum security requirements. Use the corresponding baseline as the starting point for tailoring and assess privacy risks separately.",
+    "Turn the approved category into minimum security requirements. The baseline is the starting list of safeguards, called controls. Adjust it to the system and review privacy risks separately.",
   ),
   govern: note(
     "prerequisite",
@@ -124,13 +124,13 @@ export const notes = {
     "conditional",
     "gov",
     "Before covered development, procurement or collection",
-    "Test the technology and the proposed collection separately. If either triggers a privacy impact assessment, complete the assessment and obtain review before the covered activity begins.",
+    "The privacy office checks two things under section 208 of the E-Government Act. The technology itself or a new collection of information can trigger a review.",
   ),
   sorn: note(
     "conditional",
     "5-552a",
     "Before operating a system of records or relying on a new routine use",
-    "Determine how staff actually retrieve personal records. If the Privacy Act applies, allow time for reporting, publication of the system of records notice (SORN) and any waiting period for routine uses.",
+    "Check whether staff find a file by a person’s name or an identifying number. If the Privacy Act applies, allow time for reporting, publication of the system of records notice (SORN) and any waiting period for routine uses.",
   ),
   rights: note(
     "conditional",
@@ -178,7 +178,7 @@ export const notes = {
     "prerequisite",
     "44-3303a",
     "During design, before setting retention or deletion rules",
-    "Map records to scheduling authority. Keep unscheduled records and material under hold. Build export and retrieval into the service so the agency can preserve records when systems change.",
+    "Find the approved schedule that says when each type of record can be deleted or transferred. Keep records without a schedule and any under a legal hold. Build export and retrieval into the service so the agency can preserve records when systems change.",
   ),
   model: note(
     "review",
@@ -202,7 +202,7 @@ export const notes = {
     "prerequisite",
     "definition",
     "Before accepting the non-cloud design or awarding the contract",
-    "Trace failover, backups and administration to their actual providers. An external cloud backup conflicts with this route. Remove that dependency or reconsider the operating model before award.",
+    "Find out who runs backup copies, replacement servers and remote support. An external cloud backup conflicts with this route. Remove that dependency or reconsider the operating model before award.",
   ),
   teams: note(
     "prerequisite",
@@ -214,13 +214,13 @@ export const notes = {
     "review",
     "cloud",
     "For each offering and dependency, before relying on coverage",
-    "Trace what the service receives, including logs and metadata. Decide whether this use falls within FedRAMP. Document exclusions individually and continue applying agency controls.",
+    "Trace what the provider receives, including logs. Check whether this use falls under FedRAMP, the federal program for reviewing cloud security. Document exclusions individually and continue applying agency controls.",
   ),
   reuse: note(
     "prerequisite",
     "44-3613",
     "Before selection and again before relying on the offering",
-    "Match the package to the exact features, region and boundary in use. Apply the presumption of adequacy where applicable. A coverage gap requires a separate sponsorship or replacement decision.",
+    "Compare the provider’s review with the features and locations the agency will actually use. Identify gaps before relying on it. The agency may need to sponsor a review or choose a different service.",
   ),
   sponsorship: note(
     "conditional",
@@ -232,7 +232,7 @@ export const notes = {
     "prerequisite",
     "48:7.1",
     "Start planning at identification of need. Check terms before solicitation, award and changes.",
-    "Translate the design into requirements suppliers can price and the agency can test. The contracting officer checks applicable clauses, deviations and acceptance criteria.",
+    "Tell suppliers what they must deliver and how the agency will test it. The contracting officer checks applicable clauses, deviations and acceptance criteria.",
   ),
   privacycontract: note(
     "conditional",
@@ -262,13 +262,13 @@ export const notes = {
     "prerequisite",
     "f200",
     "After categorization, before finalizing implementation plans",
-    "Start with the approved impact level. Review privacy separately. Assign each control, check any inherited coverage and explain changes to the baseline.",
+    "Start with the safeguards for the approved impact level. Tailoring means deciding which ones apply, what to add or change and why. Check what other teams already provide, assign the remaining work and review privacy separately.",
   ),
   workforce: note(
     "prerequisite",
     "44-3554",
     "Before access, on role changes and when people leave",
-    "Tie permissions to assigned responsibilities and training. Verify privileged access, authentication and revocation before trusting the account lifecycle.",
+    "Give people access for their assigned work and training. Check who has administrator rights, how users prove their identity and whether access ends when someone leaves.",
   ),
   publicid: note(
     "conditional",
@@ -340,7 +340,7 @@ export const notes = {
     "prerequisite",
     "a130",
     "After implementation and before authorization",
-    "Test the deployed boundary, including inherited controls and public data limits. Present unresolved findings and retest results to the official making the risk decision.",
+    "Test the service people will use, including safeguards other teams provide. Check what a visitor can see. Report problems, what the team fixed and which risks remain.",
   ),
   authorize: note(
     "approval",
@@ -358,7 +358,7 @@ export const notes = {
     "approval",
     "a130",
     "Before initial launch and each significant release",
-    "Compare the production build and proposed public fields with the actual approvals. Limit release to the cleared scope and prepare to reverse it if verification fails.",
+    "Compare the version about to go live and the information it shows with what officials approved. Hold back anything outside that approval. Have a way to undo the release if a final check fails.",
   ),
   monitor: note(
     "recurring",
@@ -408,4 +408,109 @@ export const notes = {
     "Only on approved retirement",
     "Verify disposition authority and preserve permanent, unscheduled and held records. Withdraw access and endpoints only after arranging continuity and custody.",
   ),
+};
+
+// Reader-facing wording. The source titles, identifiers and decisions stay in the archive.
+export const titles = {
+  mission: "What gives the agency permission to build this service?",
+  scope: "Which rules apply to this system?",
+  inventory: "Where does the information go?",
+  impact: "How much harm could a failure cause?",
+  minimum: "Which safeguards does the impact rating call for?",
+  govern: "Who can approve the work and accept the risks?",
+  minimize: "Why collect each piece of information?",
+  pia: "Which privacy reviews come before development or collection?",
+  sorn: "Does the agency look up records by name or another personal identifier?",
+  rights: "How can people see and correct their records?",
+  matching: "Does comparing records trigger a separate review?",
+  pra: "Does the form need clearance under the Paperwork Reduction Act?",
+  handling: "Does any information require special handling?",
+  overlays: "Do extra rules apply to this program or technology?",
+  release: "Can visitors see personal records without signing in?",
+  publication: "How will the site keep private records out of public results?",
+  records: "How long must the agency keep the records?",
+  model: "Who runs each part of the service?",
+  internal: "Which safeguards does the agency already provide?",
+  buy: "What else does the agency need to buy?",
+  business: "What contract information stays on the supplier’s own systems?",
+  tailor: "Which safeguards fit this system, and who provides them?",
+  workforce: "Which staff need access, and when should it end?",
+  publicid: "How will people sign in and recover access?",
+  platform: "Which connections should the system allow?",
+  crypto: "How will the team protect stored and transmitted data?",
+  build: "Can the team verify what went into the software?",
+  website: "Can everyone use the public website?",
+  portal: "Does the service need to connect to America.gov?",
+  logging: "Can investigators retrieve a reliable record of events?",
+  resilience: "Can the team restore the service after a failure?",
+  directives: "Which security instructions apply right now?",
+  remediate: "How soon must each problem be fixed?",
+  assessment: "Do the safeguards work together in practice?",
+  authorize: "Will the agency accept the remaining risk?",
+  launch: "What exactly can the team launch?",
+  monitor: "Which changes require a new review?",
+  urgent: "What happens if someone suspects an incident?",
+  evaluate: "Who tests the system and reports the results?",
+  cycle: "Keep running, change the system or retire it?",
+  close: "What must the agency preserve when the service ends?",
+  facility: "Is the contractor really operating without cloud services?",
+  solicit: "What must the agency specify before asking for bids?",
+  privacycontract: "Which privacy duties belong in the contract?",
+  supplier: "Can the agency use these suppliers, products and staff?",
+  agreement: "How will the agency enforce the contractor’s promises?",
+  transfer: "Can the agency recover its records when the contract ends?",
+  oversight: "Is the contractor meeting its obligations?",
+  teams: "Which team is responsible for each handoff?",
+  services: "Does this use of a cloud service fall under FedRAMP?",
+  reuse: "Does the existing review cover the exact cloud service in use?",
+  sponsorship: "Will the agency sponsor a new cloud certification?",
+  tenant: "Do the cloud services work securely together?",
+  notify: "Which authorized cloud uses must the agency report?",
+  cloudwatch: "Has anything changed in the cloud provider’s coverage?",
+};
+
+export const routeExamples = {
+  agency: [
+    "The permit office wants to mail renewal notices. Before asking for a home address, the program lead identifies the authority for that use.",
+    "The public wants permit statistics. The release official can review a total by county separately from a file containing names and street addresses.",
+    "The agency runs the servers. Its facilities team can show who may enter the building, but the application team still has to decide who may open a permit record.",
+    "A clerk changes jobs. Who removes access to the old case files, and how can the team show that the change took effect?",
+    "A test export includes an address the release official never cleared. The team holds the export, corrects it and tests it again.",
+    "A new map would show individual addresses. The team revisits the data flow and release decision before changing the site.",
+  ],
+  host: [
+    "The contractor will store permit applications. The agency traces where the contractor keeps working copies, support files and backups.",
+    "A support technician can open a permit record. The privacy review needs to account for that access as well as what an applicant sees.",
+    "A hosting proposal promises dedicated servers but sends backups to a cloud service. The agency must resolve that mismatch before using this route.",
+    "The agency needs to see who opened a record. The contractor must be able to retrieve usable logs under the agreed terms.",
+    "Even if the contractor passes its acceptance tests, the agency still has to decide whether to operate the system and which fields to publish.",
+    "At contract end, the agency tests whether it can read the returned records and checks the fate of backup copies.",
+  ],
+  cloud: [
+    "A permit submission moves through a sign-in service, an application and a database. Trace where each service stores identifiers and logs.",
+    "An address appears in a diagnostic log. The privacy team needs to know which providers and support staff can read it.",
+    "The team checks the exact services it will use. A review of the database alone leaves the separate logging service unresolved.",
+    "The team tests what happens when one provider sends records to another. Who sets permissions on the receiving side?",
+    "Provider reviews leave the agency with a decision about the combined service, including how it shares information across providers.",
+    "One provider changes its service. The team checks which connections, evidence and earlier approvals that change affects.",
+  ],
+};
+
+export const groupTitles = {
+  "mission.authority": "What may the agency do with the information?",
+  "mission.coverage": "Does the law cover this agency?",
+  "mission.statute": "Which version of the law applies?",
+  "mission.investment": "How will the agency justify the investment?",
+  "scope.boundary": "Which parts fall under civilian rules?",
+  "scope.policy": "Which national security policies still apply?",
+  "inventory.system": "List the parts of the system and who runs them",
+  "inventory.data": "Check the list against the data the service actually uses",
+  "inventory.resources": "Check which information resources the agency manages",
+  "impact.rollup": "Combine the ratings for the whole system",
+  "pia.legacy": "Which privacy guidance still applies?",
+  "pia.trigger": "When is a Privacy Impact Assessment required?",
+  "pra.utility": "Explain how the agency will use the answers",
+  "sorn.notice": "Plan the order of reviews and public notices",
+  "sorn.routine":
+    "Check whether the agency can share records for a routine use",
 };

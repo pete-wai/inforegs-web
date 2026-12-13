@@ -81,12 +81,14 @@ function plate(route, i) {
   </svg>`;
 }
 
-export function scopeSummary(scope) {
+export function scopeSummary(scope, sources) {
   return `<div class="scope-sum">
-    <div><strong>${count(scope.total)}</strong> <span>total activities</span></div>
-    <p>${count(scope.main)} main activities + ${count(scope.substeps)} substeps</p>
+    <div><strong>${count(scope.main)}</strong> <span>main activities</span></div>
+    <p>${count(scope.total)} entries including substeps · <a href="#rules">${sources} sources</a></p>
   </div>
-  <p class="scope-note">Includes <a href="#tailor">${count(scope.catalog)} Moderate controls and enhancements</a>, groups and alternative paths. Detailed <a href="../rmf/">RMF work</a> is counted separately.</p>`;
+  <details class="count-guide"><summary>How we count</summary>
+  <p class="scope-note">The diagram counts the ${scope.main} main activities and ${count(scope.substeps)} nested entries. Those include group headings, alternative paths and <a href="#tailor">${count(scope.catalog)} Moderate controls and enhancements</a>. Only some apply to a given system.</p>
+  <p class="scope-note">Gold marks the largest count. Even a single decision, like <a href="#authorize">permission to operate</a>, can stop a launch. The separate <a href="../rmf/">Risk Management Framework example</a> breaks controls into smaller tasks.</p></details>`;
 }
 
 export function scopeDiagram(route, scope) {
@@ -96,7 +98,7 @@ export function scopeDiagram(route, scope) {
     <div class="scope-tools"><span>Largest count</span><fieldset>
       <legend class="sr">Group activity counts</legend>
       <label><input type="radio" name="scope" value="phase" checked>By phase</label>
-      <label><input type="radio" name="scope" value="level">By level</label>
+      <label><input type="radio" name="scope" value="level">By depth</label>
     </fieldset></div>
     <div class="scope-rows">
     ${scope.phases

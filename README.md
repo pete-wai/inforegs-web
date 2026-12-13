@@ -1,6 +1,6 @@
 # InfoRegs Web
 
-A static guide for owners of new civilian federal web services that store personally identifiable information. The homepage links to three operating models. All parent activities, first-level groups, route outcomes and their source links are readable in the HTML. Deeper checks, control search and guided reviews use JavaScript and versioned static JSON. The optional walkthrough runs entirely in the browser.
+A static guide to the work behind civilian federal web services. The homepage follows one address through a permit application, then compares three operating models. Each route groups its sources by authority and links each document to the decisions it informs. The example illustrates the saved route and adds no new legal determinations. All parent activities, first-level groups, route outcomes and their source links are readable in the HTML. Deeper checks, control search and guided reviews use JavaScript and versioned static JSON. The optional walkthrough runs entirely in the browser.
 
 | Page under `/inforegs-web/` | Model | Activities | Source editions |
 |---|---|---:|---:|
@@ -10,7 +10,7 @@ A static guide for owners of new civilian federal web services that store person
 
 ## Route diagrams
 
-The isometric diagram on each route shows the complete activity map. **By phase** links each layer to its section. **By level** starts with the main activities and breaks the substeps down by depth. Gold marks the highest count in each view. The layers have equal dimensions to keep smaller phases legible.
+The isometric diagram on each route shows the complete activity map. **By phase** links each layer to its section. **By depth** starts with the main activities and breaks the substeps down by depth. Gold marks the highest count in each view. The layers have equal dimensions to keep smaller phases legible.
 
 The build walks each activity and its descendants once. The totals include groups, checks, control catalog entries and alternatives, including branches a specific system can skip. They exclude source documents and repeated visits. The counts describe the scope of the guide, not the number of mandates or hours of work. Shared entries appear in each applicable route.
 
@@ -45,7 +45,7 @@ Open **Sub-activities** inside a numbered activity. Each group expands into orde
 
 In the walkthrough, choose **Review sub-activities** for an optional guided path. For a conditional activity, answer the parent question first. The guide follows the saved outcomes, returns from nested checks and waits on unknown or blocked work. The PIA decision comes after screening. The review never confirms the parent activity. Use **Back one check** to revise a choice, or explicitly discard the review to return to the parent. Reviews are scoped to this tab, route, edition, step and numbered dependency. No personal data or evidence is collected.
 
-The release has 201 unique groups and 1,419 entries across 55 parent activities. This includes containers, alternatives and 287 Moderate control activities. Counts describe the map, and complexity and difficulty are planning estimates. Neither establishes applicability or legal priority.
+The release has 201 unique groups and 1,419 entries across 55 parent activities. This includes containers, alternatives and 287 Moderate control activities. Each route leads with the number of main activities. Counts describe the map, including alternatives. The number of entries does not establish applicability or legal priority.
 
 ## Data and implementation
 

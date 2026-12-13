@@ -50,10 +50,11 @@ for (const [id, map] of Object.entries(bundle.maps)) {
       const formatted = total.toLocaleString("en-US");
       assert.ok(
         html.includes(
-          "<strong>" + formatted + "</strong> <span>total activities</span>",
+          "<strong>" + keys.length + "</strong> <span>main activities</span>",
         ),
       );
-      assert.ok(home.includes(formatted + " including substeps"));
+      assert.ok(html.includes(formatted + " entries including substeps"));
+      assert.ok(home.includes(formatted + " entries with substeps"));
       const catalog = actions.nodes.filter(
         (n) => n.kind === "control_activity",
       ).length;

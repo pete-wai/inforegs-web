@@ -81,13 +81,6 @@ function describe(parent, node, tree, after = false) {
   const source = tree.sources[node.origin.source];
   const meta = add(parent, "small");
   add(meta, "a", source.label + " ↗").href = source.url;
-  meta.append(
-    " · Complexity " +
-      node.complexity +
-      "/5 · Difficulty " +
-      node.difficulty +
-      "/5",
-  );
 }
 
 function basis(parent, node, tree, step, version) {
@@ -262,7 +255,7 @@ export function subactivities(route) {
       add(
         line,
         "small",
-        "Optional · Follow the applicable checks before confirming this activity.",
+        "Optional. Review individual checks before confirming the main decision.",
       );
       return false;
     }
@@ -310,8 +303,14 @@ export function subactivities(route) {
           "mono",
         );
         for (const ancestor of path.slice(0, -1))
-          add(box, "small", ancestor.title);
-        add(box, "h5", run.after ? n.decision_after_children : n.title);
+          add(box, "small", step.groupTitles[ancestor.id] || ancestor.title);
+        add(
+          box,
+          "h5",
+          run.after
+            ? n.decision_after_children
+            : step.groupTitles[n.id] || n.title,
+        );
         describe(box, n, tree, run.after);
         if (run.hold)
           add(
