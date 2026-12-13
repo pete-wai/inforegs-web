@@ -33,7 +33,7 @@ with (folder / "subactions.json").open("w") as out:
     out.write(encode(result)[:-1] + ',"nodes":[\n')
     for index, (raw,) in enumerate(db.execute("select detail from nodes order by seq")):
         action = json.loads(raw)
-        node = pick(action, "id parent kind title summary when profiles decision_after_children complexity difficulty transitions")
+        node = pick(action, "id parent kind title summary when control_id profiles overlaps phase_counts decision_after_children complexity difficulty transitions")
         if action.get("methods"):
             node["methods"] = action["methods"]
         node["origin"] = pick(action["origin"], "source anchor uri file locator also control")

@@ -14,6 +14,14 @@ The isometric diagram on each route shows the complete activity map. **By phase*
 
 The build walks each activity and its descendants once. The totals include groups, checks, control catalog entries and alternatives, including branches a specific system can skip. They exclude source documents and repeated visits. The counts describe the scope of the guide, not the number of mandates or hours of work. Shared entries appear in each applicable route.
 
+## Standalone RMF plan
+
+Open `rmf/` for a self-contained workstation with local accounts, storage and backups. Each of the seven phases has a page with the relevant system checkpoints, control tasks, owners and suggested evidence. The 3D trays group up to 25 activities per block. Each profile has a permanent URL. Moderate is the default. Low and High change the plan only. Adding Privacy produces a union, preserving controls with no master link.
+
+The six plan editions each contain one overview and seven phase pages. Static HTML exposes the ordered work, links, methods and assessment context without scripts. A control fragment such as `rmf/assess/#ac-2` opens the appropriate row. JavaScript adds family, title, identifier and evidence overlap filters. Review marks and proposed scope choices belong to this standalone example, tab, action release, profile combination, phase, control and task. They confer no authority. No evidence is collected.
+
+Shared system checkpoints count once per phase. Parameter decisions, statements, implementation records, objectives and recurring reviews count as control work. Method choices and subordinate checkpoint instructions are uncounted. Never add RMF totals to delivery totals. The combined guide represents selected work from the archive, not every agency or RMF task.
+
 ## Local development
 
 Use the pinned Node and npm versions. The build has no external dependencies and needs no archive server.
@@ -33,11 +41,11 @@ The agency determines applicability and approves actual work. The guide cannot g
 
 ## Sub-activities
 
-Open **Sub-activities** inside a numbered activity. Each group expands into ordered tasks and checks. Under **Select, tailor and assign controls**, open **Review all control families** to search by control title or label, such as `AC-2(1)`. The catalog index loads on demand. Individual families load as needed.
+Open **Sub-activities** inside a numbered activity. Each group expands into ordered tasks and checks. Under **Select, tailor and assign controls**, open **Moderate control activities** to search by title or label, such as `AC-2(1)`. Each control or enhancement appears once and links to four detailed phases of work.
 
 In the walkthrough, choose **Review sub-activities** for an optional guided path. For a conditional activity, answer the parent question first. The guide follows the saved outcomes, returns from nested checks and waits on unknown or blocked work. The PIA decision comes after screening. The review never confirms the parent activity. Use **Back one check** to revise a choice, or explicitly discard the review to return to the parent. Reviews are scoped to this tab, route, edition, step and numbered dependency. No personal data or evidence is collected.
 
-The release has 201 unique groups and 13,546 entries across 55 parent activities. This includes containers, alternatives and control fragments. Counts describe the map, and complexity and difficulty are planning estimates. Neither establishes applicability or legal priority.
+The release has 201 unique groups and 1,419 entries across 55 parent activities. This includes containers, alternatives and 287 Moderate control activities. Counts describe the map, and complexity and difficulty are planning estimates. Neither establishes applicability or legal priority.
 
 ## Data and implementation
 
@@ -51,7 +59,7 @@ The release has 201 unique groups and 13,546 entries across 55 parent activities
 
 Use the InfoRegs requirements web handoff to export the catalog, outlines and all pages of steps and sources with one version. Compare scope, decisions, dates, authorities and transitions with the prior edition before switching. Retain the earlier version in the archive. Fetch the cited passages with `get_passage` and zero neighbors. Verify document IDs and choose a contiguous excerpt containing every cited span for each passage. Preserve raw characters and absolute offsets. Update the two pins, editorial notes, tests and review information together.
 
-For the sub-activity edition, request `list_routes`, `get_route`, `action_coverage` and `get_subactions` from the InfoRegs archive. Check both current-match flags and the route version. Compare every route’s step URIs, ordered sets and counts against the matching read-only release. Regenerate with `python3 scripts/export-subactions.py ../inforegs/requirements/releases`. Review the differences and update the SHA-256 pin in `scripts/subactions.mjs`. The sibling project is only needed to refresh the export.
+For the sub-activity edition, request `list_routes`, `get_route`, `action_coverage` and `get_subactions` from the InfoRegs archive. Check both current-match flags and the route version. Compare every route’s step URIs, ordered sets and counts against the matching read-only release. Regenerate with `python3 scripts/export-subactions.py ../inforegs/requirements/releases`. Review the differences and update the SHA-256 pin in `scripts/subactions.mjs`. Then use `../inforegs/.venv/bin/python -B scripts/export-rmf.py ../inforegs` to read the same pinned Actions interface as `get_rmf_plan`. It walks every page of each profile and phase, verifies master URIs and counts and stores common control text once. Update the reviewed digest in `scripts/rmf.mjs`. The sibling project is only needed to refresh the exports.
 
 ## Verification and publishing
 

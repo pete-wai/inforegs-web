@@ -7,7 +7,7 @@ export async function loadActions(bundle) {
   const bytes = await readFile("data/routes/subactions.json");
   assert.equal(
     createHash("sha256").update(bytes).digest("hex"),
-    "9b07fe6ea7606529cd625307c3d2b42cc5b36eaaea3762cb3bb725a13d4a99b7",
+    "c9ed9275797bad75617b5a884cc37508d23e16adbb088abf615cc1df5c045805",
   );
   const data = JSON.parse(bytes);
   assert.equal(data.route_version, bundle.catalog.version);

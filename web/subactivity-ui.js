@@ -15,13 +15,7 @@ const kinds = {
   explicit: "Express duty",
   guidance: "Guidance",
   decision: "Decision",
-  method: "Method",
-  parameter: "Parameter",
-  statement_part: "Statement",
-  control_review: "Control review",
-  selected_control: "Selected control",
-  assessment: "Assessment",
-  objective: "Objective",
+  control_activity: "Control activity",
 };
 const stops = {
   $rescope:
@@ -49,18 +43,6 @@ function details(parent, label) {
 }
 function summaryText(n) {
   if (n.summary === n.title) return "";
-  if (n.kind === "parameter" && n.summary.startsWith("{")) {
-    const end = n.summary.lastIndexOf("}") + 1;
-    const selection = JSON.parse(n.summary.slice(0, end));
-    if (selection.choice)
-      return (
-        (selection["how-many"] === "one-or-more"
-          ? "Choose one or more of "
-          : "Choose from ") +
-        selection.choice.join(", ") +
-        n.summary.slice(end)
-      );
-  }
   if (n.summary.startsWith(n.title + " "))
     return n.summary.slice(n.title.length + 1);
   if (n.summary.startsWith(n.title + ". "))
@@ -68,7 +50,7 @@ function summaryText(n) {
   return n.summary;
 }
 function describe(parent, node, tree, after = false) {
-  const kind = after || node.transitions.select ? "Decision" : kinds[node.kind];
+  const kind = after ? "Decision" : kinds[node.kind];
   add(parent, "small", [kind, node.when].filter(Boolean).join(" · "), "kind");
   const summary = summaryText(node);
   if (summary) add(parent, "p", summary);
@@ -80,13 +62,22 @@ function describe(parent, node, tree, after = false) {
         (node.profiles.join(", ") || "None") +
         ". Confirm applicability separately.",
     );
-  if (node.methods) {
-    const box = details(parent, "Assessment options");
-    for (const method of node.methods) {
-      add(box, "strong", method.method);
-      add(box, "p", method.objects.join(" · ").replace(/\s*\n+\s*/g, ", "));
+  if (node.control_id) {
+    const links = add(parent, "div", null, "plan-links");
+    for (const phase of ["select", "implement", "assess", "monitor"]) {
+      add(
+        links,
+        "a",
+        phase[0].toUpperCase() +
+          phase.slice(1) +
+          " (" +
+          node.phase_counts[phase] +
+          ")",
+      ).href = "../rmf/" + phase + "/#" + node.control_id;
     }
   }
+  if (node.id === "tailor.catalog")
+    add(parent, "a", "Open the separate RMF plan →").href = "../rmf/";
   const source = tree.sources[node.origin.source];
   const meta = add(parent, "small");
   add(meta, "a", source.label + " ↗").href = source.url;
@@ -133,7 +124,7 @@ function controls(parent, tree, show) {
   status.setAttribute("role", "status");
   const hits = add(parent, "div", null, "control-hits");
   const all = [...tree.byId.values()].filter(
-    (n) => n.kind === "control_review",
+    (n) => n.kind === "control_activity",
   );
   input.oninput = () => {
     const query = input.value.trim().toLowerCase();
@@ -236,12 +227,7 @@ export function subactivities(route) {
             function show() {
               if (!box.open || box.childElementCount > 1) return;
               describe(box, child, tree);
-              if (child.kind === "control_review") {
-                const target = add(box, "div");
-                fill(target, stepId, detailPart(child.id), (library) =>
-                  children(target, child, library),
-                );
-              } else children(box, child, tree);
+              children(box, child, tree);
               basis(box, child, tree, step, route.actionVersion);
             }
             box.ontoggle = show;
@@ -251,12 +237,7 @@ export function subactivities(route) {
         }
         if (id === "tailor.catalog")
           controls(target, tree, (node) => {
-            const family = target.querySelector(
-              '[data-child="' + node.parent + '"]',
-            );
-            family.open = true;
-            family.ontoggle();
-            const item = family.querySelector('[data-child="' + node.id + '"]');
+            const item = target.querySelector('[data-child="' + node.id + '"]');
             item.open = true;
             item.querySelector("summary").focus();
             item.scrollIntoView({ block: "start" });

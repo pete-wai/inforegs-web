@@ -262,7 +262,7 @@ export const notes = {
     "prerequisite",
     "f200",
     "After categorization, before finalizing implementation plans",
-    "Select controls for the verified impact and privacy risks. Record who performs each one and how the assessor can test it. Resolve gaps in inherited protections.",
+    "Start with the approved impact level. Review privacy separately. Assign each control, check any inherited coverage and explain changes to the baseline.",
   ),
   workforce: note(
     "prerequisite",

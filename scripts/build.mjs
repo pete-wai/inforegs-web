@@ -1,3 +1,4 @@
+import { renderRMF } from "./rmf.mjs";
 import { cp, mkdir, readFile, rm, writeFile } from "node:fs/promises";
 import assert from "node:assert/strict";
 import { createHash } from "node:crypto";
@@ -69,7 +70,10 @@ for (const {
 }
 assert.equal(ids.size, Object.keys(notes).length);
 const actions = await loadActions(bundle);
-const pages = render(bundle, passages, actions);
+const pages = {
+  ...render(bundle, passages, actions),
+  ...(await renderRMF(bundle, actions)),
+};
 await rm("dist", { recursive: true, force: true });
 await mkdir("dist");
 await writeActions(actions);
@@ -81,21 +85,37 @@ for (const name of [
   "kit/motion",
   "kit/LICENSE",
   "guide.js",
+  "rmf.js",
   "subactions.js",
   "subactivity-ui.js",
   "journey.js",
 ]) {
   await cp(`web/${name}`, `dist/${name}`, { recursive: true });
 }
-const styleVersion = createHash("sha256")
-  .update(await readFile("dist/style.css"))
-  .digest("hex")
-  .slice(0, 12);
+// Keep the route loader and its imports on the same edition as the catalog.
+const hash = createHash("sha256");
+const scripts = [
+  "guide.js",
+  "subactivity-ui.js",
+  "subactions.js",
+  "journey.js",
+  "rmf.js",
+];
+for (const name of ["style.css", ...scripts])
+  hash.update(await readFile("dist/" + name));
+const version = hash.digest("hex").slice(0, 12);
+for (const name of ["guide.js", "subactivity-ui.js"]) {
+  const source = await readFile("web/" + name, "utf8");
+  await writeFile(
+    "dist/" + name,
+    source.replaceAll(/from "(\.\/[^"]+\.js)"/g, `from "$1?v=${version}"`),
+  );
+}
 for (const [route, html] of Object.entries(pages)) {
   await mkdir(`dist/${route}`, { recursive: true });
   await writeFile(
     `dist/${route}index.html`,
-    html.replace('style.css"', `style.css?v=${styleVersion}"`),
+    html.replaceAll(/(style\.css|guide\.js|rmf\.js)"/g, `$1?v=${version}"`),
   );
 }
 console.log(

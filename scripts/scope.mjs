@@ -4,27 +4,22 @@ const count = (n) => n.toLocaleString("en-US");
 const levelNames = [
   "Main activities",
   "Sub-activity groups",
-  "Tasks and control families",
-  "Checks and control reviews",
-  "Control tasks and assessments",
-  "Statements and objectives",
+  "Tasks and controls",
+  "Detailed checks",
 ];
 
 // Walk the actual hierarchy. A branch to another node is not a second copy of it.
 export function scopeFor(map, actions) {
   const levels = levelNames.map(() => 0);
   let catalog = 0;
-  function visit(id, level, inCatalog = false) {
+  function visit(id, level) {
     if (level >= levels.length)
       throw new Error("Unmapped activity level: " + id);
     levels[level]++;
-    if (inCatalog || id === "tailor.catalog") {
-      inCatalog = true;
-      catalog++;
-    }
+    if (actions.byId.get(id)?.control_id) catalog++;
     let total = 1;
     for (const child of actions.children.get(id) ?? [])
-      total += visit(child.id, level + 1, inCatalog);
+      total += visit(child.id, level + 1);
     return total;
   }
   const phases = map.outline.stages.map((stage) => ({
@@ -91,7 +86,7 @@ export function scopeSummary(scope) {
     <div><strong>${count(scope.total)}</strong> <span>total activities</span></div>
     <p>${count(scope.main)} main activities + ${count(scope.substeps)} substeps</p>
   </div>
-  <p class="scope-note">The <a href="#tailor">control catalog</a> accounts for ${count(scope.catalog)} entries. Totals include groups and alternative paths, so only a subset applies to any one system.</p>`;
+  <p class="scope-note">Includes <a href="#tailor">${count(scope.catalog)} Moderate controls and enhancements</a>, groups and alternative paths. Detailed <a href="../rmf/">RMF work</a> is counted separately.</p>`;
 }
 
 export function scopeDiagram(route, scope) {
@@ -109,10 +104,10 @@ export function scopeDiagram(route, scope) {
         (
           p,
           i,
-        ) => `<div class="scope-row ${p.total === largestPhase ? "most-phase" : ""} ${scope.levels[i] === largestLevel ? "most-level" : ""}" style="--order:${scope.phases.length - i}">
+        ) => `<div class="scope-row ${i >= scope.levels.length ? "phase-only" : ""} ${p.total === largestPhase ? "most-phase" : ""} ${scope.levels[i] === largestLevel ? "most-level" : ""}" style="--order:${scope.phases.length - i}">
       ${plate(route, i)}
       <a class="phase-count" href="#phase-${i + 1}"><span class="mono">0${i + 1}</span><span>${p.name}</span><strong>${count(p.total)}</strong></a>
-      <div class="level-count"><span class="mono">${i === 0 ? "Top" : "L" + i}</span><span>${levelNames[i]}</span><strong>${count(scope.levels[i])}</strong></div>
+      ${i < scope.levels.length ? `<div class="level-count"><span class="mono">${i === 0 ? "Top" : "L" + i}</span><span>${levelNames[i]}</span><strong>${count(scope.levels[i])}</strong></div>` : ""}
     </div>`,
       )
       .join("")}

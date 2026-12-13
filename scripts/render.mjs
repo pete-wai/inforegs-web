@@ -5,7 +5,7 @@ import { outcomes } from "../web/journey.js";
 
 const base = "https://pwai.dev/inforegs-web/";
 const arrow = '<span aria-hidden="true">→</span>';
-const escape = (value) =>
+export const escape = (value) =>
   String(value).replace(
     /[&<>"']/g,
     (char) =>
@@ -41,8 +41,9 @@ const scope = `Each route assumes a new public website that stores personally id
 const caveat =
   "Verify the proposed Moderate impact. Keep identifiable records restricted until a release decision supports disclosure.";
 
-function page(catalog, id, title, description, body) {
-  const root = id ? "../" : "./";
+export function page(catalog, id, title, description, body, footer) {
+  const root = id ? "../".repeat(id.split("/").length) : "./";
+  const rmf = id.split("/")[0] === "rmf";
   const nav = entries(
     models,
     (key, m) =>
@@ -63,17 +64,20 @@ function page(catalog, id, title, description, body) {
 <link rel="stylesheet" href="${root}style.css"><link rel="stylesheet" href="${root}kit/motion/motion.css">
 <script>document.documentElement.classList.add("m-enter");setTimeout(()=>document.documentElement.classList.add("m-enter-done"),700)</script>
 <script type="module" src="${root}kit/motion/motion.js"></script>
-${id ? '<script type="module" src="../guide.js"></script>' : ""}
+${rmf ? `<script type="module" src="${root}rmf.js"></script>` : id ? '<script type="module" src="../guide.js"></script>' : ""}
 </head><body>
 <header class="nav dark" id="top"><div class="wrap bar"><a class="skip" href="#main">Skip to content</a>
-${brand}<nav aria-label="Routes"><a href="${root}"${!id ? ' aria-current="page"' : ""}>All routes</a>${nav}</nav>
+${brand}<nav aria-label="Routes"><a href="${root}"${!id ? ' aria-current="page"' : ""}>All routes</a>${nav}<a href="${root}rmf/"${rmf ? ' aria-current="page"' : ""}>RMF</a></nav>
 <a class="edition" href="#coverage"><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M3 4h14v13H3zM3 8h14M6 2v4m8-4v4"/></svg>Reviewed ${date(catalog.reviewed)}</a></div></header>
 <main id="main" tabindex="-1">${body}</main>
 <footer class="closing dark" id="coverage"><div class="wrap">
-<div class="split"><div><h2>Scope and sources</h2><p>${scope} ${caveat}</p></div>
+${
+  footer ??
+  `<div class="split"><div><h2>Scope and sources</h2><p>${scope} ${caveat}</p></div>
 <div><p>Reviewed ${date(catalog.reviewed)}. ${escape(catalog.limits)}</p>
 <p>The guide suggests owners, evidence and review order. Check agency procedures and delegated authority. Cited passages illustrate specific provisions. This guide cannot authorize a system, permit disclosure or certify compliance.</p>
-<details><summary>Archive edition</summary><code>${catalog.version}</code></details></div></div>
+<details><summary>Archive edition</summary><code>${catalog.version}</code></details></div></div>`
+}
 <div class="bar">${brand}<a href="#top">Back to top ↑</a></div></div></footer>
 </body></html>`;
 }
@@ -100,6 +104,7 @@ function home(catalog, scopes) {
       <div class="card-base"><span>${data.step_count} main activities <b>·</b> ${data.sources} sources<br>${scopes[id].total.toLocaleString("en-US")} including substeps</span>${arrow}</div></a>`;
     })}</div>
   </div></section>
+  <section class="rmf-invite"><div class="wrap"><div><p class="eyebrow">Standalone system</p><h2>Risk Management Framework</h2><p>Follow one system through seven RMF phases. Compare security baselines, add Privacy and trace a control from selection through monitoring.</p></div><a href="rmf/" class="btn">Explore the RMF plan ${arrow}</a></div></section>
   <section><div class="wrap split explain"><div><h2>One service, three routes</h2>
     <p>Imagine a civilian agency launching a website that stores personal information. A public page might show statistics while signed-in users see their own records. Who runs the system changes how the agency protects those records.</p>
     <a href="agency/#release">See the public disclosure decision ${arrow}</a></div>
@@ -281,6 +286,16 @@ function subactivities(s, data) {
   </details>`;
 }
 
+const planLinks = {
+  govern: "prepare",
+  impact: "categorize",
+  minimum: "select",
+  tailor: "select",
+  build: "implement",
+  assessment: "assess",
+  authorize: "authorize",
+  monitor: "monitor",
+};
 function activity(maps, r, s, passages, actions) {
   const map = maps[r],
     n = notes[s.id],
@@ -299,6 +314,7 @@ function activity(maps, r, s, passages, actions) {
       <p>${escape(n.why)}</p>
       ${s.id === "pia" ? privacy : ""}
       ${s.id === "facility" || (s.id === "model" && r === "agency") ? '<p><a href="../cloud/#services">Review an external service under the cloud route →</a></p>' : ""}
+      ${planLinks[s.id] ? `<p class="plan-ref"><a href="../rmf/${planLinks[s.id]}/">RMF · ${planLinks[s.id][0].toUpperCase() + planLinks[s.id].slice(1)} ${arrow}</a> <small>Standalone example${s.id === "tailor" ? " · Each control appears once here. Review its settings, implementation and tests in the separate plan." : ""}</small></p>` : ""}
       ${subactivities(s, actions)}
       <details><summary>Implementation details</summary><p>${escape(s.action)}</p></details>
       <div class="step-tools"><button data-guide hidden>Walk through this activity</button><button data-copy hidden>Copy archive citation</button></div>
@@ -327,6 +343,7 @@ function route(bundle, id, passages, actions, scope) {
       {
         title: s.title,
         sets: actions.steps[key].sets,
+        plan: planLinks[key],
         owner: s.owner,
         timing: notes[key].when || s.timing,
         position: s.position,

@@ -6,8 +6,6 @@ export const choices = {
   no: "No",
   required: "Assessment required",
   out_of_scope: "Out of scope",
-  select: "Select control",
-  exclude_or_replace: "Exclude or replace",
   unknown: "Unknown",
   blocked: "Blocked",
 };
@@ -28,7 +26,7 @@ export function options(node, after = false) {
   if (after) return ["required", "out_of_scope", "unknown", "blocked"];
   if (t.enter) return ["enter", "blocked"];
   if (t.yes) return ["yes", "no", "unknown", "blocked"];
-  if (t.select) return ["select", "exclude_or_replace", "unknown", "blocked"];
+
   return ["done", "blocked"];
 }
 
@@ -77,17 +75,11 @@ export function back(review) {
   [review.id, review.after] = review.trail.pop();
 }
 
-export function part(node) {
-  if (!node.id.startsWith("tailor.catalog.")) return node.id.split(".")[0];
-  // Keep the families and searchable control titles together. Split the checks by family.
-  if (node.parent === "tailor.catalog" || node.kind === "control_review")
-    return "catalog";
-  return "catalog-" + node.id.split(".")[2];
-}
-
 export function detailPart(id) {
-  if (id === "tailor.catalog" || /^tailor\.catalog\.[a-z]+$/.test(id))
-    return "catalog";
-  if (id.startsWith("tailor.catalog.")) return "catalog-" + id.split(".")[2];
-  return id.split(".")[0];
+  return id === "tailor.catalog" || id.startsWith("tailor.catalog.")
+    ? "catalog"
+    : id.split(".")[0];
+}
+export function part(node) {
+  return node.control_id ? "catalog" : node.id.split(".")[0];
 }

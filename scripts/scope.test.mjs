@@ -21,7 +21,7 @@ for (const [id, map] of Object.entries(bundle.maps)) {
       const keys = Object.keys(map.steps);
       const levels = [
         keys.length,
-        ...[1, 2, 3, 4, 5].map((depth) =>
+        ...[1, 2, 3].map((depth) =>
           keys.reduce(
             (sum, k) => sum + (actions.steps[k].counts["level_" + depth] ?? 0),
             0,
@@ -55,11 +55,12 @@ for (const [id, map] of Object.entries(bundle.maps)) {
       );
       assert.ok(home.includes(formatted + " including substeps"));
       const catalog = actions.nodes.filter(
-        (n) => n.id === "tailor.catalog" || n.id.startsWith("tailor.catalog."),
+        (n) => n.kind === "control_activity",
       ).length;
       assert.ok(
         html.includes(
-          "accounts for " + catalog.toLocaleString("en-US") + " entries",
+          catalog.toLocaleString("en-US") +
+            " Moderate controls and enhancements",
         ),
       );
     },

@@ -161,21 +161,23 @@ test("contractor conflict and differing impact send work back for reassessment",
   assert.equal(tailor.stop, "$recategorize");
 });
 
-test("control selection and exclusion visit different tasks and return to the next control", () => {
-  const run = startReview("tailor.catalog.ac.ac-2.1");
+test("each control is a single master activity and unknown work stays open", () => {
+  const run = startReview("tailor.catalog");
   answer(run, "enter");
   assert.equal(reviewedCount(run), 0);
-  answer(run, "exclude_or_replace");
-  assert.ok(run.id.endsWith(".exception"));
-  answer(run, "done");
-  assert.equal(run.id, "tailor.catalog.ac.ac-2.2");
+  const controls = tree.children.get("tailor.catalog");
+  assert.equal(controls.length, 287);
+  for (const node of controls) {
+    assert.equal(run.id, node.id);
+    assert.ok(node.control_id && !tree.children.has(node.id));
+    answer(run, "blocked");
+    assert.equal(run.id, node.id);
+    answer(run, "done");
+  }
+  assert.equal(run.stop, "$return_step");
+  assert.equal(reviewedCount(run), 287);
   back(run);
-  back(run);
-  answer(run, "select");
-  const ids = until(run, "tailor.catalog.ac.ac-2.2");
-  assert.ok(!ids.some((k) => k.endsWith(".exception")));
-  for (const suffix of [".owner", ".implement", ".assess"])
-    assert.ok(ids.some((k) => k.endsWith(suffix)));
+  assert.equal(run.id, controls.at(-1).id);
 });
 
 test("reviews persist independently for offerings and resume after interruption without granting completion", () => {

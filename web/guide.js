@@ -183,6 +183,10 @@ function walkthrough(region, id) {
       !state.reviews[key].stop
     )
       element("p", "Answer · " + outcomes[record.answer], panel);
+    if (applicable && step.plan) {
+      element("a", "Standalone RMF plan · " + step.plan + " →", panel).href =
+        "../rmf/" + step.plan + "/";
+    }
     const reviewing = applicable && reviewPanel(panel, state, key, change);
     if (reviewing) {
       if (state.reviews[key].stop && step.transitions.blocked)
