@@ -1,82 +1,91 @@
-import { cp, mkdir, readdir, readFile, rm, writeFile } from "node:fs/promises";
-import path from "node:path";
+import { cp, mkdir, readFile, rm, writeFile } from "node:fs/promises";
+import assert from "node:assert/strict";
+import { createHash } from "node:crypto";
+import { models, phases, notes, labels } from "./editorial.mjs";
 import { render } from "./render.mjs";
 
-const root = process.cwd();
-const dataDir = path.join(root, "data");
-const dist = path.join(root, "dist");
-const kinds = new Set([
-  "Law",
-  "Policy",
-  "Standard",
-  "Guidance",
-  "Rule",
-  "Directive",
-]);
-const required = (value, name) => {
-  if (typeof value !== "string" || !value.trim())
-    throw new Error(`${name} must be a nonempty string`);
-};
-const files = (await readdir(dataDir))
-  .filter((name) => name.endsWith(".json"))
-  .sort();
-if (!files.length) throw new Error("No data/*.json files found");
-const activities = [];
-for (const file of files) {
-  const data = JSON.parse(await readFile(path.join(dataDir, file), "utf8"));
-  if (!Array.isArray(data)) throw new Error(`${file} must contain an array`);
-  activities.push(...data);
-}
+const raw = await readFile("data/routes/snapshot.json");
+const bundle = JSON.parse(raw);
+const passages = JSON.parse(await readFile("data/routes/passages.json"));
+const { catalog, maps } = bundle;
+assert.equal(catalog.schema, 1);
+assert.equal(
+  catalog.version,
+  "2f932ac475f85eeffae7644d70c7931de309df1d26753603ed6a03fc0549f988",
+);
+assert.equal(
+  createHash("sha256").update(raw).digest("hex"),
+  "9205d13c69b09d2a2012c42afe08028b432833c80ff815c5818970b2b48ba2eb",
+  "Review the export before changing editions",
+);
+
 const ids = new Set();
-for (const activity of activities) {
-  for (const field of ["id", "title", "action", "actor", "when", "scope"])
-    required(
-      activity[field],
-      `activity ${activity.id ?? "(unknown)"}.${field}`,
+for (const {
+  route_id: id,
+  step_count,
+  sources: count,
+  uri,
+} of catalog.routes) {
+  const { outline, steps, sources } = maps[id];
+  assert.equal(outline.route_id, id);
+  assert.equal(outline.version, catalog.version);
+  assert.equal(outline.stages.length, phases.length);
+  assert.equal(Object.keys(steps).length, step_count);
+  assert.equal(Object.keys(sources).length, count);
+  assert.deepEqual(
+    outline.steps.map((s) => s.id),
+    Object.keys(steps),
+  );
+  assert.deepEqual(
+    outline.stages.flatMap((s) => s.steps),
+    Object.keys(steps),
+  );
+  for (const key of models[id].highlights) assert.ok(steps[key]);
+  for (const [i, step] of Object.values(steps).entries()) {
+    ids.add(step.id);
+    const note = notes[step.id];
+    assert.ok(
+      note && labels[note.kind] && step.refs.includes(note.basis),
+      step.id,
     );
-  if (ids.has(activity.id))
-    throw new Error(`Duplicate activity id: ${activity.id}`);
-  ids.add(activity.id);
-  if (!Array.isArray(activity.steps) || !activity.steps.length)
-    throw new Error(`${activity.id} must have at least one step`);
-  for (const [index, step] of activity.steps.entries()) {
-    const context = `${activity.id}.steps[${index}]`;
-    for (const field of [
-      "doc",
-      "title",
-      "issuer",
-      "kind",
-      "date",
-      "locator",
-      "url",
-      "quote",
-      "relation",
-    ])
-      required(step[field], `${context}.${field}`);
-    if (!kinds.has(step.kind))
-      throw new Error(`${context}.kind is invalid: ${step.kind}`);
-    let url;
-    try {
-      url = new URL(step.url);
-    } catch {
-      throw new Error(`${context}.url is invalid`);
+    assert.equal(step.uri, `${uri}/steps/${step.id}`);
+    assert.equal(step.position, i + 1);
+    assert.deepEqual(step.transitions, outline.steps[i].transitions);
+    for (const target of Object.values(step.transitions))
+      assert.ok(steps[target] || outline.conventions[target]);
+    for (const key of step.refs)
+      assert.ok(sources[key].steps.includes(step.id));
+    for (const citation of step.citations) {
+      assert.equal(sources[citation.source].document_id, citation.document_id);
+      assert.ok(step.refs.includes(citation.source));
     }
-    if (url.protocol !== "https:" || !/(^|\.)(gov|mil)$/.test(url.hostname))
-      throw new Error(
-        `${context}.url must be an official HTTPS .gov or .mil URL`,
-      );
+  }
+  for (const source of Object.values(sources)) {
+    assert.equal(new URL(source.url).protocol, "https:");
+    for (const key of source.steps)
+      assert.ok(steps[key].refs.includes(source.key));
   }
 }
-if (!activities.length) throw new Error("No activities found");
-await rm(dist, { recursive: true, force: true });
-await mkdir(dist, { recursive: true });
-await cp(path.join(root, "web"), dist, { recursive: true });
-const json = JSON.stringify(
-  activities.filter((activity) => activity.status !== "unverified"),
-);
-await writeFile(path.join(dist, "data.json"), `${json}\n`);
-
-await render(dist, activities);
+assert.equal(ids.size, Object.keys(notes).length);
+const pages = render(bundle, passages);
+await rm("dist", { recursive: true, force: true });
+await mkdir("dist");
+for (const name of [
+  "fonts",
+  "icon.svg",
+  "share.jpg",
+  "style.css",
+  "kit/motion",
+  "kit/LICENSE",
+  "guide.js",
+  "journey.js",
+]) {
+  await cp(`web/${name}`, `dist/${name}`, { recursive: true });
+}
+for (const [route, html] of Object.entries(pages)) {
+  await mkdir(`dist/${route}`, { recursive: true });
+  await writeFile(`dist/${route}index.html`, html);
+}
 console.log(
-  `Built ${activities.length} activities from ${files.length} data files.`,
+  `Built ${catalog.routes.length} routes from ${ids.size} decisions reviewed ${catalog.reviewed}.`,
 );

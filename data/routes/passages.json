@@ -1,0 +1,287 @@
+{
+  "421c3b69321fae2515ecc1712b62fe85f52aedab89e9752b14d32a1f540814ba": {
+    "start": 2864,
+    "document_id": "3e6ff904285df76749ea2bd24a6fd2f8b89c788ea7f9935f2873c6f560c2901b",
+    "text": "id=\"a-1-A-i\"></a>(i)  information collected or maintained by or on behalf of the agency; and\n\n<a id=\"a-1-A-ii\"></a>(ii)  information systems used or operated by an agency or by a contractor of an agency or other organization on behalf of an agency;\n\n<a id=\"a-1-B\"></a>(B)  complying with the requirements of this subchapter, subchapter III of chapter 13 of title 41, and related policies, procedures, standards, and guidelines, including⁠—"
+  },
+  "6489f6be55607a23c18c15585aa86d5127c21024b6f86c0193b7dc1f0c404ecd": {
+    "start": 4354,
+    "document_id": "7e098bd1ca816ee782b71a64e4b933bb2de1c0ff67679e0c694cfbc576f608ae",
+    "text": "community” has the meaning given that term in section 3(4) of the National Security Act of 1947 ([50 U.S.C. 3003](../../t50/s3003/)(4)).\n\n<a id=\"b-6-A\"></a>(6) (A)  The term “national security system” means any information system (including any telecommunications system) used or operated by an agency or by a contractor of an agency, or other organization on behalf of an agency⁠—\n\n<a id=\"b-6-A-i\"></a>(i)  the function, operation,"
+  },
+  "ab02955cc5febf27735e8537509eaecb9ed2dc5d387a5f136a5aeac45b8f7d84": {
+    "start": 5290,
+    "document_id": "2bc9d6a4aff49a68900533eaf4f018ec26380e2b46c1173cdfcf91f780061849",
+    "text": "information, after giving timely notice to the public and the Congress regarding the need for such waiver.\n\n<a id=\"c-1\"></a>(c) *<a id=\"fnref-fn002035\"></a>[1](#fn002035) Inventory of Major Information Systems.⁠—*(1)  The head of each agency shall develop and maintain an inventory of major information systems (including major national security systems) operated by or under the control of such agency.\n\n<a id=\"c-2\"></a>(2)  The identification"
+  },
+  "92da6277429dba35c1310baffe9562474972310866b741898c3efea9f52ac4bd": {
+    "start": 493,
+    "document_id": "73d19f05f71e30f378050f178aa3943c38790bbae56c07f2b5708c5a1a90242f",
+    "text": "system, the potential impact values assigned to the respective security objectives\n(confidentiality, integrity, availability) shall be the highest values (i.e., high water mark) from among\nthose security categories that have been determined for each type of information resident on the\ninformation system.5\n\nThe generalized format for expressing the security category, SC, of an information system is:\n\n   "
+  },
+  "c285a282f76eff95e93d91b7acaad6ab38a85c764c14d66d2ec6395fa26ade3d": {
+    "start": 2647,
+    "document_id": "107a9b9cdc8eccf37386aec28bbaf2dfaef5cfece17151ceabc3960423243a57",
+    "text": "baseline are satisfied.\n\n     -   For moderate-impact information systems, organizations must, as a minimum, employ\n        appropriately tailored security controls from the moderate baseline of security controls\n        defined in NIST Special Publication 800-53 and must ensure that the minimum assurance\n        requirements associated with the moderate baseline are satisfied.\n\n     -   For high-impact information systems,"
+  },
+  "0896c321aa1557da79a6708c82fc0e93ac0b58b6624f0cd198359ed07f890404": {
+    "start": 1964,
+    "document_id": "f1a2e73a1063eab7d83da2a3bfa810f3aaebc9a6ef8e9d264ffc57ccd02152e6",
+    "text": "comprehensive privacy program that ensures compliance with applicable privacy requirements, develops and evaluates privacy policy, and manages privacy risks; 24\n- b) Designate an SAOP who has agency-wide responsibility and accountability for developing, implementing, and maintaining an agency-wide privacy program to\n\n23 Although this section includes requirements for protecting Federal information resources, this"
+  },
+  "53bab154958a52747321c3f35ca6aa2d5faf3f31266501b9f6aa269f84860a15": {
+    "start": 16979,
+    "document_id": "aa25a890f9861f55893e70b37986f8295f2913cdd281b5bd02732389004155f5",
+    "text": "Requirements.⁠—*Each agency that maintains a system of rec­ords shall⁠—\n\n<a id=\"e-1\"></a>(1)  maintain in its records only such information about an individual as is relevant and necessary to accomplish a purpose of the agency required to be accomplished by statute or by executive order of the President;\n\n<a id=\"e-2\"></a>(2)  collect information to the greatest extent practicable directly from the subject individual"
+  },
+  "e20ed042ea878ff4188fe735ff43f87ac2bd2d6a5d2fbdac74e3d952d75a48e5": {
+    "start": 78881,
+    "document_id": "9e5ee08ff27e3dbd927e2115e580ce32f088d56af6778bf6f05129d79ca21a47",
+    "text": "agencies.--\n                    (A) In general.--An agency shall take actions \n                described under subparagraph (B) before--\n                          (i) developing or procuring information \n                      technology that collects, maintains, or \n                      disseminates information that is in an \n                      identifiable form; or\n                          (ii) initiating a new"
+  },
+  "669ebe6d1c78cab7825c2eacbcbc3eddbdc8bcf6721068b3bc905aef83a185be": {
+    "start": 3701,
+    "document_id": "aa25a890f9861f55893e70b37986f8295f2913cdd281b5bd02732389004155f5",
+    "text": "print or a photograph;\n\n<a id=\"a-5\"></a>(5)  the term “system of records” means a group of any records under the control of any agency from which information is retrieved by the name of the individual or by some identifying number, symbol, or other identifying particular assigned to the individual;\n\n<a id=\"a-6\"></a>(6)  the term “statistical record” means a record in a system of records maintained for statistical"
+  },
+  "62c63ae3a4a1d131b31c1383a36dd88ac764c53b6479f70aadb7762679a912a7": {
+    "start": 1665,
+    "document_id": "a191cc8798155f26c2c02e08c150a6aeafd4622b373bb7a02493ff8faf9ac3b0",
+    "text": "New or Modified System of Records. Agencies shall report to OMB\n     and Congress any proposal to establish or significantly modify a system of records at least 30\n     days prior to the submission of the notice to the Federal Register for publication. OMB will\n     have 30 days to review the proposal and provide any comments to the agency. The 30-day\n     review period is separate from – and may not run concurrently with –"
+  },
+  "be2ce3b3194383f11b62d9b413eb4af5495186be0c3a7467bfc60e161de3e62d": {
+    "start": 300,
+    "document_id": "a191cc8798155f26c2c02e08c150a6aeafd4622b373bb7a02493ff8faf9ac3b0",
+    "text": "comment and for the agency to review those comments.54 In all cases, the Privacy Act\n      requires agencies to publish any new or modified routine use at least 30 days before the\n      effective date of the routine use.55 An agency shall not disclose any records pursuant to a\n    new or modified routine use until after the 30-day comment period has ended and the agency\n     has considered any comments from the public and determined"
+  },
+  "3a5d7329a3ce3167bd92e8358ec6d2c16b4799b6e1de675bb375a69c705f9ad1": {
+    "start": 14450,
+    "document_id": "aa25a890f9861f55893e70b37986f8295f2913cdd281b5bd02732389004155f5",
+    "text": "furnish a written statement authorizing discussion of that individual’s record in the accompanying person’s presence;\n\n<a id=\"d-2\"></a>(2)  permit the individual to request amendment of a record pertaining to him and⁠—\n\n<a id=\"d-2-A\"></a>(A)  not later than 10 days (excluding Saturdays, Sundays, and legal public holidays) after the date of receipt of such request, acknowledge in writing such receipt; and\n\n<a id=\"d-2-B\"></a>(B)"
+  },
+  "c8c72c0c1e55878bfd4c0df5555ba90603557f75bd5bd11769b2c792767190d4": {
+    "start": 37187,
+    "document_id": "aa25a890f9861f55893e70b37986f8295f2913cdd281b5bd02732389004155f5",
+    "text": "authorized by law. This provision shall not be construed to require the withholding of names and addresses otherwise permitted to be made public.\n\n<a id=\"o-1\"></a>(o)  *Matching Agreements.⁠—*(1)  No record which is contained in a system of records may be disclosed to a recipient agency or non-Federal agency for use in a computer matching program except pursuant to a written agreement between the source agency and the"
+  },
+  "74faf36d64a104aee7c9e9dabcc9fed1d92797b513ef87e5f33ec78f93955608": {
+    "start": 2669,
+    "document_id": "6a961e38f41ef64768523a033669e5a25975a70f738562729d22cf6ec6bb0281",
+    "text": "public of information by or for an agency by means of identical questions posed to, or identical reporting, recordkeeping, or disclosure requirements imposed on, ten or more persons, whether such collection of information is mandatory, voluntary, or required to obtain or retain a benefit. “Collection of information” includes any requirement or request for persons to obtain, maintain, retain, report, or publicly"
+  },
+  "4ef48db202e2e73e71c6c80d573c81e60f4af72150b2346484057c7039aadd23": {
+    "start": 595,
+    "document_id": "3c595476a48f2b16cec4aacc6d5e78588dafa7ddf4d4c56a5c6bbb2641a1e930",
+    "text": "systems are also sufficient for safeguarding CUI in accordance with the organization's management and acceptance of risk.\n\n(3) Agencies may increase CUI Basic's confidentiality impact level above moderate only internally, or by means of agreements with agencies or non-executive branch entities (including agreements for the operation of an information system on behalf of the agencies). Agencies may not otherwise require controls for"
+  },
+  "e6e6d3ff6efe6efc2e0d8e39820c246d23384ac110582d8eceb3dec5c3f276a3": {
+    "start": 0,
+    "document_id": "3dc8b9bebbe56753206429657cbac24ff32bfd64c75356ba276af38a1032b628",
+    "text": "<a id=\"170-3\"></a>\n##### § 170.3 Applicability.\n\n(a) The requirements of this part apply to:\n\n(1) All DoD contract and subcontract awardees that will process, store, or transmit information, in performance of the DoD contract, that meets the standards for FCI or CUI on contractor information systems; and,\n\n(2) Private-sector businesses or other"
+  },
+  "c24126171129e3cb9d0cd2ef9bfbbb6114092102ac14d934d7278b85db72e0c0": {
+    "start": 9584,
+    "document_id": "aa25a890f9861f55893e70b37986f8295f2913cdd281b5bd02732389004155f5",
+    "text": "retirement benefits under any retirement program of the Government of the United States (including survivor benefits).\n\n<a id=\"b\"></a>(b)  *Conditions of Disclosure.⁠—*No agency shall disclose any record which is contained in a system of records by any means of communication to any person, or to another agency, except pursuant to a written request by, or with the prior written consent of, the individual to whom the record"
+  },
+  "80beef9b96396bd633d4d93c0cab015a4dfd698c58b66bf8cd6b37e9838e4ca5": {
+    "start": 175,
+    "document_id": "fc63bcd61715d0181dd8e85998b1e6201ae3515fc6626102101cab1841e11ec6",
+    "text": "_________________________________________________________________________________________________\n\n                            Related Controls: None.\n                         References: [OMB A-130], [SP 800-150], [IR 8062].\n\n             AC-22  PUBLICLY ACCESSIBLE CONTENT\n                          Control:\n                             a.  Designate individuals authorized to make information publicly accessible;\n                            b.  Train authorized individuals to ensure that publicly accessible"
+  },
+  "e86a92a02c8449cb31c611fac659ca170b230654581e01c2884cdcd4c3e30879": {
+    "start": 0,
+    "document_id": "c48cb900a569b8c5d9e8f9b38ee6c6040ae9616f705fdb0b5370a23f00a9305b",
+    "text": "<a id=\"1236-10\"></a>\n##### § 1236.10 What records management controls must agencies establish for records in electronic information systems?\n\nThe following types of records management controls are needed to ensure that Federal records in electronic information systems can provide adequate and proper"
+  },
+  "57b43dc76337480509c4b3cbf60d9f6aed5457556f9f8111d0fe8b7a76d00c5a": {
+    "start": 230,
+    "document_id": "7b0c1a9fdfc67218b8ba2098f448c100c27070db91736b3c87fed63bfa21d418",
+    "text": "applications, and services) that\ncan be rapidly provisioned and released with minimal management effort or service provider interaction.\nThis cloud model is composed of five essential characteristics, three service models, and four deployment\nmodels.\n\nEssential Characteristics:\n\n      On-demand self-service. A consumer can unilaterally provision computing capabilities, such as\n                server time and network storage, as"
+  },
+  "22b189c57801fa605b0dc71d6fbed6e071de93343dc87f655dc8eaa94a68fa47": {
+    "start": 801,
+    "document_id": "f1a2e73a1063eab7d83da2a3bfa810f3aaebc9a6ef8e9d264ffc57ccd02152e6",
+    "text": "individuals, other organizations, and the Nation based on the implementation of an agreed-upon set of security and privacy controls. Authorization also applies to common controls inherited by agency information systems.\n- 7) 'Authorization boundary' means all components of an information system to be authorized for operation by an authorizing official. This excludes separately authorized systems to which the information"
+  },
+  "e3affddd121886006f61043571c411fa403a1dbe13c451a71477f6d2df0ea9ca": {
+    "start": 1118,
+    "document_id": "9da251254239f6e46dbc8788ee26ab3c6bbba2fbd102df9744197c771a1d3a95",
+    "text": "management software certified by the Joint Financial Management Improvement Program.\n\n(c) In acquiring information technology, agencies shall include the appropriate information technology security policies and requirements, including use of common security configurations available from the National Institute of Standards and Technology's Web site at *http://checklists.nist.gov.* Agency contracting officers should consult with the requiring"
+  },
+  "ddb3bfcc3c47f1dc24f0595dd048d9cdb29946842d87699812a91ce7f6b5d9c7": {
+    "start": 1253,
+    "document_id": "6797a48c927c6452104c9352e258e4f3faec87c8d041fe0f45d93db57b8cea9c",
+    "text": "dissemination, or disposition of information (44 U.S.C. 3502).\n\n*Safeguarding* means measures or controls that are prescribed to protect information systems.\n\n(b) *Safeguarding requirements and procedures.* (1) The Contractor shall apply the following basic safeguarding requirements and procedures to protect covered contractor information systems. Requirements and procedures for basic safeguarding of covered contractor information"
+  },
+  "d8fc3121dfbd947b23cf6a2fe6bf49f94653fd7e7f0d8a9c8139f723857e92ed": {
+    "start": 1148,
+    "document_id": "8a9dae903c2e4924d7b67c246faa32757d15f9731abb85922fad63f9ea0e02fa",
+    "text": "tailored following the process described in Section 2.4 to further facilitate the\n            management of security and privacy risk specific to the organization. The tailoring process can\n             be guided and informed by many factors, including organizational mission and business needs,\nThis            stakeholder protection needs, and assessments of risk. The combination of control baseline\n                selection and control tailoring"
+  },
+  "70ddc339d4725645360343974d878142994025e88a917671859ca24388e6f0d5": {
+    "start": 1632,
+    "document_id": "62566e9492063e046d8b27bf16a2a48aaaee0864c6ccaa94f2c6270056a412ed",
+    "text": "memorandum align with CISA’s five pillars:\n\n    1.  Identity: Agency staff use enterprise-managed identities to access the applications they\n       use in their work. Phishing-resistant MFA protects those personnel from sophisticated\n       online attacks.\n    2.  Devices: The Federal Government has a complete inventory of every device it operates\n      and authorizes for Government use, and can prevent, detect, and respond to"
+  },
+  "514791050a173b195208287215c725c77ae0f1d7fcd6f285b64bad9f11a628e3": {
+    "start": 1988,
+    "document_id": "bc9453321b5ddac02eb0c66323ac6b778b15233d0095efc8a4ab1c6a3eca36bb",
+    "text": "leading technologies and security practices to\nprevent and respond to emerging threats.\n\n      A. Use of Login.gov for Authentication\n\n     As required by law, agencies must offer Login.gov, the single sign-on identity platform\ndeveloped by the Administrator of General Services, as a sign-on option for all in-scope public-\nfacing websites, as described above.6 In scenarios where an agency provides a service both to\nindividuals"
+  },
+  "45174d7c46eec46c5d6150068c6e21effbfcda451bc319aed3b5687ed6399386": {
+    "start": 1509,
+    "document_id": "62566e9492063e046d8b27bf16a2a48aaaee0864c6ccaa94f2c6270056a412ed",
+    "text": "security posture of those devices is taken into account when granting access to\n        internal resources.\n   •  Agency systems are isolated from each other, and the network traffic flowing between\n      and within them is reliably encrypted.\n   •   Enterprise applications are tested internally and externally, and can be made available to\n        staff securely over the internet.\n   •  Federal security teams and data teams work"
+  },
+  "78327ce42e80201084f3c0867fb78934a02eea0a65354f4495bc56b5e0641c77": {
+    "start": 211,
+    "document_id": "515af70472d3a4a2107c61a1bc5f8014523d99feab9b2cf92a95e4bcc790da2c",
+    "text": "some cases maintain interoperability. Agencies may choose to\nimplement hybrid architectures based on their own risk assessments and technical requirements.\n\n4.   THE ROLE OF TLS 1.3 IN PQC MIGRATION\n\n       Consistent with Executive Order 14306, agencies must support Transport Layer Security\n(TLS) protocol version 1.3 or a successor version as soon as practicable, but not later than\nJanuary 2, 2030. TLS 1.3 is"
+  },
+  "f770592f094a1f2fcec330a1685fbfa5bf182b0dfb19f310d33bb514eaaa0dca": {
+    "start": 1361,
+    "document_id": "54d5132e19ab394b20fad0fbec57a945320a7cda1918f499fb594ad9af2167ab",
+    "text": "threats posed by insecure hardware. Accordingly, OMB Memoranda\nM-22-18 and M-23-16, a companion policy, are hereby rescinded.\n\nAgencies shall continue to maintain a complete inventory of software and hardware and\ndevelop software and hardware assurance policies and processes that match their risk\ndeterminations and mission needs. Agencies may choose to use the government-wide secure\nsoftware development resources developed under M-22-18,"
+  },
+  "6df9bfadfd18d2158f40c15d72425aa714b1a106f6160640f1eb0f5bf0b53d38": {
+    "start": 563,
+    "document_id": "fe840641ae1274d4162744c6d7244ac40a3885ccde4f40d15e1dc60f7d588088",
+    "text": "tools are limited and can only detect some\n        accessibility issues, agencies should incorporate manual testing of websites and digital\n       services to cover all accessibility requirements.\n   •  Conduct inclusive research: Agencies should incorporate the needs of individuals with\n        disabilities into the design and development of websites and digital services, and should\n       include individuals with disabilities"
+  },
+  "17d6d804dacf489fa88f3357044e9487413d081ecf2b5489fdc1683cf58f037f": {
+    "start": 4883,
+    "document_id": "887a39d406a4ea16579e9579c668ee6d583d9c81230886f817c088855ded10c3",
+    "text": "option.\n\n                Sec. 3. Definition. The term ``covered services'' means \n                public-facing Federal services that serve more than \n                100,000 users in a 12-month period and can be accessed \n                or applied for online. The term excludes tax filing \n                services provided by the Internal Revenue Service and \n                services provided by the Department"
+  },
+  "f25f6d876e534eaaf9e3602c6994d3e5c945acc0c606150a1a58e9caf80c63d2": {
+    "start": 0,
+    "document_id": "8495b2e66cccdb47e178ef4af71e76e5408791c1cc211d01c987b89734f1ac78",
+    "text": "```text\n        Appendix B: Minimum Logging Baseline Requirements and Objectives\n\n\n1.     Retained logs must be actively searchable6 for a minimum of 6 months after creation to\n       support continuous event monitoring (CEM). They must be retrievable7 for a year after\n       creation to support threat-hunting, investigation, response, and forensics (THIRF). (Note"
+  },
+  "9c2323068c49f316cbbf067397bbeef4c4b7312d372d4620f6fd07dc0e54d0a4": {
+    "start": 11818,
+    "document_id": "3e6ff904285df76749ea2bd24a6fd2f8b89c788ea7f9935f2873c6f560c2901b",
+    "text": "system;\n\n<a id=\"b-7-C-iii-III\"></a>(III)  for a major incident, the committees of Congress described in subsection (c)(1)⁠—\n\n<a id=\"b-7-C-iii-III-aa\"></a>(aa)  not later than 7 days after the date on which there is a reasonable basis to conclude that the major incident has occurred; and\n\n<a id=\"b-7-C-iii-III-bb\"></a>(bb)  after the initial notification under item (aa), within a reasonable period of time after additional information relating to the incident is discovered, including the summary required under subsection (c)(1)(A)(i); and\n\n<a id=\"b-7-C-iii-IV\"></a>(IV)  any other agency or office, in accordance with law or as directed by the President; and\n\n<a id=\"b-8\"></a>(8)  plans and procedures to ensure continuity of operations for information systems that support the operations and assets of the agency.\n\n(c)  *Agency Reporting.⁠—*\n\n(1)  *Annual report.⁠—*"
+  },
+  "8bbf093f17ee0e24cd9e8db0187a4e9f50cfe467d5a526251fdaa017acb90574": {
+    "start": 14013,
+    "document_id": "c366137c25cf885e39ba13a6915e4fc0972ecc93110049f17a5253bc3726600b",
+    "text": "April 3, 2023**, all FCEB agencies are required to take the following actions on all federal information systems in scope of this directive:\n   1. Perform automated asset discovery every 7 days. While many methods and technologies can be used to accomplish this task, at minimum this discovery must cover the entire IPv4 space used by the agency.\n   2. Initiate vulnerability enumeration across all discovered assets, including"
+  },
+  "46e4eeb91c3b8761a624df24c1511a210e7986c0ca2a25486b3aad1e22efff4d": {
+    "start": 18298,
+    "document_id": "8089b7c9212d69556276a9911f7c3b0b5b76cbb854233d7a4be0bc8875e54509",
+    "text": "Catalog. As required by Required Action 1, agencies will provide a copy of their updated vulnerability management policies and procedures if requested by CISA.\n\n### **Phase III – Within 180 days of issuance:**"
+  },
+  "c2f2984d73b4e6d97a327a2878884a65a1b36e5e02b6176b703e58e6f2d19dea": {
+    "start": 1006,
+    "document_id": "f1a2e73a1063eab7d83da2a3bfa810f3aaebc9a6ef8e9d264ffc57ccd02152e6",
+    "text": "provide cost-effective security and privacy capabilities that can be inherited by multiple agency information systems or programs; 82\n- 13) Conduct and document assessments of all selected and implemented security and privacy controls to determine whether security and privacy controls are implemented correctly, operating as intended, and sufficient to ensure compliance with applicable requirements and to manage security and privacy"
+  },
+  "545b99c3c735b5002b9cdd08bca6eb10b3033c45fa4a86c6f2a4dc8653d1b5c7": {
+    "start": 506,
+    "document_id": "f1a2e73a1063eab7d83da2a3bfa810f3aaebc9a6ef8e9d264ffc57ccd02152e6",
+    "text": "controls based on a determination of, and explicit acceptance of, the risk to agency operations and assets, individuals, other organizations, and the Nation, and prior to operational status;\n- 3) Transition information systems and common controls to an ongoing authorization process when eligible for such a process and with the formal approval of the respective authorizing officials;\n- 4) Reauthorize information systems and common controls as needed, on a time- or event-driven basis in accordance with agency risk tolerance;\n- 5) Develop and maintain an ISCM strategy to address information security risks and requirements across the organizational risk management tiers; 84\n- 6)"
+  },
+  "4193e790219a815e96d505815388188fa6f37782ab923b2342c0bf5373b11fee": {
+    "start": 1916,
+    "document_id": "f1a2e73a1063eab7d83da2a3bfa810f3aaebc9a6ef8e9d264ffc57ccd02152e6",
+    "text": "- 38) 'Information security continuous monitoring program' means the compendium of methods, tools, and techniques necessary to implement the agency information continuous monitoring strategy in a way that is sufficient to inform risk-based decisions and maintain operations within established risk tolerances. The program includes determining monitoring metrics, establishing monitoring frequencies, and developing a monitoring architecture."
+  },
+  "f60b56244a345b275b9ee6796ae85788b9a1dd4a08a8ab7094ec5436b1817ad6": {
+    "start": 2442,
+    "document_id": "28a6fb5a33482fb8d69b803c4991a305b4c2fc7bcc0590cabe99142e9ccc4a40",
+    "text": "civilian, Executive Branch agency is potentially compromised, to the\nNCCIC/US-CERT with the required data elements, as well as any other available information, within one\nhour of being identified by the agency’s top-level Computer Security Incident Response Team (CSIRT),\nSecurity Operations Center (SOC), or information technology department. In some cases, it may not be\nfeasible to have complete and validated information for"
+  },
+  "cc7453a710dc8e21a02723af7cfaef34e29562d5fbe4c84842b8af14a5209aec": {
+    "start": 10041,
+    "document_id": "3e6ff904285df76749ea2bd24a6fd2f8b89c788ea7f9935f2873c6f560c2901b",
+    "text": "testing and evaluation of the effectiveness of information security policies, procedures, and practices, to be performed with a frequency depending on risk, but no less than annually, of which such testing⁠—\n\n<a id=\"b-5-A\"></a>(A)  shall include testing of management, operational, and technical controls of every information system identified in the inventory required under section 3505(c); <a id=\"fnref-fn002040\"></a>[1](#fn002040)"
+  },
+  "8cc0e3f27c0d06b01eba26d96b1eba95105e09240be099f99e0e380ebecaa550": {
+    "start": 2186,
+    "document_id": "f2c24e8b640a2ae3c64e6278fa5aa39e72b9d8c76d7ae7a0c383bf0da654463c",
+    "text": "Notes](#editorialNotes-note)[Prior Provisions](#priorProvisions-note)[Amendments](#amendments-note)\n\n### §3555. Annual independent evaluation\n\n<a id=\"a-1\"></a>(a)  *In General.⁠—*(1)  Each year each agency shall have performed an independent evaluation of the information security program and practices of that agency to determine the effectiveness of such program and practices.\n\n<a id=\"a-2\"></a>(2)  Each evaluation under this section shall include⁠—\n\n<a"
+  },
+  "e2b5f08474f05d959f580031582ad66d917393c8228efb247a7b1cb77e55ae60": {
+    "start": 2157,
+    "document_id": "518be366c5d512bef9275a986d82ddff9b7ccb781d42ed55a19dc0219dffdc63",
+    "text": "Notes](#historicalAndRevision-note)\n\n### §3314. Procedures for disposal of records exclusive\n\nThe procedures prescribed by this chapter are exclusive, and records of the United States Government may not be alienated or destroyed except under this chapter.\n\n<a id=\"sourcecredit\"></a>( Pub. L. 90-620 , Oct. 22, 1968 , [82 Stat. 1302](/statviewer.html?volume=82&page=1302) .)\n\n<a id=\"historicalAndRevision-note\"></a>\n\n#### Historical and Revision Notes\n\nBased on"
+  },
+  "6ec5f452e1aa28fcb98256274bc1c48c27d1dcdf91c5cc2752e25f83282cd392": {
+    "start": 121,
+    "document_id": "fc63bcd61715d0181dd8e85998b1e6201ae3515fc6626102101cab1841e11ec6",
+    "text": "INFORMATION SYSTEMS AND ORGANIZATIONS\n                _________________________________________________________________________________________________\n\n              PE-2   PHYSICAL ACCESS AUTHORIZATIONS\n                          Control:\n                             a.  Develop, approve, and maintain a list of individuals with authorized access to the facility\n                        where the system resides;\n                   "
+  },
+  "2b9436bca6d4f47f28b98bfd623562b193894772ee73cdcdfc5ada501a0d179d": {
+    "start": 0,
+    "document_id": "8929152f98e500391729ab44362553fc95d9b983f2ae4ab87bcb006cf57edb8a",
+    "text": "<a id=\"7-104\"></a>\n##### 7.104 General procedures.\n\n(a) Acquisition planning should begin as soon as the agency need is identified, preferably well in advance of the fiscal year in which contract award or order placement is necessary. In developing the plan, the planner shall form a team consisting of all those who will"
+  },
+  "c4a23f89fcba6a56658225460f5643fdcac326c29bc9af5ba6d687bbfdfb6ca7": {
+    "start": 0,
+    "document_id": "17a965ab030709a2da06591c268ba10a258962ed9dea15b4b0a038e913bf950a",
+    "text": "<a id=\"24-102\"></a>\n##### 24.102 General.\n\n(a) The Act requires that when an agency contracts for the design, development, or operation of a system of records on individuals on behalf of the agency to accomplish an agency function the agency must apply the requirements of the Act to the contractor and its employees working on the contract.\n\n(b) An agency officer or"
+  },
+  "d22af2ffef112bf204ae9597d1b6797f4449aa29a7eb8aac5ccac7bb1721d194": {
+    "start": 424,
+    "document_id": "f71ff9aa61ddf7b936f65ffa5f51b73f7730254c2dbda76a267c27c5e6070209",
+    "text": "Budget (OMB) guidance M-05-24, and Federal Information Processing Standards Publication (FIPS PUB) Number 201.\n\n(b) The Contractor shall account for all forms of Government-provided identification issued to the Contractor employees in connection with performance under this contract. The Contractor shall return such identification to the issuing agency at the earliest of any of the following, unless otherwise determined by the"
+  },
+  "3d95b7efe23c5bb318ad6bffe08a23455f1bdfca2dc98faa9115265a86cfbc1a": {
+    "start": 477,
+    "document_id": "0d471f623ef3113e2ab9d9b4f6d7c380130d04e8fa311536a62b6cc6f02aaa3d",
+    "text": "to carry out a program of inspection to safeguard against threats and hazards to the security, integrity, and confidentiality of Government data, the Contractor shall afford the Government access to the Contractor's facilities, installations, technical capabilities, operations, documentation, records, and databases.\n\n(c) If new or unanticipated threats or hazards are discovered by either the Government or the Contractor, or"
+  },
+  "8e366d5d835a34fe4a9caaab6056ed0a65c5defb4766709220361aab01c0c306": {
+    "start": 7812,
+    "document_id": "3e6ff904285df76749ea2bd24a6fd2f8b89c788ea7f9935f2873c6f560c2901b",
+    "text": "security program to provide information security for the information and information systems that support the operations and assets of the agency, including those provided or managed by another agency, contractor, or other source, that includes⁠—"
+  },
+  "5724f86fe8b19ecdc99d325932cbc2298703c010b6bc8e48006bfd99d63d739e": {
+    "start": 95,
+    "document_id": "73490a61477a57df9d536ad734c2cb312727172bb210c2712664d312ac6ce3ae",
+    "text": "statement or a statement of objectives (see 37.602).\n\n(b) Performance-based contracts for services shall include—\n\n(1) A performance work statement (PWS);\n\n(2) Measurable performance standards (*i.e.*, in terms of quality, timeliness, quantity, etc.) and the method of assessing contractor performance against performance standards; and\n\n(3) Performance incentives where appropriate. When used, the performance incentives shall"
+  },
+  "5079df56402a3a065c983c55b257e35eb552eeb1ca3ea57cfa24f11707c3b15b": {
+    "start": 701,
+    "document_id": "c48cb900a569b8c5d9e8f9b38ee6c6040ae9616f705fdb0b5370a23f00a9305b",
+    "text": "records and their associated metadata to new storage media or formats in order to avoid loss due to media decay or technology obsolescence. (See § 1236.14.)\n\n(c) The transfer of permanent records to NARA in accordance with part 1235 of this subchapter.\n\n(d) Provision of a standard interchange format (e.g., ASCII or XML) when needed to permit the exchange of electronic documents between offices using different software or operating"
+  },
+  "ae9e24be29fa834ddf78133f887fd2c7484b05f57b3b027ae50b64cefd4051bd": {
+    "start": 0,
+    "document_id": "91c3922017ae3b52c62f67c6c34e4bb375530803b170999b48b662b52f9e1401",
+    "text": "<a id=\"37-104\"></a>\n##### 37.104 Personal services contracts.\n\n(a) A personal services contract is characterized by the employer-employee relationship it creates between the Government and the contractor's personnel. The Government is normally required to obtain its employees by direct hire under competitive appointment or other procedures required"
+  },
+  "7eedad541fc32c821f41a2b1d336e7954217a41a1bfcdc4414120f9e69b6af94": {
+    "start": 187,
+    "document_id": "07aabe7fd0baa34e3c77b7c9537204c6ac1caff473e04af8dc7e40743c30250a",
+    "text": "   The Act charges OMB with specifying the categories or characteristics of cloud\ncomputing products and services that receive authorizations through FedRAMP.5 Agencies must\nobtain and maintain a FedRAMP authorization when the cloud product or service falls within the\nscope of this section.\n     FedRAMP’s goal is to ensure that Federal information systems and Federal information\ncontinue to be protected, even when the agency"
+  },
+  "1a046014ae1207d4b0380f8ba6ebc3e554499564addf74bc343309017be5c500": {
+    "start": 4656,
+    "document_id": "2f05ea3e7f530ad9690b3267f29ccd400e0248c16f10790cf40d87d143625c97",
+    "text": "information officer of the agency, shall submit to the Director all agency policies relating to the authorization of cloud computing products and services.\n\n(e)  *Presumption of Adequacy.⁠—*\n\n<a id=\"e-1\"></a>(1)  *In general.⁠—*The assessment of security controls and materials within the authorization package for a FedRAMP authorization shall be presumed adequate for use in an agency authorization to operate cloud"
+  },
+  "aa7b9cd7165411b3b7c159262e64b4c8c7bdbfd5fe2cf59d71a6c76e06c22e21": {
+    "start": 52761,
+    "document_id": "f0150f78e8c2f60d24da8dddb88f81e2e2671f8cc7105e442a6d6f7826cb06a4",
+    "text": "Official launch of the FedRAMP Consolidated Rules for 2026.\n\nAgencies [MUST](../../../definitions/#must) follow the most recent FedRAMP Consolidated Rules when initiating agency-sponsored FedRAMP Certification.\n\n20x\nFederal Agencies\nRev5\nRules\n<a id=\"feedback\"></a>\n\n\nWas this page helpful?\n\nThanks for your feedback!\n\nThanks for your feedback!\n\n<a id=\"__comments-container\"></a>\n\n## <a id=\"__comments\"></a>Comments\n\nBack"
+  },
+  "b36c59f999cc3948ec2d8d91075ed7871f51035b2bf8cb4c1cc533dfe0bd090e": {
+    "start": 45619,
+    "document_id": "f0150f78e8c2f60d24da8dddb88f81e2e2671f8cc7105e442a6d6f7826cb06a4",
+    "text": "mappings: added cm-10, cm-5, cm-6, ia-11.\n- **2026-06-24:** Official launch of the FedRAMP Consolidated Rules for 2026.\n\nAgencies [MUST](../../../definitions/#must) review the Secure Configuration Guides supplied by Providers and configure relevant security settings.\n\n**Related SP 800-53 Controls:** [CM-10](../../../reference/controls/configuration-management/#cm-10), [CM-05](../../../reference/controls/configuration-management/#cm-05),"
+  },
+  "18f40c8684e5c67a5831f8fa587ed908eed7f23e28a941a2ba53e843bd1a6180": {
+    "start": 37813,
+    "document_id": "f0150f78e8c2f60d24da8dddb88f81e2e2671f8cc7105e442a6d6f7826cb06a4",
+    "text": "FedRAMP via form: [Submit an ATO Letter](https://help.fedramp.gov/hc/en-us/requests/new?ticket_form_id=51447926193691).\n\nAgencies [MUST](../../../definitions/#must) notify FedRAMP upon authorizing the use of a cloud service within the scope of FedRAMP, supplying at least the following information:\n\n1. A copy of the agency's Authorization to Operate letter for the information system leveraging the cloud service, following agency"
+  },
+  "57bcd668136efef572dfd14827700c06d6083cf032dd49b4cde84d99528c53b9": {
+    "start": 34183,
+    "document_id": "c1d3ac862ff09a2863e9a0e51902439957dbb4f6dfaf6660e870969f2c8840af",
+    "text": "\nCCM-AGM-ROR\n\n**Changelog:**\n\n- **2026-06-24:** Official launch of the FedRAMP Consolidated Rules for 2026.\n\nAgencies [MUST](../../../definitions/#must) review each Ongoing Certification Report to understand how changes to the cloud service offering may impact the previously agreed-upon risk tolerance documented in the agency's Authorization to Operate of a federal information system that includes the cloud service offering"
+  }
+}

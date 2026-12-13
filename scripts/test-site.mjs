@@ -25,21 +25,77 @@ const unescape = (s) =>
     .replaceAll("&#39;", "'")
     .replaceAll("&lt;", "<")
     .replaceAll("&gt;", ">");
-// The homepage must expose the entire reviewed edition in static HTML.
+const { catalog, maps } = JSON.parse(
+  await readFile("data/routes/snapshot.json", "utf8"),
+);
 const homepage = pages.get(path.join(root, "index.html"));
-const activities = JSON.parse(await readFile(path.join(root, "data.json"), "utf8"));
-const rows = new Map([...homepage.matchAll(/<article class="stack-activity" id="requirement-([^"]+)"[^>]*>([\s\S]*?)<\/article>/g)]
-  .map(([, id, body]) => [id, body]));
-const sourceIds = new Set([...homepage.matchAll(/data-stack-source="([^"]+)"/g)].map(match => match[1]));
-for (const activity of activities) {
-  const body = rows.get(activity.id) || "";
-  const quotes = [...body.matchAll(/<blockquote>([\s\S]*?)<\/blockquote>/g)].map(match => unescape(match[1]));
-  if (quotes.length !== activity.steps.length || !activity.steps.every((step, i) => quotes[i] === step.quote))
-    errors.push(`Missing or altered homepage evidence for ${activity.id}`);
-  for (const step of activity.steps) {
-    if (!sourceIds.has(step.doc)) errors.push(`Source missing from homepage stack: ${step.doc}`);
+for (const { route_id: id, step_count } of catalog.routes) {
+  if (!homepage.includes(`href="${id}/"`))
+    errors.push("Route missing from selector: " + id);
+  const html = pages.get(path.join(root, id, "index.html"));
+  const articles = [
+    ...html.matchAll(/<article [^>]* id="([^"]+)">([\s\S]*?)<\/article>/g),
+  ];
+  const map = maps[id];
+  const embedded = JSON.parse(
+    html.match(
+      /<script id="route-data" type="application\/json">(.*?)<\/script>/,
+    )[1],
+  );
+  if (
+    articles.length !== step_count ||
+    embedded.version !== catalog.version ||
+    embedded.id !== id
+  )
+    errors.push("Missing activities or incorrect edition: " + id);
+  for (const [index, [, key, body]] of articles.entries()) {
+    const step = map.steps[key];
+    const text = unescape(body);
+    if (
+      step.position !== index + 1 ||
+      step.uri !== embedded.steps[key].uri ||
+      JSON.stringify(step.transitions) !==
+        JSON.stringify(embedded.steps[key].transitions)
+    )
+      errors.push("Incorrect position, URI or transitions: " + id + "/" + key);
+    for (const value of [
+      step.title,
+      step.action,
+      step.owner,
+      step.evidence,
+      ...step.refs.map((k) => map.sources[k].url),
+    ]) {
+      if (!text.includes(value))
+        errors.push("Missing content in " + id + "/" + key + ": " + value);
+    }
+    const highlights = [...text.matchAll(/<mark>(.*?)<\/mark>/g)].map(
+      (match) => match[1],
+    );
+    if (
+      step.citations.some(
+        (c) => !highlights.includes(c.match.replace(/\s+/g, " ")),
+      )
+    )
+      errors.push("Check passage for " + id + "/" + key);
+    if (
+      key === "pia" &&
+      !(
+        text.includes("Privacy Threshold Assessment") &&
+        text.indexOf("Privacy Threshold Assessment") <
+          text.indexOf("Privacy Impact Assessment")
+      )
+    )
+      errors.push("Missing threshold check before impact assessment: " + id);
   }
 }
+const anchors = new Map(
+  [...pages].map(([file, html]) => [
+    file,
+    new Set(
+      [...html.matchAll(/\sid=["']([^"']+)["']/g)].map((m) => unescape(m[1])),
+    ),
+  ]),
+);
 for (const [file, html] of pages) {
   const ids = [...html.matchAll(/\bid=["']([^"']+)["']/g)].map((m) =>
     unescape(m[1]),
@@ -74,13 +130,7 @@ for (const [file, html] of pages) {
     }
     if (url.hash) {
       const id = decodeURIComponent(url.hash.slice(1));
-      const targetHtml = pages.get(target);
-      if (
-        !targetHtml ||
-        ![...targetHtml.matchAll(/\bid=["']([^"']+)["']/g)].some(
-          (m) => unescape(m[1]) === id,
-        )
-      )
+      if (!anchors.get(target)?.has(id))
         errors.push(`${path.relative(root, file)}: missing fragment ${link}`);
     }
     checked++;

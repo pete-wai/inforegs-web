@@ -1,10 +1,16 @@
 # InfoRegs Web
 
-A static research site for federal system owners. Trace a duty from statute to policy or technical standard, search activities and source text, and open the cited passage in context. The official full documents are linked from their readers.
+A static guide for owners of new civilian federal web services that store personally identifiable information. The homepage links to three operating models. All activities, outcomes and sources are readable in the HTML. The optional walkthrough runs entirely in the browser.
 
-## Build and preview
+| Page under `/inforegs-web/` | Model | Activities | Source editions |
+|---|---|---:|---:|
+| `agency/` | Agency staff and infrastructure | 41 | 121 |
+| `host/` | Contractor operation without cloud services | 46 | 142 |
+| `cloud/` | Mixed team with multiple cloud services | 52 | 157 |
 
-The build uses the Node and npm versions pinned in the project. There are no runtime services or npm dependencies.
+## Local development
+
+Use the pinned Node and npm versions. The build has no external dependencies and needs no archive server.
 
 ```sh
 mise install
@@ -15,16 +21,23 @@ mise exec -- npm run check:size
 mise exec -- node scripts/preview.mjs
 ```
 
-Open the localhost URL printed by the preview command. The production mount is `/inforegs-web/`. Each activity and source has a static HTML address. The homepage displays every reviewed source and activity, with every selected passage expanded. Source filters can be shared by URL. The four guided paths identify specific authority relationships. Other entries group sources by the activity they support. Both indexes filter entirely in the browser.
+Open the printed URL. Try `agency/#release`, `host/#facility` or `cloud/#services`. Use the numbered index to browse, or start the walkthrough at an activity. Each answer belongs to this tab, release, route, activity and, where applicable, numbered dependency. Confirm work and evidence outside the guide. A reset affects only the selected route. If session storage is unavailable, refreshing discards progress.
 
-## Sources and updates
+The agency determines applicability and approves actual work. The guide cannot grant permission or certify compliance. Keep real records, incident details and evidence in approved systems.
 
-The local InfoRegs research archive and its November 27, 2026 requirements register supplied the starting material. Only the reviewed selections and citations belong here. The archive, models, PDFs, developer caches, and generated site stay out of Git. See [coverage](research/coverage.md), [OMB screening](research/omb.md), [CISA reconciliation](research/cisa.md), [presidential authorities](research/executive.md), [archive reconciliation](research/inventory.md), and [independent review](research/review.md).
+## Data and implementation
 
-Update the JSON files under `data/` after checking the official edition, applicability, and any rescission. Use a stable activity ID and document ID, a specific provision or page locator, an exact continuous quotation, the official source URL, and a description of what the passage establishes. Each activity records the responsible party, timing, and scope. The source reader includes [longer paragraph selections](research/context.md) where the edition and boundaries were checked against the original. On-site source pages group selections by document and link back to their activities. A separate passage block signals a separate selection.
+- `data/routes/snapshot.json` is the unchanged schema 1 export of the InfoRegs requirements maps reviewed December 13, 2026. The SHA-256 of the export differs from the archive release ID. The build pins both. Historical research and the earlier register in `data/*.json` are outside the site build.
+- `data/routes/passages.json` contains bounded archive excerpts around the saved citation spans. Each entry has the original document ID and the Unicode code point offset of the excerpt. Multiple spans in the same passage share one excerpt. The renderer checks the edition and match before cleaning transcription markup for display. An unverified excerpt falls back to its anchor and official link, and the site check flags it.
+- `scripts/editorial.mjs` provides timing, significance and the lead authority for each decision. Verify any new interpretation against the dated authorities. Agency procedures such as the GSA threshold assessment are identified separately from government-wide duties.
+- `scripts/render.mjs` generates the register from the saved stages. Ordinary links use stable step IDs. Copy archive citation preserves the full versioned InfoRegs URI. `web/journey.js` follows explicit transitions. `web/guide.js` manages optional session state and browser controls.
 
-## Publication
+## Updating an edition
 
-The GitHub Actions workflow builds a Pages artifact and checks internal links and byte limits. The full checkout limit is 1,500,000,000 bytes and the published directory limit is 900,000,000 bytes. Publish a reviewed edition under the project path and update the pwai.dev catalog after the deployment succeeds. Coverage reconciliation for an exhaustive release remains open.
+Use the InfoRegs requirements web handoff to export the catalog, outlines and all pages of steps and sources with one version. Compare scope, decisions, dates, authorities and transitions with the prior edition before switching. Retain the earlier version in the archive. Fetch the cited passages with `get_passage` and zero neighbors. Verify document IDs and choose a contiguous excerpt containing every cited span for each passage. Preserve raw characters and absolute offsets. Update the two pins, editorial notes, tests and review information together.
 
-The default branch runs the build and internal-link checks on push. The Pages deployment job runs on manual workflow dispatch so source review can continue on the default branch before a public edition is released.
+## Verification and publishing
+
+The site check verifies the generated pages against the export, resolves local links and fragments, and runs the Node walkthrough tests. For browser review, check keyboard navigation, a narrow viewport, no-script reading, source links, reload and Back. Exercise a held disclosure, a blocked facility, two different cloud coverage outcomes, an incident during a dependency review and the retirement cycle.
+
+Pushes to main run the existing GitHub Actions build. Pages deployment remains a manual workflow dispatch. Publish only the reviewed `dist/` artifact under `/inforegs-web/`. The previous general search and individual source and activity pages are no longer generated.

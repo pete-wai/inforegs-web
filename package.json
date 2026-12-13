@@ -11,6 +11,6 @@
   "scripts": {
     "build": "node scripts/build.mjs",
     "check:size": "node scripts/size.mjs",
-    "check:site": "node scripts/test-site.mjs"
+    "check:site": "node scripts/test-site.mjs && node --test scripts/journey.test.mjs"
   }
 }
