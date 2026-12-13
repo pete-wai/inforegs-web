@@ -1083,7 +1083,7 @@ mark {
   white-space: nowrap;
 }
 .subactivities,
-.review {
+.panel .review {
   overflow-wrap: anywhere;
 }
 .subactivities > summary {
@@ -1133,7 +1133,7 @@ mark {
   box-shadow: inset 2px 0 #85a48b;
 }
 .activity .subactivities p,
-.activity .review p {
+.activity .panel .review p {
   font-size: 15px;
   margin: 4px 0 10px;
 }
@@ -1146,18 +1146,18 @@ mark {
   margin: 4px 0 10px;
 }
 .subnode small,
-.review small {
+.panel .review small {
   font-size: 13px;
 }
 .subnode > details:not(.subnode),
 .subcontent > details,
-.review details {
+.panel .review details {
   color: var(--muted);
   margin: 10px 0 0;
   font-size: 14px;
 }
 .subnode code,
-.review code {
+.panel .review code {
   padding-bottom: 8px;
   font-size: 12px;
   display: block;
@@ -1192,7 +1192,7 @@ mark {
   text-decoration: underline;
 }
 .review-start,
-.review {
+.panel .review {
   margin: 14px 0;
   padding: 14px;
   background: var(--card);
@@ -1201,25 +1201,25 @@ mark {
 .review-start {
   padding-top: 6px;
 }
-.review h5 {
+.panel .review h5 {
   margin: 8px 0;
   font-size: 19px;
   line-height: 1.3;
 }
-.review .kind,
+.panel .review .kind,
 .subnode .kind {
   font-weight: 600;
   color: #35694a;
 }
-.review .work button:first-child {
+.panel .review .work button:first-child {
   background: var(--pine);
   color: white;
 }
-.review .work button:first-child:hover {
+.panel .review .work button:first-child:hover {
   background: #285039;
 }
 .review-start button,
-.review > button,
+.panel .review > button,
 .review-nav button,
 .subcontent small button {
   color: #24573b;
@@ -1242,12 +1242,12 @@ mark {
   .subnode > summary {
     gap: 6px;
   }
-  .review,
+  .panel .review,
   .review-start {
     padding-inline: 10px;
   }
 }
-.review > a {
+.panel .review > a {
   display: block;
   padding-block: 10px;
 }
